@@ -10,7 +10,7 @@
     "feedback_only_after_attempt": true,
     "cards_are_practice_not_automatic_mastery": true,
     "independent_exam": "assessment/unit-01/01-A.md",
-    "grading_reference": "reviews/01-A-instructor-rubric.md (private repo; exclude from public builds)",
+    "grading_reference": "private-key/01-A (restricted teacher answer store; not included in student distribution)",
     "learner_progress": "local or other authorized private learner datastore; never commit learner responses to curriculum repository"
   },
   "cards": [
@@ -24,7 +24,7 @@
       "hint": "围绕商品价格、交易完成以及跨时间使用价值来组织答案。",
       "reveal_hint": "after_initial_response",
       "learning_anchor": "lessons/unit-01/01-A.md#node-K-01-A-01",
-      "answer_ref": "reviews/01-A-instructor-rubric.md#card-01",
+      "answer_ref": "private-key/CARD-01-A-01",
       "common_mistake_tags": [
         "MONEY-FUNCTION",
         "STORE-VS-PROFIT"
@@ -40,7 +40,7 @@
       "hint": "想想贷款、账户间转账以及其他收入支出是否会改变余额。",
       "reveal_hint": "after_initial_response",
       "learning_anchor": "lessons/unit-01/01-A.md#node-K-01-A-01",
-      "answer_ref": "reviews/01-A-instructor-rubric.md#card-02",
+      "answer_ref": "private-key/CARD-01-A-02",
       "common_mistake_tags": [
         "STOCK-VS-FLOW",
         "SAVING-SCOPE"
@@ -56,7 +56,7 @@
       "hint": "只针对“这次设备购买计划”计算，不要据此给企业长期财务状况下结论。",
       "reveal_hint": "after_initial_response",
       "learning_anchor": "lessons/unit-01/01-A.md#node-K-01-A-02",
-      "answer_ref": "reviews/01-A-instructor-rubric.md#card-03",
+      "answer_ref": "private-key/CARD-01-A-03",
       "common_mistake_tags": [
         "FUNDING-GAP",
         "PERMANENT-ROLE"
@@ -72,7 +72,7 @@
       "hint": "分别考虑具体借款行为、分析的时间以及其他资产负债。",
       "reveal_hint": "after_initial_response",
       "learning_anchor": "lessons/unit-01/01-A.md#node-K-01-A-02",
-      "answer_ref": "reviews/01-A-instructor-rubric.md#card-04",
+      "answer_ref": "private-key/CARD-01-A-04",
       "common_mistake_tags": [
         "PERMANENT-ROLE",
         "TRANSACTION-VS-TOTAL"
@@ -88,7 +88,7 @@
       "hint": "先把“储户—银行”和“银行—借款企业”当作两份不同合同，再标债权方向。",
       "reveal_hint": "after_initial_response",
       "learning_anchor": "lessons/unit-01/01-A.md#node-K-01-A-03",
-      "answer_ref": "reviews/01-A-instructor-rubric.md#card-05",
+      "answer_ref": "private-key/CARD-01-A-05",
       "common_mistake_tags": [
         "CONTRACT-COUNTERPARTY",
         "MECHANICAL-RELENDING"
@@ -104,7 +104,7 @@
       "hint": "可从了解客户、合同、期限、支付和风险管理等方向思考；不要把服务说成收益保证。",
       "reveal_hint": "after_initial_response",
       "learning_anchor": "lessons/unit-01/01-A.md#node-K-01-A-03",
-      "answer_ref": "reviews/01-A-instructor-rubric.md#card-06",
+      "answer_ref": "private-key/CARD-01-A-06",
       "common_mistake_tags": [
         "SINGLE-INSTITUTION-ALL",
         "RISK-ELIMINATED"
@@ -125,7 +125,7 @@
       "hint": "分成“钱的用途→资金供求→合同关系→服务与风险”四步，不能将两份合同混成一份。",
       "reveal_hint": "after_initial_response",
       "learning_anchor": "lessons/unit-01/01-A.md#node-K-01-A-03",
-      "answer_ref": "reviews/01-A-instructor-rubric.md#card-07",
+      "answer_ref": "private-key/CARD-01-A-07",
       "common_mistake_tags": [
         "CONTRACT-COUNTERPARTY",
         "PERMANENT-ROLE",
