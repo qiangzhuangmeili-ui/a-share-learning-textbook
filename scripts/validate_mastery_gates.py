@@ -10,7 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 FIXTURES = ROOT / "reviews/01-A-mastery-regression.json"
-RUBRIC = ROOT / "reviews/01-A-instructor-rubric.md"
+CONTRACT = ROOT / "reviews/01-A-grading-contract.json"
 NODES = ROOT / "curriculum/nodes-01.csv"
 
 
@@ -20,17 +20,23 @@ def require(ok, msg):
 
 
 data = json.loads(FIXTURES.read_text(encoding="utf-8"))
-rubric = RUBRIC.read_text(encoding="utf-8")
+contract = json.loads(CONTRACT.read_text(encoding="utf-8"))
 require(data["lesson_id"] == "01-A" and data["status"] == "synthetic-review-only",
         "Fixture metadata must indicate synthetic reviewer-only cases")
 weights = data["criteria_weights"]
+require(contract["lesson_id"] == "01-A" and contract["semantic_grading"] == "human_assessor_only",
+        "No authorized grading contract")
+require(set(contract["items"]) == set(weights), "Mismatch in contractual assessment IDs")
 require(set(weights) == {"Q-01-A-01", "Q-01-A-02", "Q-01-A-03"},
         "Three independent node exams must have criteria")
 require(isclose(data["score_threshold"], 3), "Unexpected pilot passing score")
 for item, criteria in weights.items():
     require(isclose(sum(criteria.values()), 4), f"Scoring weights do not total 4: {item}")
+    require(criteria == contract["items"][item]["criterion_weights"],
+            f"Score criteria differ from reviewed contract: {item}")
     for criterion, max_points in criteria.items():
-        require(criterion in rubric, f"Unexplained skill in teacher rubric: {criterion}")
+        require(criterion in contract["items"][item]["required_skills"],
+                f"Required skill not specified in safe contract: {criterion}")
         require(max_points in (0.5, 1), f"Unrecognized criterion max: {criterion}")
 
 ids = set()

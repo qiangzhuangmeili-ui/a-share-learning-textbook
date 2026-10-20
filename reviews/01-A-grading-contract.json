@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "01-A",
+  "status": "human-review-required",
+  "instructor_answer_source": "separate private instructor vault (not in this GitHub working tree)",
+  "threshold": 3,
+  "score_maximum": 4,
+  "mandatory_skill_policy": "all required skills must be independently evidenced",
+  "critical_error_policy": "no critical misconceptions",
+  "semantic_grading": "human_assessor_only",
+  "publish_student_bundle": false,
+  "items": {
+    "Q-01-A-01": {
+      "node_id": "K-01-A-01",
+      "criterion_weights": {
+        "M1_UNIT": 1,
+        "M1_PAY": 1,
+        "M1_STORE": 1,
+        "M1_BALANCE": 1
+      },
+      "required_skills": [
+        "M1_UNIT",
+        "M1_PAY",
+        "M1_STORE",
+        "M1_BALANCE"
+      ]
+    },
+    "Q-01-A-02": {
+      "node_id": "K-01-A-02",
+      "criterion_weights": {
+        "M2_GAP": 1,
+        "M2_NONPERMANENT": 1,
+        "M2_COEXIST": 1,
+        "M2_SCOPE": 1
+      },
+      "required_skills": [
+        "M2_GAP",
+        "M2_NONPERMANENT",
+        "M2_COEXIST",
+        "M2_SCOPE"
+      ]
+    },
+    "Q-01-A-03": {
+      "node_id": "K-01-A-03",
+      "criterion_weights": {
+        "M3_DEPOSIT": 1,
+        "M3_LOAN": 1,
+        "M3_SERVICE_A": 0.5,
+        "M3_SERVICE_B": 0.5,
+        "M3_RISK": 0.5,
+        "M3_BOUNDARY": 0.5
+      },
+      "required_skills": [
+        "M3_DEPOSIT",
+        "M3_LOAN",
+        "M3_SERVICE_A",
+        "M3_SERVICE_B",
+        "M3_RISK",
+        "M3_BOUNDARY"
+      ]
+    }
+  }
+}
