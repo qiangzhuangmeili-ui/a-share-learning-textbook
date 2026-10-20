@@ -6,7 +6,7 @@
       "lesson_id": "01-A",
       "title": "货币与储蓄的基本作用",
       "node_kind": "concept",
-      "objective": "说明货币三项职能并在具体语境下辨析储蓄与投资",
+      "objective": "结合日常情境说明货币三项基本职能，区分现有存款余额与一段时间内留存资金的变化",
       "lesson_anchor": "lessons/unit-01/01-A.md#node-K-01-A-01",
       "assessment_id": "Q-01-A-01",
       "status": "planned"
@@ -16,7 +16,7 @@
       "lesson_id": "01-A",
       "title": "资金盈余方与资金需求方",
       "node_kind": "concept",
-      "objective": "根据明确期间的家庭和企业情境识别资金供求并区分个体需求与统计部门净额",
+      "objective": "根据明确时间和用途的计划计算资金缺口，区分单项融资需要与个人或企业的整体资金状况",
       "lesson_anchor": "lessons/unit-01/01-A.md#node-K-01-A-02",
       "assessment_id": "Q-01-A-02",
       "status": "planned"
@@ -26,7 +26,7 @@
       "lesson_id": "01-A",
       "title": "金融中介与金融体系的主要功能",
       "node_kind": "concept",
-      "objective": "区分储户对银行及银行对企业的两种债权关系并说明两项金融体系功能与一项风险",
+      "objective": "区分储户对银行与银行对借款企业的两种债权关系，解释至少两项金融中介功能及一项未消除的风险",
       "lesson_anchor": "lessons/unit-01/01-A.md#node-K-01-A-03",
       "assessment_id": "Q-01-A-03",
       "status": "planned"
