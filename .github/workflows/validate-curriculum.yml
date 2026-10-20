@@ -13,3 +13,5 @@ jobs:
           python-version: '3.11'
       - name: Validate unit-01 nodes and edges
         run: python scripts/validate_curriculum.py
+      - name: Validate 01-A student assessment cards and answer separation
+        run: python scripts/validate_assessment.py
