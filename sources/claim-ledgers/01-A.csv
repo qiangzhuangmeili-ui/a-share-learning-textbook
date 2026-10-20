@@ -1,0 +1,20 @@
+﻿claim_id,lesson_id,claim,source_id,precise_locator,source_support_type,applicability_date,verification_status,reviewer_notes
+C-01-A-001,01-A,货币通常具有计价单位、支付/交换媒介和价值储藏职能,SRC-ECB-01,ECB glossary: money 词条；句子 In economic theory money performs three different functions,direct,一般货币经济学；2026-10-20查阅,source-text-checked,ECB将means of payment作原文术语，教材可补充交换媒介语境但须说明英文词义差别；IMF-01原文403不能用作本条唯一支撑
+C-01-A-002,01-A,共同使用货币能够缓解以物易物时双方需求必须恰好匹配的困难,SRC-IMF-01,What Is Money? 讨论barter economy的段落；HTML及期刊PDF本次均403,insufficient-primary-text,一般货币理论,blocked-original-unavailable,目前仅有搜索索引片段；需要可读原始全文或替代一手来源，不能标记已核查
+C-01-A-003,01-A,货币作为价值储藏工具不代表其购买力不会因通胀而波动,SRC-ECB-01,ECB glossary: money 词条的store of value；仅说明职能,inference-not-fully-supported,一般货币理论,needs-additional-source,原文列价值储藏职能但未在本词条直接说明通胀导致购买力变化；须增补中央银行对价格水平的直接说明
+C-01-A-004,01-A,个人理财教学常按资金使用期限及风险区别储蓄与购买证券等投资,SRC-CFPB-01,CFPB Comparing saving and investing：Big idea；Essential questions；Objectives（本轮未再次打开）,candidate-source,美国消费者金融教育,pending-recheck,G1已有链接与定位但本次G2未重新打开正文；不将个人理财教法误当国民账户定义
+C-01-A-005,01-A,在美国BEA个人收支核算中个人储蓄为个人收入减个人支出及个人当前税,SRC-BEA-01,Personal Income and Outlays June 2023：Definitions 中 Personal saving is personal income less personal outlays and personal current taxes,direct,美国NIPA口径；网页2023-07-28,source-text-checked,历史发布稿只用稳定定义；不可移用为中国国民核算或2026美国统计数据
+C-01-A-006,01-A,商业银行并非仅把既有储户存款机械转贷，贷款创造存款是现代货币创造的重要机制,SRC-BOE-01,Money creation in the modern economy 官网2014-03-14导言第1段,direct,英国央行货币机制说明；2014-03-14,source-text-checked,不得推导银行无任何资本、风险或央行政策限制；与IMF-02旧乘数叙述并列审查
+C-01-A-007,01-A,资金余缺必须指明观察期间与资金核算口径，不能仅凭主体类型永久分类,SRC-NBS-01,一什么是资金流量表：一定时期；三主要内容：净金融投资,inference-from-defined-period,中国资金流量统计概念,partially-supported,NBS明确一定时期，但没有直接逐字宣告所有主体都会转换角色；归为教学推论，不能伪称逐字原文
+C-01-A-008,01-A,国民核算中的部门净金融投资涉及总储蓄在非金融投资后的余缺，不等于账户存款余额,SRC-NBS-01,三资金流量表的主要内容；总储蓄用于非金融投资后资金余额或短缺叫净金融投资,direct-and-interpretation,中国国民经济核算；2025-06-16,source-text-checked,第一句直接，银行存款余额不是净金融投资为准确推导；教材须区别流量和时点存量
+C-01-A-009,01-A,中国资金流量表机构部门包括非金融企业、金融机构、广义政府、住户和国外,SRC-NBS-01,四资金流量表的基本结构：五部门列举,direct,中国国民经济核算；2025-06-16,source-text-checked,与SRC-NBS-02年鉴简要说明交叉符合；各部门不可等同个别主体
+C-01-A-010,01-A,资金流量表可研究各机构部门资金余缺、融资规模与融资结构,SRC-NBS-01,二资金流量表的主要作用；三主要内容,direct,中国国民经济核算；2025-06-16,source-text-checked,不得据此捏造任一年各部门的具体融资数量
+C-01-A-011,01-A,金融市场和中介机构能协助把储蓄者及出资者与借款人及资金使用者相连,SRC-FED-01,What Is Financial Stability：Key participants in the U.S. and global financial system段,direct,一般金融体系功能；美联储网页更新2021-12-17,source-text-checked,描述功能框架，不能推出银行每笔贷款必须先获取相应储户的存款
+C-01-A-012,01-A,家庭企业和政府的净资金身份可能因其期间收支及投资需求而发生变化,SRC-NBS-01,一定时期资金筹集运用与净金融投资概念；非直接具体时间序列,pedagogical-inference,概念性教学推论,partially-supported,需跨期部门数据或明确案例来证明具体变化；可写情景假设不能写为权威统计断言
+C-01-A-013,01-A,金融部门包括金融机构、工具、市场及有关法律监管框架,SRC-WB-01,Financial Development第一段；Financial sector is the set of institutions instruments markets as well as legal and regulatory framework,direct,跨经济体金融发展理论,source-text-checked,世界银行网页总体范围，不将银行等同整个金融体系
+C-01-A-014,01-A,信息搜集、契约执行和交易成本是金融工具、市场及中介安排的重要背景,SRC-WB-01,Financial Development第一段 costs of acquiring information enforcing contracts and making transactions,direct,一般金融经济学,source-text-checked,可以说金融安排旨在缓解成本，不能声称必然全部消灭
+C-01-A-015,01-A,金融体系的重要功能包括汇集储蓄并协助配置资金,SRC-WB-01,Financial Development第二段五项功能中的(i)与(iv),direct,一般金融体系功能,source-text-checked,不是所有单一机构都有五项功能；也不能保证资金总流向最高收益项目
+C-01-A-016,01-A,银行在存款者和贷款者之间形成合同与中介关系，短期负债可能支持长期资产,SRC-IMF-02,Banks At the Heart of the Matter正文开篇的depositors/borrowers及 Making loans 首段 maturity transformation,direct-with-model-limitation,IMF基础教学文章2017-06-15,source-text-checked,与SRC-BOE-01核对：只作中介和期限合同关系说明，不用储户存款转贷替代货币创造说明
+C-01-A-017,01-A,金融机构支持支付与结算，资金转移服务并不限于贷款,SRC-IMF-02,Banks At the Heart of the Matter：Making loans后付款网络段（Not only do individuals...起）,direct,一般银行支付功能,source-text-checked,银行与中央银行及清算机构承担不同职责；不要混同A股证券清算规则
+C-01-A-018,01-A,金融体系总体可以促进风险交易、分散和管理，但不能保证无风险,SRC-WB-01,Financial Development五项功能中的(iii)；后文financial crisis risk,direct-plus-qualification,一般金融体系功能,source-text-checked,对单家保险或银行具体风险转移机制，需借IMF-03可读原始全文做G2补充
+C-01-A-019,01-A,单纯转贷现有储蓄的银行模式不是现代商业银行货币创造机制的完整解释,SRC-BOE-01,Money creation in the modern economy 官网导言第1段,direct,BoE研究解释2014-03-14,source-text-checked,与IMF-02中Creating money旧式乘数解释存在教学模型冲突，需在G3决定边界，不能无条件照抄
