@@ -1,0 +1,407 @@
+{
+  "status": "synthetic-review-only",
+  "lesson_id": "01-A",
+  "score_threshold": 3,
+  "maximum_score": 4,
+  "grading_basis": "human-reviewed criterion marks and independently observed skills; program does not grade student language",
+  "criteria_weights": {
+    "Q-01-A-01": {
+      "M1_UNIT": 1,
+      "M1_PAY": 1,
+      "M1_STORE": 1,
+      "M1_BALANCE": 1
+    },
+    "Q-01-A-02": {
+      "M2_GAP": 1,
+      "M2_NONPERMANENT": 1,
+      "M2_COEXIST": 1,
+      "M2_SCOPE": 1
+    },
+    "Q-01-A-03": {
+      "M3_DEPOSIT": 1,
+      "M3_LOAN": 1,
+      "M3_SERVICE_A": 0.5,
+      "M3_SERVICE_B": 0.5,
+      "M3_RISK": 0.5,
+      "M3_BOUNDARY": 0.5
+    }
+  },
+  "cases": [
+    {
+      "id": "P1_ALL",
+      "item_id": "Q-01-A-01",
+      "points": {
+        "M1_UNIT": 1,
+        "M1_PAY": 1,
+        "M1_STORE": 1,
+        "M1_BALANCE": 1
+      },
+      "observed": {
+        "M1_UNIT": true,
+        "M1_PAY": true,
+        "M1_STORE": true,
+        "M1_BALANCE": true
+      },
+      "critical_errors": [],
+      "expected_score": 4,
+      "expected_pass": true,
+      "rationale": "四项职能与余额辨析均有真实表现"
+    },
+    {
+      "id": "N1_MISSING_STORE",
+      "item_id": "Q-01-A-01",
+      "points": {
+        "M1_UNIT": 1,
+        "M1_PAY": 1,
+        "M1_STORE": 0,
+        "M1_BALANCE": 1
+      },
+      "observed": {
+        "M1_UNIT": true,
+        "M1_PAY": true,
+        "M1_STORE": false,
+        "M1_BALANCE": true
+      },
+      "critical_errors": [],
+      "expected_score": 3,
+      "expected_pass": false,
+      "rationale": "3/4但缺价值储藏，不能掌握"
+    },
+    {
+      "id": "N1_BALANCE_MISSING",
+      "item_id": "Q-01-A-01",
+      "points": {
+        "M1_UNIT": 1,
+        "M1_PAY": 1,
+        "M1_STORE": 1,
+        "M1_BALANCE": 0
+      },
+      "observed": {
+        "M1_UNIT": true,
+        "M1_PAY": true,
+        "M1_STORE": true,
+        "M1_BALANCE": false
+      },
+      "critical_errors": [],
+      "expected_score": 3,
+      "expected_pass": false,
+      "rationale": "3/4但期末余额误判为储蓄"
+    },
+    {
+      "id": "P1_PARTIAL_WORDING",
+      "item_id": "Q-01-A-01",
+      "points": {
+        "M1_UNIT": 1,
+        "M1_PAY": 1,
+        "M1_STORE": 0.5,
+        "M1_BALANCE": 0.5
+      },
+      "observed": {
+        "M1_UNIT": true,
+        "M1_PAY": true,
+        "M1_STORE": true,
+        "M1_BALANCE": true
+      },
+      "critical_errors": [],
+      "expected_score": 3,
+      "expected_pass": true,
+      "rationale": "3/4，能力均已基本表现但解释未完整"
+    },
+    {
+      "id": "N1_CRITICAL_ERROR",
+      "item_id": "Q-01-A-01",
+      "points": {
+        "M1_UNIT": 1,
+        "M1_PAY": 1,
+        "M1_STORE": 1,
+        "M1_BALANCE": 1
+      },
+      "observed": {
+        "M1_UNIT": true,
+        "M1_PAY": true,
+        "M1_STORE": true,
+        "M1_BALANCE": true
+      },
+      "critical_errors": [
+        "STORE-VS-PROFIT"
+      ],
+      "expected_score": 4,
+      "expected_pass": false,
+      "rationale": "即便满分也不得允许明确保证赚钱断言"
+    },
+    {
+      "id": "P2_ALL",
+      "item_id": "Q-01-A-02",
+      "points": {
+        "M2_GAP": 1,
+        "M2_NONPERMANENT": 1,
+        "M2_COEXIST": 1,
+        "M2_SCOPE": 1
+      },
+      "observed": {
+        "M2_GAP": true,
+        "M2_NONPERMANENT": true,
+        "M2_COEXIST": true,
+        "M2_SCOPE": true
+      },
+      "critical_errors": [],
+      "expected_score": 4,
+      "expected_pass": true,
+      "rationale": "资金缺口与时间范围均解释正确"
+    },
+    {
+      "id": "N2_ROLE_PERMANENT",
+      "item_id": "Q-01-A-02",
+      "points": {
+        "M2_GAP": 1,
+        "M2_NONPERMANENT": 0,
+        "M2_COEXIST": 1,
+        "M2_SCOPE": 1
+      },
+      "observed": {
+        "M2_GAP": true,
+        "M2_NONPERMANENT": false,
+        "M2_COEXIST": true,
+        "M2_SCOPE": true
+      },
+      "critical_errors": [],
+      "expected_score": 3,
+      "expected_pass": false,
+      "rationale": "3/4但断言企业永远缺钱"
+    },
+    {
+      "id": "N2_WRONG_GAP",
+      "item_id": "Q-01-A-02",
+      "points": {
+        "M2_GAP": 0,
+        "M2_NONPERMANENT": 1,
+        "M2_COEXIST": 1,
+        "M2_SCOPE": 1
+      },
+      "observed": {
+        "M2_GAP": false,
+        "M2_NONPERMANENT": true,
+        "M2_COEXIST": true,
+        "M2_SCOPE": true
+      },
+      "critical_errors": [],
+      "expected_score": 3,
+      "expected_pass": false,
+      "rationale": "3/4但不会计算具体项目资金缺口"
+    },
+    {
+      "id": "P2_PARTIAL",
+      "item_id": "Q-01-A-02",
+      "points": {
+        "M2_GAP": 1,
+        "M2_NONPERMANENT": 1,
+        "M2_COEXIST": 0.5,
+        "M2_SCOPE": 0.5
+      },
+      "observed": {
+        "M2_GAP": true,
+        "M2_NONPERMANENT": true,
+        "M2_COEXIST": true,
+        "M2_SCOPE": true
+      },
+      "critical_errors": [],
+      "expected_score": 3,
+      "expected_pass": true,
+      "rationale": "3/4各能力均基本可观察"
+    },
+    {
+      "id": "P3_ALL",
+      "item_id": "Q-01-A-03",
+      "points": {
+        "M3_DEPOSIT": 1,
+        "M3_LOAN": 1,
+        "M3_SERVICE_A": 0.5,
+        "M3_SERVICE_B": 0.5,
+        "M3_RISK": 0.5,
+        "M3_BOUNDARY": 0.5
+      },
+      "observed": {
+        "M3_DEPOSIT": true,
+        "M3_LOAN": true,
+        "M3_SERVICE_A": true,
+        "M3_SERVICE_B": true,
+        "M3_RISK": true,
+        "M3_BOUNDARY": true
+      },
+      "critical_errors": [],
+      "expected_score": 4,
+      "expected_pass": true,
+      "rationale": "两份合同、两项服务、风险和机制边界齐全"
+    },
+    {
+      "id": "N3_ONE_SERVICE",
+      "item_id": "Q-01-A-03",
+      "points": {
+        "M3_DEPOSIT": 1,
+        "M3_LOAN": 1,
+        "M3_SERVICE_A": 0.5,
+        "M3_SERVICE_B": 0,
+        "M3_RISK": 0.5,
+        "M3_BOUNDARY": 0.5
+      },
+      "observed": {
+        "M3_DEPOSIT": true,
+        "M3_LOAN": true,
+        "M3_SERVICE_A": true,
+        "M3_SERVICE_B": false,
+        "M3_RISK": true,
+        "M3_BOUNDARY": true
+      },
+      "critical_errors": [],
+      "expected_score": 3.5,
+      "expected_pass": false,
+      "rationale": "3.5/4但缺第二种服务"
+    },
+    {
+      "id": "N3_NO_RISK",
+      "item_id": "Q-01-A-03",
+      "points": {
+        "M3_DEPOSIT": 1,
+        "M3_LOAN": 1,
+        "M3_SERVICE_A": 0.5,
+        "M3_SERVICE_B": 0.5,
+        "M3_RISK": 0,
+        "M3_BOUNDARY": 0.5
+      },
+      "observed": {
+        "M3_DEPOSIT": true,
+        "M3_LOAN": true,
+        "M3_SERVICE_A": true,
+        "M3_SERVICE_B": true,
+        "M3_RISK": false,
+        "M3_BOUNDARY": true
+      },
+      "critical_errors": [],
+      "expected_score": 3.5,
+      "expected_pass": false,
+      "rationale": "3.5/4但没有风险解释"
+    },
+    {
+      "id": "N3_NO_BOUNDARY",
+      "item_id": "Q-01-A-03",
+      "points": {
+        "M3_DEPOSIT": 1,
+        "M3_LOAN": 1,
+        "M3_SERVICE_A": 0.5,
+        "M3_SERVICE_B": 0.5,
+        "M3_RISK": 0.5,
+        "M3_BOUNDARY": 0
+      },
+      "observed": {
+        "M3_DEPOSIT": true,
+        "M3_LOAN": true,
+        "M3_SERVICE_A": true,
+        "M3_SERVICE_B": true,
+        "M3_RISK": true,
+        "M3_BOUNDARY": false
+      },
+      "critical_errors": [],
+      "expected_score": 3.5,
+      "expected_pass": false,
+      "rationale": "3.5/4但没有说明非机械转贷"
+    },
+    {
+      "id": "N3_LOAN_MISSING",
+      "item_id": "Q-01-A-03",
+      "points": {
+        "M3_DEPOSIT": 1,
+        "M3_LOAN": 0,
+        "M3_SERVICE_A": 0.5,
+        "M3_SERVICE_B": 0.5,
+        "M3_RISK": 0.5,
+        "M3_BOUNDARY": 0.5
+      },
+      "observed": {
+        "M3_DEPOSIT": true,
+        "M3_LOAN": false,
+        "M3_SERVICE_A": true,
+        "M3_SERVICE_B": true,
+        "M3_RISK": true,
+        "M3_BOUNDARY": true
+      },
+      "critical_errors": [],
+      "expected_score": 3,
+      "expected_pass": false,
+      "rationale": "3/4但缺贷款合同债权关系"
+    },
+    {
+      "id": "P3_PARTIAL",
+      "item_id": "Q-01-A-03",
+      "points": {
+        "M3_DEPOSIT": 0.5,
+        "M3_LOAN": 0.5,
+        "M3_SERVICE_A": 0.5,
+        "M3_SERVICE_B": 0.5,
+        "M3_RISK": 0.5,
+        "M3_BOUNDARY": 0.5
+      },
+      "observed": {
+        "M3_DEPOSIT": true,
+        "M3_LOAN": true,
+        "M3_SERVICE_A": true,
+        "M3_SERVICE_B": true,
+        "M3_RISK": true,
+        "M3_BOUNDARY": true
+      },
+      "critical_errors": [],
+      "expected_score": 3,
+      "expected_pass": true,
+      "rationale": "3/4，合同虽不充分但债权关系方向有实际正确表现"
+    },
+    {
+      "id": "N3_MECHANICAL",
+      "item_id": "Q-01-A-03",
+      "points": {
+        "M3_DEPOSIT": 1,
+        "M3_LOAN": 1,
+        "M3_SERVICE_A": 0.5,
+        "M3_SERVICE_B": 0.5,
+        "M3_RISK": 0.5,
+        "M3_BOUNDARY": 0.5
+      },
+      "observed": {
+        "M3_DEPOSIT": true,
+        "M3_LOAN": true,
+        "M3_SERVICE_A": true,
+        "M3_SERVICE_B": true,
+        "M3_RISK": true,
+        "M3_BOUNDARY": true
+      },
+      "critical_errors": [
+        "MECHANICAL-RELENDING"
+      ],
+      "expected_score": 4,
+      "expected_pass": false,
+      "rationale": "4分但存在重大反向概念误解"
+    },
+    {
+      "id": "N3_LOW_SCORE",
+      "item_id": "Q-01-A-03",
+      "points": {
+        "M3_DEPOSIT": 0.5,
+        "M3_LOAN": 0.5,
+        "M3_SERVICE_A": 0.5,
+        "M3_SERVICE_B": 0.5,
+        "M3_RISK": 0,
+        "M3_BOUNDARY": 0
+      },
+      "observed": {
+        "M3_DEPOSIT": true,
+        "M3_LOAN": true,
+        "M3_SERVICE_A": true,
+        "M3_SERVICE_B": true,
+        "M3_RISK": false,
+        "M3_BOUNDARY": false
+      },
+      "critical_errors": [],
+      "expected_score": 2,
+      "expected_pass": false,
+      "rationale": "低于3分同时缺必备能力"
+    }
+  ]
+}
