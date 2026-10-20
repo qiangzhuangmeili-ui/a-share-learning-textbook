@@ -1,0 +1,136 @@
+{
+  "status": "draft-g5-pending-review",
+  "lesson_id": "01-A",
+  "based_on_lesson_version": "0.3",
+  "content_standard": "docs/CONTENT_STANDARD.md V0.4",
+  "student_facing": true,
+  "assessment_policy": {
+    "read_or_flip_is_mastery": false,
+    "prompts_do_not_contain_answers": true,
+    "feedback_only_after_attempt": true,
+    "cards_are_practice_not_automatic_mastery": true,
+    "independent_exam": "assessment/unit-01/01-A.md",
+    "grading_reference": "reviews/01-A-instructor-rubric.md (private repo; exclude from public builds)",
+    "learner_progress": "local or other authorized private learner datastore; never commit learner responses to curriculum repository"
+  },
+  "cards": [
+    {
+      "card_id": "CARD-01-A-01",
+      "node_id": "K-01-A-01",
+      "kind": "recall",
+      "difficulty": 1,
+      "answer_format": "短文",
+      "front": "假设一家书店用人民币标价，顾客付款后，店主将部分收入留作下月开支。请不看教材，分别说出货币在这一情境中体现的三项基本职能，并各用一句话解释。",
+      "hint": "围绕商品价格、交易完成以及跨时间使用价值来组织答案。",
+      "reveal_hint": "after_initial_response",
+      "learning_anchor": "lessons/unit-01/01-A.md#node-K-01-A-01",
+      "answer_ref": "reviews/01-A-instructor-rubric.md#card-01",
+      "common_mistake_tags": [
+        "MONEY-FUNCTION",
+        "STORE-VS-PROFIT"
+      ]
+    },
+    {
+      "card_id": "CARD-01-A-02",
+      "node_id": "K-01-A-01",
+      "kind": "compare",
+      "difficulty": 2,
+      "answer_format": "文字辨析",
+      "front": "某人年初银行账户有8000元，年末有15000元。有人据此断言“他这一年一定储蓄了7000元”。请说明这句话需要满足哪些条件，为什么仅有两次账户余额还不足以判断其全年储蓄情况。",
+      "hint": "想想贷款、账户间转账以及其他收入支出是否会改变余额。",
+      "reveal_hint": "after_initial_response",
+      "learning_anchor": "lessons/unit-01/01-A.md#node-K-01-A-01",
+      "answer_ref": "reviews/01-A-instructor-rubric.md#card-02",
+      "common_mistake_tags": [
+        "STOCK-VS-FLOW",
+        "SAVING-SCOPE"
+      ]
+    },
+    {
+      "card_id": "CARD-01-A-03",
+      "node_id": "K-01-A-02",
+      "kind": "apply",
+      "difficulty": 2,
+      "answer_format": "计算与简答",
+      "front": "假设一家社区便利店打算添置设备，预计支出7万元，已经为这次购买准备了4.5万元。请计算该计划的资金缺口，并说明这一结论能够说明什么、不能说明什么。",
+      "hint": "只针对“这次设备购买计划”计算，不要据此给企业长期财务状况下结论。",
+      "reveal_hint": "after_initial_response",
+      "learning_anchor": "lessons/unit-01/01-A.md#node-K-01-A-02",
+      "answer_ref": "reviews/01-A-instructor-rubric.md#card-03",
+      "common_mistake_tags": [
+        "FUNDING-GAP",
+        "PERMANENT-ROLE"
+      ]
+    },
+    {
+      "card_id": "CARD-01-A-04",
+      "node_id": "K-01-A-02",
+      "kind": "compare",
+      "difficulty": 3,
+      "answer_format": "说明理由",
+      "front": "假设小林有3万元银行存款，但正在偿还住房贷款；一家企业刚获得贷款，却也有暂时不用的营业收入。为什么不能仅凭“家庭”“企业”“有存款”“借了款”等标签，断言谁永远属于资金盈余方或需求方？",
+      "hint": "分别考虑具体借款行为、分析的时间以及其他资产负债。",
+      "reveal_hint": "after_initial_response",
+      "learning_anchor": "lessons/unit-01/01-A.md#node-K-01-A-02",
+      "answer_ref": "reviews/01-A-instructor-rubric.md#card-04",
+      "common_mistake_tags": [
+        "PERMANENT-ROLE",
+        "TRANSACTION-VS-TOTAL"
+      ]
+    },
+    {
+      "card_id": "CARD-01-A-05",
+      "node_id": "K-01-A-03",
+      "kind": "apply",
+      "difficulty": 3,
+      "answer_format": "纸笔图或文字箭头图",
+      "front": "假设储户甲在银行乙有1.2万元存款；银行乙向丙公司发放7万元贷款。请分别画出或文字标明两份合同的债权人与债务人，指出为什么不能认定甲直接拥有对丙公司这笔贷款的债权。",
+      "hint": "先把“储户—银行”和“银行—借款企业”当作两份不同合同，再标债权方向。",
+      "reveal_hint": "after_initial_response",
+      "learning_anchor": "lessons/unit-01/01-A.md#node-K-01-A-03",
+      "answer_ref": "reviews/01-A-instructor-rubric.md#card-05",
+      "common_mistake_tags": [
+        "CONTRACT-COUNTERPARTY",
+        "MECHANICAL-RELENDING"
+      ]
+    },
+    {
+      "card_id": "CARD-01-A-06",
+      "node_id": "K-01-A-03",
+      "kind": "recall",
+      "difficulty": 2,
+      "answer_format": "两点说明与一项限制",
+      "front": "在一家小企业申请银行贷款的情境中，请举出金融中介或金融体系可能提供的两项不同服务，并说明其中至少一种风险为什么不会因此完全消失。",
+      "hint": "可从了解客户、合同、期限、支付和风险管理等方向思考；不要把服务说成收益保证。",
+      "reveal_hint": "after_initial_response",
+      "learning_anchor": "lessons/unit-01/01-A.md#node-K-01-A-03",
+      "answer_ref": "reviews/01-A-instructor-rubric.md#card-06",
+      "common_mistake_tags": [
+        "SINGLE-INSTITUTION-ALL",
+        "RISK-ELIMINATED"
+      ]
+    },
+    {
+      "card_id": "CARD-01-A-07",
+      "node_id": "K-01-A-03",
+      "aligned_node_ids": [
+        "K-01-A-01",
+        "K-01-A-02",
+        "K-01-A-03"
+      ],
+      "kind": "connect",
+      "difficulty": 4,
+      "answer_format": "结构化简答与关系图",
+      "front": "假设周女士为明年支出预留一笔银行存款，张先生的维修店则计划购置设备、正在申请银行贷款。请连接三个知识点，依次解释货币帮助他们做什么、为何存在融资需求、银行与双方建立了哪些不同合同关系，以及这套安排仍有什么风险。",
+      "hint": "分成“钱的用途→资金供求→合同关系→服务与风险”四步，不能将两份合同混成一份。",
+      "reveal_hint": "after_initial_response",
+      "learning_anchor": "lessons/unit-01/01-A.md#node-K-01-A-03",
+      "answer_ref": "reviews/01-A-instructor-rubric.md#card-07",
+      "common_mistake_tags": [
+        "CONTRACT-COUNTERPARTY",
+        "PERMANENT-ROLE",
+        "RISK-ELIMINATED"
+      ]
+    }
+  ]
+}
