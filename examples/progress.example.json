@@ -1,0 +1,19 @@
+{
+  "learner_key": "demo-anonymous-NOT-REAL",
+  "records": [
+    {
+      "node_id": "K-01-A-01",
+      "status": "reading",
+      "review_due": false,
+      "last_review_at": null,
+      "evidence": [
+        {
+          "type": "self_report",
+          "timestamp": "2026-10-20T00:00:00+09:00",
+          "score": null,
+          "verified": false
+        }
+      ]
+    }
+  ]
+}

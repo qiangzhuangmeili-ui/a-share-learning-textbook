@@ -1,0 +1,6 @@
+# 私有答案、学习者个人记录与本地缓存
+instructor-private/
+learner-data/
+*.tmp
+.DS_Store
+__pycache__/

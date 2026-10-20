@@ -1,0 +1,427 @@
+{
+  "version": "0.2-draft",
+  "nodes": [
+    {
+      "node_id": "K-01-A-01",
+      "lesson_id": "01-A",
+      "title": "货币与储蓄的基本作用",
+      "node_kind": "concept",
+      "objective": "说明货币的三项基本职能并举例区分储蓄与投资",
+      "lesson_anchor": "lessons/unit-01/01-A.md#node-K-01-A-01",
+      "assessment_id": "Q-01-A-01",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-A-02",
+      "lesson_id": "01-A",
+      "title": "资金盈余方与资金需求方",
+      "node_kind": "concept",
+      "objective": "根据家庭与企业情境识别资金盈余方和资金需求方",
+      "lesson_anchor": "lessons/unit-01/01-A.md#node-K-01-A-02",
+      "assessment_id": "Q-01-A-02",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-A-03",
+      "lesson_id": "01-A",
+      "title": "金融中介与金融体系的主要功能",
+      "node_kind": "concept",
+      "objective": "解释金融中介降低信息和交易成本的两种方式",
+      "lesson_anchor": "lessons/unit-01/01-A.md#node-K-01-A-03",
+      "assessment_id": "Q-01-A-03",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-B-01",
+      "lesson_id": "01-B",
+      "title": "银行存贷款的资金流",
+      "node_kind": "concept",
+      "objective": "画出储户、银行、借款企业的债权及资金关系",
+      "lesson_anchor": "lessons/unit-01/01-B.md#node-K-01-B-01",
+      "assessment_id": "Q-01-B-01",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-B-02",
+      "lesson_id": "01-B",
+      "title": "直接融资与间接融资",
+      "node_kind": "concept",
+      "objective": "区分直接融资与间接融资，解释直接融资中的中介服务",
+      "lesson_anchor": "lessons/unit-01/01-B.md#node-K-01-B-02",
+      "assessment_id": "Q-01-B-02",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-B-03",
+      "lesson_id": "01-B",
+      "title": "股票债券银行贷款融资比较",
+      "node_kind": "concept",
+      "objective": "比较股权融资、债务融资和银行贷款的核心权利义务",
+      "lesson_anchor": "lessons/unit-01/01-B.md#node-K-01-B-03",
+      "assessment_id": "Q-01-B-03",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-C-01",
+      "lesson_id": "01-C",
+      "title": "股票作为权益凭证",
+      "node_kind": "concept",
+      "objective": "解释普通股的所有权属性及主要股东权利",
+      "lesson_anchor": "lessons/unit-01/01-C.md#node-K-01-C-01",
+      "assessment_id": "Q-01-C-01",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-C-02",
+      "lesson_id": "01-C",
+      "title": "债券作为债权凭证",
+      "node_kind": "concept",
+      "objective": "解释债券的债权属性及约定偿付义务和信用风险",
+      "lesson_anchor": "lessons/unit-01/01-C.md#node-K-01-C-02",
+      "assessment_id": "Q-01-C-02",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-C-03",
+      "lesson_id": "01-C",
+      "title": "收益来源与清偿顺序",
+      "node_kind": "concept",
+      "objective": "区分股息利息和价差，并解释清偿顺序的不确定性",
+      "lesson_anchor": "lessons/unit-01/01-C.md#node-K-01-C-03",
+      "assessment_id": "Q-01-C-03",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-D-01",
+      "lesson_id": "01-D",
+      "title": "现金、债权、权益及实物资产",
+      "node_kind": "concept",
+      "objective": "根据资产属性区分现金、债权、权益和实物资产",
+      "lesson_anchor": "lessons/unit-01/01-D.md#node-K-01-D-01",
+      "assessment_id": "Q-01-D-01",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-D-02",
+      "lesson_id": "01-D",
+      "title": "基金ETF与底层资产",
+      "node_kind": "concept",
+      "objective": "解释基金ETF作为投资载体与底层资产的关系",
+      "lesson_anchor": "lessons/unit-01/01-D.md#node-K-01-D-02",
+      "assessment_id": "Q-01-D-02",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-D-03",
+      "lesson_id": "01-D",
+      "title": "风险收益与流动性",
+      "node_kind": "concept",
+      "objective": "对给定资产比较风险来源、流动性与收益方式",
+      "lesson_anchor": "lessons/unit-01/01-D.md#node-K-01-D-03",
+      "assessment_id": "Q-01-D-03",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-E-01",
+      "lesson_id": "01-E",
+      "title": "发行人、投资者与中介",
+      "node_kind": "concept",
+      "objective": "识别发行人、投资者、券商、银行等基本市场主体",
+      "lesson_anchor": "lessons/unit-01/01-E.md#node-K-01-E-01",
+      "assessment_id": "Q-01-E-01",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-E-02",
+      "lesson_id": "01-E",
+      "title": "交易所与监管机构",
+      "node_kind": "concept",
+      "objective": "区分交易所组织交易与监管机构行政监管的职责",
+      "lesson_anchor": "lessons/unit-01/01-E.md#node-K-01-E-02",
+      "assessment_id": "Q-01-E-02",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-E-03",
+      "lesson_id": "01-E",
+      "title": "登记清算及交收",
+      "node_kind": "concept",
+      "objective": "区分证券交易撮合、登记、清算与交收",
+      "lesson_anchor": "lessons/unit-01/01-E.md#node-K-01-E-03",
+      "assessment_id": "Q-01-E-03",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-F-01",
+      "lesson_id": "01-F",
+      "title": "证券发行及IPO",
+      "node_kind": "concept",
+      "objective": "描述公司首次公开发行证券的筹资过程",
+      "lesson_anchor": "lessons/unit-01/01-F.md#node-K-01-F-01",
+      "assessment_id": "Q-01-F-01",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-F-02",
+      "lesson_id": "01-F",
+      "title": "证券流通与投资者交易",
+      "node_kind": "concept",
+      "objective": "描述已发行证券在投资者之间交易及价格形成",
+      "lesson_anchor": "lessons/unit-01/01-F.md#node-K-01-F-02",
+      "assessment_id": "Q-01-F-02",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-F-03",
+      "lesson_id": "01-F",
+      "title": "两类市场的资金及权利流",
+      "node_kind": "concept",
+      "objective": "标注一级和二级市场中资金流与证券权利流",
+      "lesson_anchor": "lessons/unit-01/01-F.md#node-K-01-F-03",
+      "assessment_id": "Q-01-F-03",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-G-01",
+      "lesson_id": "01-G",
+      "title": "资金、证券、参与者的综合图示",
+      "node_kind": "integration",
+      "objective": "综合绘制资金、证券与机构职责网络并说明连接类型",
+      "lesson_anchor": "lessons/unit-01/01-G.md#node-K-01-G-01",
+      "assessment_id": "Q-01-G-01",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-G-02",
+      "lesson_id": "01-G",
+      "title": "股票债券与融资情景分析",
+      "node_kind": "integration",
+      "objective": "在新情境中比较股债与融资路径并阐明风险",
+      "lesson_anchor": "lessons/unit-01/01-G.md#node-K-01-G-02",
+      "assessment_id": "Q-01-G-02",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-G-03",
+      "lesson_id": "01-G",
+      "title": "独立作业与100分验收",
+      "node_kind": "checkpoint",
+      "objective": "独立提交结构图和综合案例并达到单元验收标准",
+      "lesson_anchor": "lessons/unit-01/01-G.md#node-K-01-G-03",
+      "assessment_id": "Q-01-G-03",
+      "status": "planned"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "K-01-A-01",
+      "target_id": "K-01-A-02",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核"
+    },
+    {
+      "source_id": "K-01-A-02",
+      "target_id": "K-01-A-03",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核"
+    },
+    {
+      "source_id": "K-01-A-03",
+      "target_id": "K-01-B-01",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核"
+    },
+    {
+      "source_id": "K-01-A-03",
+      "target_id": "K-01-B-02",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核"
+    },
+    {
+      "source_id": "K-01-B-01",
+      "target_id": "K-01-B-03",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核"
+    },
+    {
+      "source_id": "K-01-B-02",
+      "target_id": "K-01-B-03",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核"
+    },
+    {
+      "source_id": "K-01-B-03",
+      "target_id": "K-01-C-01",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核"
+    },
+    {
+      "source_id": "K-01-B-03",
+      "target_id": "K-01-C-02",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核"
+    },
+    {
+      "source_id": "K-01-C-01",
+      "target_id": "K-01-C-03",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核"
+    },
+    {
+      "source_id": "K-01-C-02",
+      "target_id": "K-01-C-03",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核"
+    },
+    {
+      "source_id": "K-01-C-01",
+      "target_id": "K-01-D-01",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核"
+    },
+    {
+      "source_id": "K-01-C-02",
+      "target_id": "K-01-D-01",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核"
+    },
+    {
+      "source_id": "K-01-D-01",
+      "target_id": "K-01-D-02",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核"
+    },
+    {
+      "source_id": "K-01-D-01",
+      "target_id": "K-01-D-03",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核"
+    },
+    {
+      "source_id": "K-01-A-03",
+      "target_id": "K-01-E-01",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核"
+    },
+    {
+      "source_id": "K-01-E-01",
+      "target_id": "K-01-E-02",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核"
+    },
+    {
+      "source_id": "K-01-E-01",
+      "target_id": "K-01-E-03",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核"
+    },
+    {
+      "source_id": "K-01-C-01",
+      "target_id": "K-01-F-01",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核"
+    },
+    {
+      "source_id": "K-01-E-01",
+      "target_id": "K-01-F-01",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核"
+    },
+    {
+      "source_id": "K-01-F-01",
+      "target_id": "K-01-F-02",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核"
+    },
+    {
+      "source_id": "K-01-F-02",
+      "target_id": "K-01-F-03",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核"
+    },
+    {
+      "source_id": "K-01-B-02",
+      "target_id": "K-01-F-03",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核"
+    },
+    {
+      "source_id": "K-01-A-03",
+      "target_id": "K-01-G-01",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核"
+    },
+    {
+      "source_id": "K-01-E-03",
+      "target_id": "K-01-G-01",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核"
+    },
+    {
+      "source_id": "K-01-F-03",
+      "target_id": "K-01-G-01",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核"
+    },
+    {
+      "source_id": "K-01-B-03",
+      "target_id": "K-01-G-02",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核"
+    },
+    {
+      "source_id": "K-01-C-03",
+      "target_id": "K-01-G-02",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核"
+    },
+    {
+      "source_id": "K-01-D-03",
+      "target_id": "K-01-G-02",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核"
+    },
+    {
+      "source_id": "K-01-G-01",
+      "target_id": "K-01-G-03",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核"
+    },
+    {
+      "source_id": "K-01-G-02",
+      "target_id": "K-01-G-03",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核"
+    },
+    {
+      "source_id": "K-01-B-02",
+      "target_id": "K-01-F-03",
+      "relation": "related_to",
+      "rationale": "两种融资路径可联系一级和二级市场资金流"
+    },
+    {
+      "source_id": "K-01-C-01",
+      "target_id": "K-01-C-02",
+      "relation": "contrasts_with",
+      "rationale": "股权与债权成对比较"
+    },
+    {
+      "source_id": "K-01-D-02",
+      "target_id": "K-01-C-01",
+      "relation": "related_to",
+      "rationale": "股票ETF底层资产可能包含普通股"
+    },
+    {
+      "source_id": "K-01-E-02",
+      "target_id": "K-01-E-03",
+      "relation": "contrasts_with",
+      "rationale": "交易组织与登记结算职责不同"
+    },
+    {
+      "source_id": "K-01-B-03",
+      "target_id": "K-01-F-01",
+      "relation": "applies_to",
+      "rationale": "发行股票融资是首次发行市场案例"
+    }
+  ]
+}
