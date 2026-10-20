@@ -1,7 +1,7 @@
 ﻿node_id,lesson_id,title,node_kind,objective,estimate_minutes,artifact,lesson_anchor,assessment_id,source_ids,status
-K-01-A-01,01-A,货币与储蓄的基本作用,concept,说明货币的三项基本职能并举例区分储蓄与投资,15,金融市场资金流向图,lessons/unit-01/01-A.md#node-K-01-A-01,Q-01-A-01,SRC-IMF-01;SRC-IMF-02;SRC-IMF-03,planned
-K-01-A-02,01-A,资金盈余方与资金需求方,concept,根据家庭与企业情境识别资金盈余方和资金需求方,15,金融市场资金流向图,lessons/unit-01/01-A.md#node-K-01-A-02,Q-01-A-02,SRC-IMF-01;SRC-IMF-02;SRC-IMF-03,planned
-K-01-A-03,01-A,金融中介与金融体系的主要功能,concept,解释金融中介降低信息和交易成本的两种方式,15,金融市场资金流向图,lessons/unit-01/01-A.md#node-K-01-A-03,Q-01-A-03,SRC-IMF-01;SRC-IMF-02;SRC-IMF-03,planned
+K-01-A-01,01-A,货币与储蓄的基本作用,concept,说明货币三项职能并在具体语境下辨析储蓄与投资,15,金融市场资金流向图,lessons/unit-01/01-A.md#node-K-01-A-01,Q-01-A-01,SRC-ECB-01;SRC-BEA-01,planned
+K-01-A-02,01-A,资金盈余方与资金需求方,concept,根据明确期间的家庭和企业情境识别资金供求并区分个体需求与统计部门净额,15,金融市场资金流向图,lessons/unit-01/01-A.md#node-K-01-A-02,Q-01-A-02,SRC-NBS-01;SRC-NBS-02;SRC-FED-01,planned
+K-01-A-03,01-A,金融中介与金融体系的主要功能,concept,区分储户对银行及银行对企业的两种债权关系并说明两项金融体系功能与一项风险,15,金融市场资金流向图,lessons/unit-01/01-A.md#node-K-01-A-03,Q-01-A-03,SRC-WB-01;SRC-IMF-02;SRC-BOE-01;SRC-FED-01,planned
 K-01-B-01,01-B,银行存贷款的资金流,concept,画出储户、银行、借款企业的债权及资金关系,15,三种融资路径比较表,lessons/unit-01/01-B.md#node-K-01-B-01,Q-01-B-01,SRC-IMF-02;SRC-SZSE-01,planned
 K-01-B-02,01-B,直接融资与间接融资,concept,区分直接融资与间接融资，解释直接融资中的中介服务,15,三种融资路径比较表,lessons/unit-01/01-B.md#node-K-01-B-02,Q-01-B-02,SRC-IMF-02;SRC-SZSE-01,planned
 K-01-B-03,01-B,股票债券银行贷款融资比较,concept,比较股权融资、债务融资和银行贷款的核心权利义务,15,三种融资路径比较表,lessons/unit-01/01-B.md#node-K-01-B-03,Q-01-B-03,SRC-IMF-02;SRC-SZSE-01,planned
