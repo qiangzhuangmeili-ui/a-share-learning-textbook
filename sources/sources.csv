@@ -1,5 +1,5 @@
 ﻿source_id,title,publisher,url,published_date,accessed_date,jurisdiction,locator,license,verification_status,remarks
-SRC-IMF-01,What Is Money?,IMF,https://www.imf.org/external/pubs/ft/fandd/2012/09/basics.htm,2012-09,2026-10-20,一般金融概念,货币三种功能,未确定,seed-verified-page,发表不代表可整篇转载；使用前逐项定位核验
+SRC-IMF-01,What Is Money?,IMF,https://www.imf.org/external/pubs/ft/fandd/2012/09/basics.htm,2012-09,2026-10-20,一般金融概念,货币三种功能；以物易物,未确定,seed-original-url-403,本轮直接抓取原始HTML返回403；IMF搜索索引与eLibrary书目信息可核对；G2需找到可复核全文
 SRC-IMF-02,Banks: At the Heart of the Matter,IMF,https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/banks,2017-06-15,2026-10-20,一般金融概念,银行储蓄与贷款,未确定,seed-verified-page,发表不代表可整篇转载；使用前逐项定位核验
 SRC-IMF-03,Financial Services: Getting the Goods,IMF,https://www.imf.org/external/pubs/ft/fandd/basics/finserv.htm,,2026-10-20,一般金融概念,金融服务定义,未确定,seed-verified-page,发表不代表可整篇转载；使用前逐项定位核验
 SRC-SZSE-01,走进股票市场,深圳证券交易所,https://investor.szse.cn/warning/t20190410_566127.html,2019-04-10,2026-10-20,中国股票市场,发行与交易,未确定,seed-verified-page,发表不代表可整篇转载；使用前逐项定位核验
