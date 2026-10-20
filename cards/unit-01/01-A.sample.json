@@ -1,0 +1,30 @@
+{
+  "status": "draft-example",
+  "lesson_id": "01-A",
+  "cards": [
+    {
+      "card_id": "CARD-01-A-01",
+      "node_id": "K-01-A-01",
+      "kind": "recall",
+      "front": "请不看资料写出货币的三项基本职能。",
+      "answer_ref": "private-key/CARD-01-A-01",
+      "hint": "分别从交易、计价和跨时间持有价值思考。"
+    },
+    {
+      "card_id": "CARD-01-A-02",
+      "node_id": "K-01-A-02",
+      "kind": "compare",
+      "front": "家庭有闲钱、企业需要扩产时，谁属于资金需求方？解释。",
+      "answer_ref": "private-key/CARD-01-A-02",
+      "hint": ""
+    },
+    {
+      "card_id": "CARD-01-A-03",
+      "node_id": "K-01-A-03",
+      "kind": "apply",
+      "front": "画出储户—银行—企业的债权关系，并解释银行作用。",
+      "answer_ref": "private-key/CARD-01-A-03",
+      "hint": ""
+    }
+  ]
+}

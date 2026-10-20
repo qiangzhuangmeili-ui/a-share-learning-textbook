@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/schemas/progress.schema.json",
+  "title": "Private learner progress example schema",
+  "type": "object",
+  "required": [
+    "learner_key",
+    "records"
+  ],
+  "properties": {
+    "learner_key": {
+      "type": "string"
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "node_id",
+          "status",
+          "review_due",
+          "evidence"
+        ],
+        "properties": {
+          "node_id": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "not_started",
+              "reading",
+              "practiced",
+              "mastered"
+            ]
+          },
+          "review_due": {
+            "type": "boolean"
+          },
+          "last_review_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "type",
+                "timestamp"
+              ],
+              "properties": {
+                "type": {
+                  "enum": [
+                    "self_report",
+                    "assessment",
+                    "artifact_review"
+                  ]
+                },
+                "timestamp": {
+                  "type": "string",
+                  "format": "date-time"
+                },
+                "score": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 100
+                },
+                "verified": {
+                  "type": "boolean"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

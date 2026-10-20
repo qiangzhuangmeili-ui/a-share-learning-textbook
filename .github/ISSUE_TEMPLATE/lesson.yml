@@ -1,0 +1,35 @@
+name: 单课编纂任务
+description: 跟踪单课从资料到发布的完整流程
+title: "[Lesson] 01-A："
+labels: ["type:lesson"]
+body:
+  - type: input
+    id: lesson
+    attributes:
+      label: 课号
+      placeholder: "01-A"
+    validations:
+      required: true
+  - type: textarea
+    id: outputs
+    attributes:
+      label: 学习目标及验收产出
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 已登记来源ID/资料缺口
+  - type: checkboxes
+    id: process
+    attributes:
+      label: 制作流程
+      options:
+        - label: G0 立项与目标
+        - label: G1 来源登记
+        - label: G2 证据映射
+        - label: G3 教学设计
+        - label: G4 教材初稿
+        - label: G5 练习和考核
+        - label: G6 审稿与试学
+        - label: G7 发布
