@@ -80,6 +80,5 @@ check("3.5万元" in rubric and "2.5万元" in rubric,
 check(RUBRIC.exists() and REVIEW.exists(), "G5 reviewer files missing")
 check("reviews/01-A-instructor-rubric.md" not in json.dumps(obj, ensure_ascii=False),
       "Actual instructor path exposed to student card payload")
-check("3个知识节点" not in lesson or True, "No-op")
 print(f"OK: {len(nodes)} node IDs; {len(cards)} student cards; "
       f"3 core assessments + 1 cross-node transfer; private answer refs only")
