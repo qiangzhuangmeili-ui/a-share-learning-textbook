@@ -17,3 +17,5 @@ jobs:
         run: python scripts/validate_assessment.py
       - name: Validate 01-A mandatory skill gates and synthetic scoring regressions
         run: python scripts/validate_mastery_gates.py
+      - name: Verify student-only export allowlist and teacher-data exclusion
+        run: python scripts/build_student_bundle.py --check-only
