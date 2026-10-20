@@ -19,3 +19,5 @@ jobs:
         run: python scripts/validate_mastery_gates.py
       - name: Verify student-only export allowlist and teacher-data exclusion
         run: python scripts/build_student_bundle.py --check-only
+      - name: Validate 01-A accessible student HTML preview
+        run: python scripts/build_reading_preview.py --out /tmp/01-A-g6-html
