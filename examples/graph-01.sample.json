@@ -6,7 +6,7 @@
       "lesson_id": "01-A",
       "title": "货币与储蓄的基本作用",
       "node_kind": "concept",
-      "objective": "说明货币的三项基本职能并举例区分储蓄与投资",
+      "objective": "说明货币三项职能并在具体语境下辨析储蓄与投资",
       "lesson_anchor": "lessons/unit-01/01-A.md#node-K-01-A-01",
       "assessment_id": "Q-01-A-01",
       "status": "planned"
@@ -16,7 +16,7 @@
       "lesson_id": "01-A",
       "title": "资金盈余方与资金需求方",
       "node_kind": "concept",
-      "objective": "根据家庭与企业情境识别资金盈余方和资金需求方",
+      "objective": "根据明确期间的家庭和企业情境识别资金供求并区分个体需求与统计部门净额",
       "lesson_anchor": "lessons/unit-01/01-A.md#node-K-01-A-02",
       "assessment_id": "Q-01-A-02",
       "status": "planned"
@@ -26,7 +26,7 @@
       "lesson_id": "01-A",
       "title": "金融中介与金融体系的主要功能",
       "node_kind": "concept",
-      "objective": "解释金融中介降低信息和交易成本的两种方式",
+      "objective": "区分储户对银行及银行对企业的两种债权关系并说明两项金融体系功能与一项风险",
       "lesson_anchor": "lessons/unit-01/01-A.md#node-K-01-A-03",
       "assessment_id": "Q-01-A-03",
       "status": "planned"
@@ -216,14 +216,14 @@
     {
       "source_id": "K-01-A-01",
       "target_id": "K-01-A-02",
-      "relation": "requires",
-      "rationale": "编辑提出的建议先修顺序；正式发表前复核"
+      "relation": "related_to",
+      "rationale": "货币职能有助于理解资金融通但不是判断一定时期资金余缺的必要先修知识；保留建议阅读顺序"
     },
     {
       "source_id": "K-01-A-02",
       "target_id": "K-01-A-03",
       "relation": "requires",
-      "rationale": "编辑提出的建议先修顺序；正式发表前复核"
+      "rationale": "先识别资金提供者和融资需求者便于分析中介如何处理信息与契约问题；此为推荐先修不应锁定访问"
     },
     {
       "source_id": "K-01-A-03",
