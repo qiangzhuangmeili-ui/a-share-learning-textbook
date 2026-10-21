@@ -105,7 +105,7 @@ for node in nodes.values():
     require(lesson.count(f'id="node-{node["node_id"]}"') == 1,
             "Node anchor absent or duplicated in textbook")
     exam_id = node["assessment_id"]
-    require(exam.count(f"({exam_id}") >= 1, "Matching independent exam section missing")
+    require(exam_id in exam, "Matching independent exam section missing")
     require(exam_id in items and items[exam_id]["node_id"] == node["node_id"],
             "Exam item and node mapping mismatch")
 require("Q-01-B-X01" in exam, "Cross-node optional exercise absent")
