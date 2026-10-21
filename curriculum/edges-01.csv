@@ -1,6 +1,6 @@
 ﻿source_id,target_id,relation,rationale,status
-K-01-A-01,K-01-A-02,requires,编辑提出的建议先修顺序；正式发表前复核,planned
-K-01-A-02,K-01-A-03,requires,编辑提出的建议先修顺序；正式发表前复核,planned
+K-01-A-01,K-01-A-02,related_to,货币职能有助于理解资金融通但不是判断一定时期资金余缺的必要先修知识；保留建议阅读顺序,planned
+K-01-A-02,K-01-A-03,requires,先识别资金提供者和融资需求者便于分析中介如何处理信息与契约问题；此为推荐先修不应锁定访问,planned
 K-01-A-03,K-01-B-01,requires,编辑提出的建议先修顺序；正式发表前复核,planned
 K-01-A-03,K-01-B-02,requires,编辑提出的建议先修顺序；正式发表前复核,planned
 K-01-B-01,K-01-B-03,requires,编辑提出的建议先修顺序；正式发表前复核,planned
