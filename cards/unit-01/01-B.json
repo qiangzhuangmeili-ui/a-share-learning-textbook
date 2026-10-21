@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "status": "draft-g5-pending-review",
   "lesson_id": "01-B",
-  "based_on_lesson_version": "0.1",
+  "based_on_lesson_version": "0.2",
   "content_standard": "docs/CONTENT_STANDARD.md V0.4",
   "student_facing": true,
   "assessment_policy": {
@@ -13,7 +13,11 @@
     "independent_exam": "assessment/unit-01/01-B.md",
     "grading_reference": "separate restricted private instructor vault (not embedded or downloadable with cards)",
     "semantic_grading": "human_assessor_only",
-    "learner_progress": "authorized private learner records; never commit real responses to textbook repository"
+    "learner_progress": "authorized private learner records; never commit real responses to textbook repository",
+    "single_final_exam_within_lesson_60min": true,
+    "estimated_exam_minutes": 10,
+    "timing_status": "provisional-awaiting-real-beginner-trial",
+    "issuance_sales_terminology": "elective-not-tested"
   },
   "cards": [
     {
@@ -71,10 +75,10 @@
       "difficulty": 3,
       "answer_format": "双方案辨析及一句理由",
       "front": "假设一家股份公司已经具备各自方案所需条件：方案甲向商业银行借款700万元；方案乙向投资者发行新股筹集700万元，并请证券公司提供承销服务。请分别判断两条融资路径的类别，并解释券商在方案乙中的作用是否自动改变融资类别。",
-      "hint": "区分融资渠道和证券的销售服务；有一家机构参与，并不能仅凭名称判断谁持有哪一种权利。",
+      "hint": "判断融资类别时，先看谁取得对融资公司的贷款债权或股份权利；证券公司是否参与销售不是唯一标准。",
       "common_mistake_tags": [
         "B-BROKER-EQUALS-BANK",
-        "B-ISSUE-VS-FINANCING"
+        "B-CLASSIFY-WITH-BROKER"
       ],
       "reveal_hint": "after_initial_response",
       "learning_anchor": "lessons/unit-01/01-B.md#node-K-01-B-02",
@@ -127,7 +131,7 @@
       "hint": "分为两份银行合同、发行证券融资、三种出资权利三个层次作图，不要求解释发行审核的细节。",
       "common_mistake_tags": [
         "B-CONTRACT-CONFLATION",
-        "B-ISSUE-VS-FINANCING",
+        "B-CLASSIFY-WITH-BROKER",
         "B-REGISTRATION-GUARANTEE",
         "B-STOCK-REPAYMENT"
       ],

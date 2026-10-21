@@ -37,17 +37,17 @@
         "B2_LOAN_INDIRECT": 1,
         "B2_SECURITY_DIRECT": 1,
         "B2_BROKER_SERVICE": 1,
-        "B2_ISSUANCE_DISTINCT": 1
+        "B2_CLASSIFY_BY_RIGHTS": 1
       },
       "critical_error_tags": [
         "B-BROKER-EQUALS-BANK",
-        "B-ISSUE-VS-FINANCING"
+        "B-CLASSIFY-WITH-BROKER"
       ],
       "required_skills": [
         "B2_LOAN_INDIRECT",
         "B2_SECURITY_DIRECT",
         "B2_BROKER_SERVICE",
-        "B2_ISSUANCE_DISTINCT"
+        "B2_CLASSIFY_BY_RIGHTS"
       ]
     },
     "Q-01-B-03": {
@@ -74,5 +74,8 @@
         "B3_ISSUER_ELIGIBILITY"
       ]
     }
-  }
+  },
+  "assessment_version": "0.2",
+  "exam_timing_policy": "one final assessment in the 60-minute lesson, 2+3+5 minutes provisional",
+  "issuance_sales_terminology": "elective, not a mandatory scoring skill"
 }
