@@ -6,6 +6,7 @@ Structural checks only. They cannot judge real students' free-text answers.
 import csv
 import json
 import math
+import re
 from collections import Counter
 from pathlib import Path
 
@@ -44,6 +45,26 @@ require(not (ROOT / "rubrics/01-B.md").exists(),
 require(REVIEW.exists(), "G5 editorial review record missing")
 lesson, exam, cards_data = text(LESSON), text(EXAM), data(CARDS)
 contract, fixtures = data(CONTRACT), data(FIXTURES)
+
+# Student Markdown may retain hidden machine metadata for curriculum linking,
+# but G-stage codes and Q IDs must not appear in actual reader-facing text.
+def rendered_reader_text(markdown):
+    without_comments = re.sub(r"<!--[\\s\\S]*?-->", "", markdown)
+    return re.sub(r"<[^>]+>", "", without_comments)
+
+
+for material, label in ((lesson, "lesson"), (exam, "assessment")):
+    visible = rendered_reader_text(material)
+    require(re.search(r"(?<![A-Za-z0-9])(?:G[0-7]|Q-01-B-(?:X)?[0-9]+)\\b",
+                      visible) is None,
+            "Internal editor or exam IDs leaked to student-visible " + label)
+require("<!-- assessment_id: Q-01-B-01;" in exam and
+        "<!-- assessment_id: Q-01-B-02;" in exam and
+        "<!-- assessment_id: Q-01-B-03;" in exam and
+        "<!-- assessment_id: Q-01-B-X01;" in exam,
+        "Missing hidden assessment-to-node map for four student exercises")
+require("无需花时间手绘表格" in exam,
+        "Q3 has not been preformatted to reduce drawing overhead")
 
 require(cards_data["lesson_id"] == "01-B" and cards_data["student_facing"] is True,
         "Student card metadata invalid")
