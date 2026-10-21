@@ -20,3 +20,12 @@
 - **校验命令及结果**：本轮新加`python scripts/validate_01_b_assessment.py`至`.github/workflows/validate-curriculum.yml`。它针对三节点7张卡+三正式题+18套合成评分案例建立静态断言，同时检查编纂工作树不存在本课教师答案。**运行结果要从新学生题PR head上的实际GitHub Actions回读**；该脚本无法判别自然语言回答正确程度。
 - **任务门禁**：G5学生活动及独立教师量规已经编制成**两库待审草稿**；不把文件写入等同出版审定，不自动合并、不公开、不给用户伪造`mastered`。
 - **下一角色、必读输入与仅允许工作**：建议先由G5编辑进行基本审阅，再交07独立审稿角色，必读`prompts/roles/07_INDEPENDENT_REVIEWER.md`、`lessons/unit-01/01-B.md`、`cards/unit-01/01-B.json`、`assessment/unit-01/01-B.md`、`reviews/01-B-grading-contract.json`、`reviews/01-B-mastery-regression.json`、`reviews/01-B-assessment-review.md`、`sources/claim-ledgers/01-B.csv`、`reviews/01-B-g4-preflight.md`与G3图谱。只对已有事实/中文/测试/答案隔离做真实独立检查并开整改Issue；如需阅卷参考必须由获授权者在独立Private Vault审查。至少完成独立中文、金融来源与真实试学/可访问性/版权要件后才可评≥90及G7。
+
+
+## 最终GitHub追加核查（2026-10-21）
+
+- 实际学生题**Draft PR #49** `https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/49`，首次head `cbd4fce174161fc053da97519e37af176efc4ee7`；base `draft/01-B-reader-textbook`，8个文件；最终head已包含题号全角括号兼容小修commit `18861c1d17b68e86921b64df85255e04932c8ca9`，后续文档更新以实际GitHub PR最新head为准。
+- 本轮自动验证异常：Actions run `39529276683` failure，最新run `39529458725` failure，并重试同run attempt2仍failure。GitHub jobs显示 `steps=[]` 且 `runner_name=""`，未进入任何Python测试步骤，job log不可获得（BlobNotFound），**根因未定**；不得对外标注CI通过。
+- 替代检查：通过GitHub实时读取7个核心学生/规则文件，独立JS遍历校验7张卡、3个知识点、3正式题、4类卡片及锚点，合成测试18例结果**6通过/12阻断、0结构违例**。这并不能替代缺失的真实GitHub Actions Python执行或授权人员的自然语言答卷评判。
+- 教师Vault `rubrics/01-B.md`在独立Private仓库的Draft PR #1，已再次核查学生编纂和教师库二者 `visibility=private`；两库均未合并。
+- **交接阻断**：后续AI审稿必须先排查CI未运行问题，真实运行新增Python验证，再检查金融与中文内容、用户试答耗时和评分公平；不能把上游G4初稿原则认可等同G6或G7通过。
