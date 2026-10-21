@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "01-B",
+  "status": "draft-human-review-required",
+  "instructor_answer_source": "separate private instructor vault (not in the compiling repo or student export)",
+  "student_payload_contains_reference_answers": false,
+  "threshold": 3,
+  "score_maximum": 4,
+  "mandatory_skill_policy": "all required skills must be independently evidenced",
+  "critical_error_policy": "no critical misconceptions",
+  "semantic_grading": "human_assessor_only",
+  "item_pass_rule": "score >= 3 AND every required_skills flag true AND critical_errors empty",
+  "publish_student_bundle": false,
+  "items": {
+    "Q-01-B-01": {
+      "node_id": "K-01-B-01",
+      "criterion_weights": {
+        "B1_DEPOSIT_COUNTERPARTY": 1,
+        "B1_LOAN_COUNTERPARTY": 1,
+        "B1_SEPARATE_CONTRACTS": 1,
+        "B1_NO_MECHANICAL_RELEN": 1
+      },
+      "critical_error_tags": [
+        "B-CONTRACT-CONFLATION",
+        "B-MECHANICAL-RELEN"
+      ],
+      "required_skills": [
+        "B1_DEPOSIT_COUNTERPARTY",
+        "B1_LOAN_COUNTERPARTY",
+        "B1_SEPARATE_CONTRACTS",
+        "B1_NO_MECHANICAL_RELEN"
+      ]
+    },
+    "Q-01-B-02": {
+      "node_id": "K-01-B-02",
+      "criterion_weights": {
+        "B2_LOAN_INDIRECT": 1,
+        "B2_SECURITY_DIRECT": 1,
+        "B2_BROKER_SERVICE": 1,
+        "B2_CLASSIFY_BY_RIGHTS": 1
+      },
+      "critical_error_tags": [
+        "B-BROKER-EQUALS-BANK",
+        "B-CLASSIFY-WITH-BROKER"
+      ],
+      "required_skills": [
+        "B2_LOAN_INDIRECT",
+        "B2_SECURITY_DIRECT",
+        "B2_BROKER_SERVICE",
+        "B2_CLASSIFY_BY_RIGHTS"
+      ]
+    },
+    "Q-01-B-03": {
+      "node_id": "K-01-B-03",
+      "criterion_weights": {
+        "B3_STOCK_RIGHTS": 1,
+        "B3_BOND_RIGHTS": 0.5,
+        "B3_LOAN_RIGHTS": 0.5,
+        "B3_REPAYMENT_DIFFERENCE": 1,
+        "B3_DEFAULT_NOT_GUARANTEED": 0.5,
+        "B3_ISSUER_ELIGIBILITY": 0.5
+      },
+      "critical_error_tags": [
+        "B-STOCK-REPAYMENT",
+        "B-REGISTRATION-GUARANTEE",
+        "B-AUTOMATIC-ELIGIBILITY"
+      ],
+      "required_skills": [
+        "B3_STOCK_RIGHTS",
+        "B3_BOND_RIGHTS",
+        "B3_LOAN_RIGHTS",
+        "B3_REPAYMENT_DIFFERENCE",
+        "B3_DEFAULT_NOT_GUARANTEED",
+        "B3_ISSUER_ELIGIBILITY"
+      ]
+    }
+  },
+  "assessment_version": "0.2",
+  "exam_timing_policy": "one final assessment in the 60-minute lesson, 2+3+5 minutes provisional",
+  "issuance_sales_terminology": "elective, not a mandatory scoring skill"
+}
