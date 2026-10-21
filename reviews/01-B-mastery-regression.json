@@ -1,0 +1,421 @@
+{
+  "status": "synthetic-review-only",
+  "lesson_id": "01-B",
+  "score_threshold": 3,
+  "maximum_score": 4,
+  "grading_basis": "synthetic criterion marks and independently observed skills for logic regression; NOT real students; NO natural-language auto-grading",
+  "criteria_weights": {
+    "Q-01-B-01": {
+      "B1_DEPOSIT_COUNTERPARTY": 1,
+      "B1_LOAN_COUNTERPARTY": 1,
+      "B1_SEPARATE_CONTRACTS": 1,
+      "B1_NO_MECHANICAL_RELEN": 1
+    },
+    "Q-01-B-02": {
+      "B2_LOAN_INDIRECT": 1,
+      "B2_SECURITY_DIRECT": 1,
+      "B2_BROKER_SERVICE": 1,
+      "B2_ISSUANCE_DISTINCT": 1
+    },
+    "Q-01-B-03": {
+      "B3_STOCK_RIGHTS": 1,
+      "B3_BOND_RIGHTS": 0.5,
+      "B3_LOAN_RIGHTS": 0.5,
+      "B3_REPAYMENT_DIFFERENCE": 1,
+      "B3_DEFAULT_NOT_GUARANTEED": 0.5,
+      "B3_ISSUER_ELIGIBILITY": 0.5
+    }
+  },
+  "cases": [
+    {
+      "id": "B1_FULL",
+      "item_id": "Q-01-B-01",
+      "points": {
+        "B1_DEPOSIT_COUNTERPARTY": 1,
+        "B1_LOAN_COUNTERPARTY": 1,
+        "B1_SEPARATE_CONTRACTS": 1,
+        "B1_NO_MECHANICAL_RELEN": 1
+      },
+      "observed": {
+        "B1_DEPOSIT_COUNTERPARTY": true,
+        "B1_LOAN_COUNTERPARTY": true,
+        "B1_SEPARATE_CONTRACTS": true,
+        "B1_NO_MECHANICAL_RELEN": true
+      },
+      "critical_errors": [],
+      "expected_score": 4,
+      "expected_pass": true,
+      "rationale": "两份合同和银行借贷边界均完整"
+    },
+    {
+      "id": "B1_PARTIAL_ALL",
+      "item_id": "Q-01-B-01",
+      "points": {
+        "B1_DEPOSIT_COUNTERPARTY": 1,
+        "B1_LOAN_COUNTERPARTY": 1,
+        "B1_SEPARATE_CONTRACTS": 0.5,
+        "B1_NO_MECHANICAL_RELEN": 0.5
+      },
+      "observed": {
+        "B1_DEPOSIT_COUNTERPARTY": true,
+        "B1_LOAN_COUNTERPARTY": true,
+        "B1_SEPARATE_CONTRACTS": true,
+        "B1_NO_MECHANICAL_RELEN": true
+      },
+      "critical_errors": [],
+      "expected_score": 3,
+      "expected_pass": true,
+      "rationale": "部分表达不完整但均有清楚的实际表现且得3分"
+    },
+    {
+      "id": "B1_MISSING_CONTRACT",
+      "item_id": "Q-01-B-01",
+      "points": {
+        "B1_DEPOSIT_COUNTERPARTY": 1,
+        "B1_LOAN_COUNTERPARTY": 1,
+        "B1_SEPARATE_CONTRACTS": 0,
+        "B1_NO_MECHANICAL_RELEN": 1
+      },
+      "observed": {
+        "B1_DEPOSIT_COUNTERPARTY": true,
+        "B1_LOAN_COUNTERPARTY": true,
+        "B1_SEPARATE_CONTRACTS": false,
+        "B1_NO_MECHANICAL_RELEN": true
+      },
+      "critical_errors": [],
+      "expected_score": 3,
+      "expected_pass": false,
+      "rationale": "3分但没有独立识别两个合同"
+    },
+    {
+      "id": "B1_MISSING_BOUNDARY",
+      "item_id": "Q-01-B-01",
+      "points": {
+        "B1_DEPOSIT_COUNTERPARTY": 1,
+        "B1_LOAN_COUNTERPARTY": 1,
+        "B1_SEPARATE_CONTRACTS": 1,
+        "B1_NO_MECHANICAL_RELEN": 0
+      },
+      "observed": {
+        "B1_DEPOSIT_COUNTERPARTY": true,
+        "B1_LOAN_COUNTERPARTY": true,
+        "B1_SEPARATE_CONTRACTS": true,
+        "B1_NO_MECHANICAL_RELEN": false
+      },
+      "critical_errors": [],
+      "expected_score": 3,
+      "expected_pass": false,
+      "rationale": "3分但没有消除机械转贷误解"
+    },
+    {
+      "id": "B1_HIGH_CRITICAL",
+      "item_id": "Q-01-B-01",
+      "points": {
+        "B1_DEPOSIT_COUNTERPARTY": 1,
+        "B1_LOAN_COUNTERPARTY": 1,
+        "B1_SEPARATE_CONTRACTS": 1,
+        "B1_NO_MECHANICAL_RELEN": 1
+      },
+      "observed": {
+        "B1_DEPOSIT_COUNTERPARTY": true,
+        "B1_LOAN_COUNTERPARTY": true,
+        "B1_SEPARATE_CONTRACTS": true,
+        "B1_NO_MECHANICAL_RELEN": true
+      },
+      "critical_errors": [
+        "B-CONTRACT-CONFLATION"
+      ],
+      "expected_score": 4,
+      "expected_pass": false,
+      "rationale": "4分仍显著把存款人当公司债权人"
+    },
+    {
+      "id": "B1_LOW_SCORE",
+      "item_id": "Q-01-B-01",
+      "points": {
+        "B1_DEPOSIT_COUNTERPARTY": 0.5,
+        "B1_LOAN_COUNTERPARTY": 0.5,
+        "B1_SEPARATE_CONTRACTS": 0.5,
+        "B1_NO_MECHANICAL_RELEN": 0.5
+      },
+      "observed": {
+        "B1_DEPOSIT_COUNTERPARTY": true,
+        "B1_LOAN_COUNTERPARTY": true,
+        "B1_SEPARATE_CONTRACTS": true,
+        "B1_NO_MECHANICAL_RELEN": true
+      },
+      "critical_errors": [],
+      "expected_score": 2,
+      "expected_pass": false,
+      "rationale": "四项都略有表现但仅2分"
+    },
+    {
+      "id": "B2_FULL",
+      "item_id": "Q-01-B-02",
+      "points": {
+        "B2_LOAN_INDIRECT": 1,
+        "B2_SECURITY_DIRECT": 1,
+        "B2_BROKER_SERVICE": 1,
+        "B2_ISSUANCE_DISTINCT": 1
+      },
+      "observed": {
+        "B2_LOAN_INDIRECT": true,
+        "B2_SECURITY_DIRECT": true,
+        "B2_BROKER_SERVICE": true,
+        "B2_ISSUANCE_DISTINCT": true
+      },
+      "critical_errors": [],
+      "expected_score": 4,
+      "expected_pass": true,
+      "rationale": "银行贷款发行债券及中介角色完整"
+    },
+    {
+      "id": "B2_PARTIAL_ALL",
+      "item_id": "Q-01-B-02",
+      "points": {
+        "B2_LOAN_INDIRECT": 0.5,
+        "B2_SECURITY_DIRECT": 1,
+        "B2_BROKER_SERVICE": 0.5,
+        "B2_ISSUANCE_DISTINCT": 1
+      },
+      "observed": {
+        "B2_LOAN_INDIRECT": true,
+        "B2_SECURITY_DIRECT": true,
+        "B2_BROKER_SERVICE": true,
+        "B2_ISSUANCE_DISTINCT": true
+      },
+      "critical_errors": [],
+      "expected_score": 3,
+      "expected_pass": true,
+      "rationale": "仍有四项实质表现且达到3分"
+    },
+    {
+      "id": "B2_MISSING_SERVICE",
+      "item_id": "Q-01-B-02",
+      "points": {
+        "B2_LOAN_INDIRECT": 1,
+        "B2_SECURITY_DIRECT": 1,
+        "B2_BROKER_SERVICE": 0,
+        "B2_ISSUANCE_DISTINCT": 1
+      },
+      "observed": {
+        "B2_LOAN_INDIRECT": true,
+        "B2_SECURITY_DIRECT": true,
+        "B2_BROKER_SERVICE": false,
+        "B2_ISSUANCE_DISTINCT": true
+      },
+      "critical_errors": [],
+      "expected_score": 3,
+      "expected_pass": false,
+      "rationale": "3分但没解释承销服务"
+    },
+    {
+      "id": "B2_MISSING_ISSUE",
+      "item_id": "Q-01-B-02",
+      "points": {
+        "B2_LOAN_INDIRECT": 1,
+        "B2_SECURITY_DIRECT": 1,
+        "B2_BROKER_SERVICE": 1,
+        "B2_ISSUANCE_DISTINCT": 0
+      },
+      "observed": {
+        "B2_LOAN_INDIRECT": true,
+        "B2_SECURITY_DIRECT": true,
+        "B2_BROKER_SERVICE": true,
+        "B2_ISSUANCE_DISTINCT": false
+      },
+      "critical_errors": [],
+      "expected_score": 3,
+      "expected_pass": false,
+      "rationale": "3分但混淆融资与发行销售分类"
+    },
+    {
+      "id": "B2_HIGH_CRITICAL",
+      "item_id": "Q-01-B-02",
+      "points": {
+        "B2_LOAN_INDIRECT": 1,
+        "B2_SECURITY_DIRECT": 1,
+        "B2_BROKER_SERVICE": 1,
+        "B2_ISSUANCE_DISTINCT": 1
+      },
+      "observed": {
+        "B2_LOAN_INDIRECT": true,
+        "B2_SECURITY_DIRECT": true,
+        "B2_BROKER_SERVICE": true,
+        "B2_ISSUANCE_DISTINCT": true
+      },
+      "critical_errors": [
+        "B-BROKER-EQUALS-BANK"
+      ],
+      "expected_score": 4,
+      "expected_pass": false,
+      "rationale": "4分仍把券商参与等同通过银行融资"
+    },
+    {
+      "id": "B2_LOW_SCORE",
+      "item_id": "Q-01-B-02",
+      "points": {
+        "B2_LOAN_INDIRECT": 0.5,
+        "B2_SECURITY_DIRECT": 0.5,
+        "B2_BROKER_SERVICE": 0.5,
+        "B2_ISSUANCE_DISTINCT": 0.5
+      },
+      "observed": {
+        "B2_LOAN_INDIRECT": true,
+        "B2_SECURITY_DIRECT": true,
+        "B2_BROKER_SERVICE": true,
+        "B2_ISSUANCE_DISTINCT": true
+      },
+      "critical_errors": [],
+      "expected_score": 2,
+      "expected_pass": false,
+      "rationale": "四项都有弱表现但仅2分"
+    },
+    {
+      "id": "B3_FULL",
+      "item_id": "Q-01-B-03",
+      "points": {
+        "B3_STOCK_RIGHTS": 1,
+        "B3_BOND_RIGHTS": 0.5,
+        "B3_LOAN_RIGHTS": 0.5,
+        "B3_REPAYMENT_DIFFERENCE": 1,
+        "B3_DEFAULT_NOT_GUARANTEED": 0.5,
+        "B3_ISSUER_ELIGIBILITY": 0.5
+      },
+      "observed": {
+        "B3_STOCK_RIGHTS": true,
+        "B3_BOND_RIGHTS": true,
+        "B3_LOAN_RIGHTS": true,
+        "B3_REPAYMENT_DIFFERENCE": true,
+        "B3_DEFAULT_NOT_GUARANTEED": true,
+        "B3_ISSUER_ELIGIBILITY": true
+      },
+      "critical_errors": [],
+      "expected_score": 4,
+      "expected_pass": true,
+      "rationale": "三工具权利及偿还风险发行资格均完整"
+    },
+    {
+      "id": "B3_PARTIAL_ALL",
+      "item_id": "Q-01-B-03",
+      "points": {
+        "B3_STOCK_RIGHTS": 0.5,
+        "B3_BOND_RIGHTS": 0.5,
+        "B3_LOAN_RIGHTS": 0.5,
+        "B3_REPAYMENT_DIFFERENCE": 0.5,
+        "B3_DEFAULT_NOT_GUARANTEED": 0.5,
+        "B3_ISSUER_ELIGIBILITY": 0.5
+      },
+      "observed": {
+        "B3_STOCK_RIGHTS": true,
+        "B3_BOND_RIGHTS": true,
+        "B3_LOAN_RIGHTS": true,
+        "B3_REPAYMENT_DIFFERENCE": true,
+        "B3_DEFAULT_NOT_GUARANTEED": true,
+        "B3_ISSUER_ELIGIBILITY": true
+      },
+      "critical_errors": [],
+      "expected_score": 3,
+      "expected_pass": true,
+      "rationale": "各项能力均有证据、总分3"
+    },
+    {
+      "id": "B3_MISS_RISK",
+      "item_id": "Q-01-B-03",
+      "points": {
+        "B3_STOCK_RIGHTS": 1,
+        "B3_BOND_RIGHTS": 0.5,
+        "B3_LOAN_RIGHTS": 0.5,
+        "B3_REPAYMENT_DIFFERENCE": 1,
+        "B3_DEFAULT_NOT_GUARANTEED": 0,
+        "B3_ISSUER_ELIGIBILITY": 0.5
+      },
+      "observed": {
+        "B3_STOCK_RIGHTS": true,
+        "B3_BOND_RIGHTS": true,
+        "B3_LOAN_RIGHTS": true,
+        "B3_REPAYMENT_DIFFERENCE": true,
+        "B3_DEFAULT_NOT_GUARANTEED": false,
+        "B3_ISSUER_ELIGIBILITY": true
+      },
+      "critical_errors": [],
+      "expected_score": 3.5,
+      "expected_pass": false,
+      "rationale": "3.5分但把发行注册后风险遗漏"
+    },
+    {
+      "id": "B3_MISS_ELIGIBILITY",
+      "item_id": "Q-01-B-03",
+      "points": {
+        "B3_STOCK_RIGHTS": 1,
+        "B3_BOND_RIGHTS": 0.5,
+        "B3_LOAN_RIGHTS": 0.5,
+        "B3_REPAYMENT_DIFFERENCE": 1,
+        "B3_DEFAULT_NOT_GUARANTEED": 0.5,
+        "B3_ISSUER_ELIGIBILITY": 0
+      },
+      "observed": {
+        "B3_STOCK_RIGHTS": true,
+        "B3_BOND_RIGHTS": true,
+        "B3_LOAN_RIGHTS": true,
+        "B3_REPAYMENT_DIFFERENCE": true,
+        "B3_DEFAULT_NOT_GUARANTEED": true,
+        "B3_ISSUER_ELIGIBILITY": false
+      },
+      "critical_errors": [],
+      "expected_score": 3.5,
+      "expected_pass": false,
+      "rationale": "3.5分但未体现发行资格限制"
+    },
+    {
+      "id": "B3_MISS_STOCK",
+      "item_id": "Q-01-B-03",
+      "points": {
+        "B3_STOCK_RIGHTS": 0,
+        "B3_BOND_RIGHTS": 0.5,
+        "B3_LOAN_RIGHTS": 0.5,
+        "B3_REPAYMENT_DIFFERENCE": 1,
+        "B3_DEFAULT_NOT_GUARANTEED": 0.5,
+        "B3_ISSUER_ELIGIBILITY": 0.5
+      },
+      "observed": {
+        "B3_STOCK_RIGHTS": false,
+        "B3_BOND_RIGHTS": true,
+        "B3_LOAN_RIGHTS": true,
+        "B3_REPAYMENT_DIFFERENCE": true,
+        "B3_DEFAULT_NOT_GUARANTEED": true,
+        "B3_ISSUER_ELIGIBILITY": true
+      },
+      "critical_errors": [],
+      "expected_score": 3,
+      "expected_pass": false,
+      "rationale": "3分仍没有普通股权利要素"
+    },
+    {
+      "id": "B3_HIGH_CRITICAL",
+      "item_id": "Q-01-B-03",
+      "points": {
+        "B3_STOCK_RIGHTS": 1,
+        "B3_BOND_RIGHTS": 0.5,
+        "B3_LOAN_RIGHTS": 0.5,
+        "B3_REPAYMENT_DIFFERENCE": 1,
+        "B3_DEFAULT_NOT_GUARANTEED": 0.5,
+        "B3_ISSUER_ELIGIBILITY": 0.5
+      },
+      "observed": {
+        "B3_STOCK_RIGHTS": true,
+        "B3_BOND_RIGHTS": true,
+        "B3_LOAN_RIGHTS": true,
+        "B3_REPAYMENT_DIFFERENCE": true,
+        "B3_DEFAULT_NOT_GUARANTEED": true,
+        "B3_ISSUER_ELIGIBILITY": true
+      },
+      "critical_errors": [
+        "B-REGISTRATION-GUARANTEE"
+      ],
+      "expected_score": 4,
+      "expected_pass": false,
+      "rationale": "4分但认为监管注册保证兑付"
+    }
+  ]
+}
