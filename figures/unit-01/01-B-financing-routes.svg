@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="770" viewBox="0 0 840 770" role="img" aria-labelledby="title desc">
+  <title id="title">银行贷款和企业发行证券的典型融资路径对照</title>
+  <desc id="desc">上半部银行向合资格公司发放贷款，公司依贷款合同偿还；下半部投资者认购公司新发行的公司债券，取得对应债券权利。证券公司为公司债发行提供承销等服务，其虚线与认购资金实线不同。两条路径均是假设已满足适用条件的教学例子。</desc>
+  <defs>
+    <marker id="a-right" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L9 5L1 9" fill="none" stroke="#155d75" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="a-left" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M9 1L1 5L9 9" fill="none" stroke="#96532c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="a-up" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 9L5 1L9 9" fill="none" stroke="#776097" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  </defs>
+  <rect width="840" height="770" fill="#ffffff"/>
+  <text x="26" y="45" fill="#162f47" font-size="27" font-weight="700" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">两种典型融资路径：看资金，也看权利</text>
+  <text x="28" y="77" fill="#55697a" font-size="16" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">融资案例均为虚构假设，相关企业需满足实际借款或发行条件</text>
+  <rect x="23" y="99" width="794" height="248" rx="18" stroke="#cbdbe5" stroke-width="2" fill="#f1f7fb"/>
+  <text x="46" y="132" fill="#17516c" font-size="22" font-weight="700" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">路径一　银行贷款（典型间接融资）</text>
+  <rect x="53" y="159" width="212" height="108" rx="14" fill="#ffffff" stroke="#6488a2" stroke-width="2"/>
+  <text x="159" y="207" text-anchor="middle" font-size="25" font-weight="700" fill="#203d52" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">商业银行</text>
+  <text x="159" y="240" text-anchor="middle" font-size="18" fill="#4d6477" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">贷款债权人</text>
+  <rect x="575" y="159" width="211" height="108" rx="14" fill="#ffffff" stroke="#6488a2" stroke-width="2"/>
+  <text x="680" y="207" text-anchor="middle" font-size="24" font-weight="700" fill="#203d52" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">融资企业</text>
+  <text x="680" y="240" text-anchor="middle" font-size="18" fill="#4d6477" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">借款债务人</text>
+  <line x1="285" y1="192" x2="551" y2="192" stroke="#155d75" stroke-width="3" marker-end="url(#a-right)"/>
+  <text x="418" y="179" text-anchor="middle" font-size="19" font-weight="700" fill="#155d75" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">发放贷款</text>
+  <line x1="551" y1="254" x2="287" y2="254" stroke="#96532c" stroke-width="3" marker-end="url(#a-left)"/>
+  <text x="420" y="242" text-anchor="middle" font-size="18" fill="#96532c" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">依合同承担偿还义务</text>
+  <text x="47" y="315" font-size="17" fill="#3f576a" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">存款人对银行的存款权利另行成立，并不是这笔企业贷款的债权。</text>
+  <rect x="23" y="368" width="794" height="323" rx="18" stroke="#ded2e8" stroke-width="2" fill="#f9f6fc"/>
+  <text x="46" y="401" fill="#5d477e" font-size="22" font-weight="700" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">路径二　发行公司债券（典型直接融资）</text>
+  <rect x="53" y="432" width="212" height="111" rx="14" fill="#ffffff" stroke="#9a85ae" stroke-width="2"/>
+  <text x="159" y="482" text-anchor="middle" font-size="24" font-weight="700" fill="#203d52" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">认购投资者</text>
+  <text x="159" y="514" text-anchor="middle" font-size="18" fill="#536578" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">公司债持有人</text>
+  <rect x="575" y="432" width="211" height="111" rx="14" fill="#ffffff" stroke="#9a85ae" stroke-width="2"/>
+  <text x="680" y="480" text-anchor="middle" font-size="24" font-weight="700" fill="#203d52" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">发行公司</text>
+  <text x="680" y="513" text-anchor="middle" font-size="17" fill="#536578" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">承担债券约定偿付义务</text>
+  <line x1="285" y1="457" x2="551" y2="457" stroke="#155d75" stroke-width="3" marker-end="url(#a-right)"/>
+  <text x="419" y="444" text-anchor="middle" font-size="18" font-weight="700" fill="#155d75" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">认购资金（示意）</text>
+  <line x1="551" y1="520" x2="287" y2="520" stroke="#96532c" stroke-width="3" marker-end="url(#a-left)"/>
+  <text x="419" y="509" text-anchor="middle" font-size="18" fill="#96532c" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">公司债券约定权利</text>
+  <rect x="54" y="570" width="270" height="69" rx="12" fill="#ffffff" stroke="#a89abb" stroke-width="2"/>
+  <text x="189" y="597" text-anchor="middle" font-size="20" font-weight="700" fill="#5d477e" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">证券公司（服务机构）</text>
+  <text x="189" y="623" text-anchor="middle" font-size="16" fill="#5f5870" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">可能提供承销等服务</text>
+  <path d="M330 603H548V551" fill="none" stroke="#776097" stroke-width="3" stroke-dasharray="8 7" marker-end="url(#a-up)"/>
+  <text x="436" y="592" text-anchor="middle" font-size="17" fill="#5d477e" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">虚线：发行服务</text>
+  <text x="48" y="668" font-size="16" fill="#536078" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">服务机构的参与，不会自动把证券发行变成银行贷款融资。</text>
+  <rect x="23" y="706" width="794" height="49" rx="11" fill="#eef3f6"/>
+  <text x="420" y="729" text-anchor="middle" font-size="18" font-weight="700" fill="#263e52" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">实线表示资金或权利；虚线表示服务关系，两者不能混为一谈。</text>
+  <text x="420" y="749" text-anchor="middle" font-size="14" fill="#5a6a76" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">示意图简化具体发行结算及承销安排，依法适用的制度与合同另行判断。</text>
+</svg>
