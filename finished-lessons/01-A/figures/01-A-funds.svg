@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="610" viewBox="0 0 960 610" role="img" aria-labelledby="title desc">
+  <title id="title">01-A 两项独立金融合同：储户A对银行B的存款债权，以及银行B对企业C的贷款债权</title>
+  <desc id="desc">左侧蓝白面板：储户A在银行B有两万元存款。蓝色实线箭头仅表示存款交易示意；紫色虚线箭头由A指向B，表示A对B的存款债权。右侧蓝白面板：同一家银行B向企业C发放五万元贷款。蓝色实线箭头由B指向C表示贷款发放业务示意；紫色虚线箭头由B指向C表示B对C拥有贷款债权。两个面板对应独立合同，不表示储户的两万元被原封不动转贷成企业的五万元。案例数字是假设，图不解释完整的现代银行货币创造机制。</desc>
+  <defs>
+    <marker id="arrowActivity" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 Z" fill="#116EA3"/>
+    </marker>
+    <marker id="arrowClaim" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 Z" fill="#7554A5"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="960" height="610" fill="#FFFFFF"/>
+  <text x="40" y="49" fill="#1C2D3E" font-size="26" font-weight="700" font-family="sans-serif">两项合同，不是一笔钱的简单转手</text>
+  <text x="40" y="78" fill="#42556D" font-size="16" font-family="sans-serif">假设案例 · 资金交易与合同债权用不同线型区分</text>
+
+  <rect x="36" y="102" width="432" height="340" rx="18" fill="#F6F9FC" stroke="#B1C2D1" stroke-width="1.5"/>
+  <rect x="492" y="102" width="432" height="340" rx="18" fill="#F6F9FC" stroke="#B1C2D1" stroke-width="1.5"/>
+  <text x="58" y="135" fill="#174F75" font-size="19" font-weight="700" font-family="sans-serif">① 存款合同：A 与 B</text>
+  <text x="514" y="135" fill="#174F75" font-size="19" font-weight="700" font-family="sans-serif">② 贷款合同：B 与 C</text>
+
+  <rect x="60" y="159" width="138" height="68" rx="12" fill="#FFFFFF" stroke="#4E7795" stroke-width="2"/>
+  <rect x="305" y="159" width="138" height="68" rx="12" fill="#FFFFFF" stroke="#4E7795" stroke-width="2"/>
+  <text x="129" y="185" text-anchor="middle" fill="#1E3448" font-size="18" font-weight="700" font-family="sans-serif">储户 A</text>
+  <text x="129" y="208" text-anchor="middle" fill="#476176" font-size="14" font-family="sans-serif">存款持有人</text>
+  <text x="374" y="185" text-anchor="middle" fill="#1E3448" font-size="18" font-weight="700" font-family="sans-serif">银行 B</text>
+  <text x="374" y="208" text-anchor="middle" fill="#476176" font-size="14" font-family="sans-serif">存款债务人</text>
+
+  <rect x="516" y="159" width="138" height="68" rx="12" fill="#FFFFFF" stroke="#4E7795" stroke-width="2"/>
+  <rect x="761" y="159" width="138" height="68" rx="12" fill="#FFFFFF" stroke="#4E7795" stroke-width="2"/>
+  <text x="585" y="185" text-anchor="middle" fill="#1E3448" font-size="18" font-weight="700" font-family="sans-serif">银行 B</text>
+  <text x="585" y="208" text-anchor="middle" fill="#476176" font-size="14" font-family="sans-serif">贷款债权人</text>
+  <text x="830" y="185" text-anchor="middle" fill="#1E3448" font-size="18" font-weight="700" font-family="sans-serif">企业 C</text>
+  <text x="830" y="208" text-anchor="middle" fill="#476176" font-size="14" font-family="sans-serif">贷款债务人</text>
+
+  <text x="58" y="266" fill="#155E8B" font-size="15" font-weight="600" font-family="sans-serif">资金活动示意：A存入20,000元</text>
+  <path d="M96 285 H400" stroke="#116EA3" stroke-width="3" fill="none" marker-end="url(#arrowActivity)"/>
+  <text x="58" y="324" fill="#68468F" font-size="15" font-weight="600" font-family="sans-serif">合同债权：A对B有存款债权</text>
+  <path d="M96 345 H400" stroke="#7554A5" stroke-width="3" stroke-dasharray="9 6" fill="none" marker-end="url(#arrowClaim)"/>
+  <text x="58" y="390" fill="#3C5268" font-size="14" font-family="sans-serif">相应责任：银行B对储户A有存款负债</text>
+
+  <text x="514" y="266" fill="#155E8B" font-size="15" font-weight="600" font-family="sans-serif">资金活动示意：B放贷50,000元给C</text>
+  <path d="M552 285 H856" stroke="#116EA3" stroke-width="3" fill="none" marker-end="url(#arrowActivity)"/>
+  <text x="514" y="324" fill="#68468F" font-size="15" font-weight="600" font-family="sans-serif">合同债权：B对C有贷款债权</text>
+  <path d="M552 345 H856" stroke="#7554A5" stroke-width="3" stroke-dasharray="9 6" fill="none" marker-end="url(#arrowClaim)"/>
+  <text x="514" y="390" fill="#3C5268" font-size="14" font-family="sans-serif">相应责任：企业C对银行B有贷款负债</text>
+
+  <rect x="36" y="459" width="888" height="115" rx="16" fill="#F0F5F8" stroke="#B9CDD8"/>
+  <line x1="60" y1="486" x2="112" y2="486" stroke="#116EA3" stroke-width="3" marker-end="url(#arrowActivity)"/>
+  <text x="128" y="492" fill="#273C50" font-size="15" font-family="sans-serif">实线：交易方向（简化示意）</text>
+  <line x1="502" y1="486" x2="554" y2="486" stroke="#7554A5" stroke-width="3" stroke-dasharray="9 6" marker-end="url(#arrowClaim)"/>
+  <text x="570" y="492" fill="#273C50" font-size="15" font-family="sans-serif">虚线：债权由谁持有、向谁主张</text>
+  <text x="59" y="528" fill="#243C50" font-size="16" font-weight="700" font-family="sans-serif">特别注意：左、右是两个独立合同；银行B是同一家银行。</text>
+  <text x="59" y="554" fill="#42556D" font-size="15" font-family="sans-serif">不要推断“A的2万元原封不动变成C的5万元贷款”；本图不解释完整货币创造机制。</text>
+  <text x="40" y="596" fill="#64778A" font-size="12" font-family="sans-serif">01-A · 原创教学示意图 · 金额均为假设 · 相关理论依据见本课章末参考资料</text>
+</svg>
