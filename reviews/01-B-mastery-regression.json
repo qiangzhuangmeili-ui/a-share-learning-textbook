@@ -15,7 +15,7 @@
       "B2_LOAN_INDIRECT": 1,
       "B2_SECURITY_DIRECT": 1,
       "B2_BROKER_SERVICE": 1,
-      "B2_ISSUANCE_DISTINCT": 1
+      "B2_CLASSIFY_BY_RIGHTS": 1
     },
     "Q-01-B-03": {
       "B3_STOCK_RIGHTS": 1,
@@ -156,13 +156,13 @@
         "B2_LOAN_INDIRECT": 1,
         "B2_SECURITY_DIRECT": 1,
         "B2_BROKER_SERVICE": 1,
-        "B2_ISSUANCE_DISTINCT": 1
+        "B2_CLASSIFY_BY_RIGHTS": 1
       },
       "observed": {
         "B2_LOAN_INDIRECT": true,
         "B2_SECURITY_DIRECT": true,
         "B2_BROKER_SERVICE": true,
-        "B2_ISSUANCE_DISTINCT": true
+        "B2_CLASSIFY_BY_RIGHTS": true
       },
       "critical_errors": [],
       "expected_score": 4,
@@ -176,13 +176,13 @@
         "B2_LOAN_INDIRECT": 0.5,
         "B2_SECURITY_DIRECT": 1,
         "B2_BROKER_SERVICE": 0.5,
-        "B2_ISSUANCE_DISTINCT": 1
+        "B2_CLASSIFY_BY_RIGHTS": 1
       },
       "observed": {
         "B2_LOAN_INDIRECT": true,
         "B2_SECURITY_DIRECT": true,
         "B2_BROKER_SERVICE": true,
-        "B2_ISSUANCE_DISTINCT": true
+        "B2_CLASSIFY_BY_RIGHTS": true
       },
       "critical_errors": [],
       "expected_score": 3,
@@ -196,13 +196,13 @@
         "B2_LOAN_INDIRECT": 1,
         "B2_SECURITY_DIRECT": 1,
         "B2_BROKER_SERVICE": 0,
-        "B2_ISSUANCE_DISTINCT": 1
+        "B2_CLASSIFY_BY_RIGHTS": 1
       },
       "observed": {
         "B2_LOAN_INDIRECT": true,
         "B2_SECURITY_DIRECT": true,
         "B2_BROKER_SERVICE": false,
-        "B2_ISSUANCE_DISTINCT": true
+        "B2_CLASSIFY_BY_RIGHTS": true
       },
       "critical_errors": [],
       "expected_score": 3,
@@ -210,24 +210,24 @@
       "rationale": "3分但没解释承销服务"
     },
     {
-      "id": "B2_MISSING_ISSUE",
+      "id": "B2_MISSING_RIGHTS_BASIS",
       "item_id": "Q-01-B-02",
       "points": {
         "B2_LOAN_INDIRECT": 1,
         "B2_SECURITY_DIRECT": 1,
         "B2_BROKER_SERVICE": 1,
-        "B2_ISSUANCE_DISTINCT": 0
+        "B2_CLASSIFY_BY_RIGHTS": 0
       },
       "observed": {
         "B2_LOAN_INDIRECT": true,
         "B2_SECURITY_DIRECT": true,
         "B2_BROKER_SERVICE": true,
-        "B2_ISSUANCE_DISTINCT": false
+        "B2_CLASSIFY_BY_RIGHTS": false
       },
       "critical_errors": [],
       "expected_score": 3,
       "expected_pass": false,
-      "rationale": "3分但混淆融资与发行销售分类"
+      "rationale": "3分但缺按融资权利关系判断类别的能力，而不是仅数销售中介机构"
     },
     {
       "id": "B2_HIGH_CRITICAL",
@@ -236,13 +236,13 @@
         "B2_LOAN_INDIRECT": 1,
         "B2_SECURITY_DIRECT": 1,
         "B2_BROKER_SERVICE": 1,
-        "B2_ISSUANCE_DISTINCT": 1
+        "B2_CLASSIFY_BY_RIGHTS": 1
       },
       "observed": {
         "B2_LOAN_INDIRECT": true,
         "B2_SECURITY_DIRECT": true,
         "B2_BROKER_SERVICE": true,
-        "B2_ISSUANCE_DISTINCT": true
+        "B2_CLASSIFY_BY_RIGHTS": true
       },
       "critical_errors": [
         "B-BROKER-EQUALS-BANK"
@@ -258,13 +258,13 @@
         "B2_LOAN_INDIRECT": 0.5,
         "B2_SECURITY_DIRECT": 0.5,
         "B2_BROKER_SERVICE": 0.5,
-        "B2_ISSUANCE_DISTINCT": 0.5
+        "B2_CLASSIFY_BY_RIGHTS": 0.5
       },
       "observed": {
         "B2_LOAN_INDIRECT": true,
         "B2_SECURITY_DIRECT": true,
         "B2_BROKER_SERVICE": true,
-        "B2_ISSUANCE_DISTINCT": true
+        "B2_CLASSIFY_BY_RIGHTS": true
       },
       "critical_errors": [],
       "expected_score": 2,
@@ -417,5 +417,6 @@
       "expected_pass": false,
       "rationale": "4分但认为监管注册保证兑付"
     }
-  ]
+  ],
+  "assessment_version": "0.2"
 }
