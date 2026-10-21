@@ -48,7 +48,7 @@ contract, fixtures = data(CONTRACT), data(FIXTURES)
 require(cards_data["lesson_id"] == "01-B" and cards_data["student_facing"] is True,
         "Student card metadata invalid")
 require(cards_data["status"].startswith("draft-"), "Unapproved card status required")
-require(cards_data["based_on_lesson_version"] == "0.1", "Lesson/cards version mismatch")
+require(cards_data["based_on_lesson_version"] == "0.2", "Lesson/cards version mismatch")
 policy = cards_data["assessment_policy"]
 for key in ("read_or_flip_is_mastery", "cards_are_practice_not_automatic_mastery"):
     require(policy[key] is False, key + " must be false")
@@ -56,6 +56,17 @@ require(policy["feedback_only_after_attempt"] is True, "Feedback is early")
 require(policy["prompts_do_not_contain_answers"] is True, "Answers not forbidden")
 require(policy["semantic_grading"] == "human_assessor_only", "Automated semantic scoring not approved")
 require(policy["independent_exam"] == "assessment/unit-01/01-B.md", "Exam link broken")
+require(policy.get("single_final_exam_within_lesson_60min") is True,
+        "01-B must have exactly one formal final exam block")
+require(policy.get("estimated_exam_minutes") == 10 and
+        policy.get("timing_status") == "provisional-awaiting-real-beginner-trial",
+        "Exam duration must remain a provisional estimate")
+require(policy.get("issuance_sales_terminology") == "elective-not-tested",
+        "Specialized issuance sales terms must remain elective")
+require("2分钟＋3分钟＋5分钟" in exam, "Exam timing not synchronized")
+require("不再另做一套课末10分钟考试" in exam,
+        "Double exam loop must be removed")
+
 require(contract["lesson_id"] == fixtures["lesson_id"] == "01-B", "Wrong lesson for grading data")
 require(contract["semantic_grading"] == "human_assessor_only", "Natural-language auto-grading forbidden")
 require(contract["mandatory_skill_policy"] == "all required skills must be independently evidenced",
@@ -70,6 +81,14 @@ require(math.isclose(contract["threshold"], 3) and math.isclose(contract["score_
 items = contract["items"]
 expected_exam = {f"Q-01-B-{i:02d}" for i in range(1, 4)}
 require(set(items) == expected_exam, "Three node exam items required")
+require(contract["items"]["Q-01-B-02"]["required_skills"] == [
+    "B2_LOAN_INDIRECT", "B2_SECURITY_DIRECT",
+    "B2_BROKER_SERVICE", "B2_CLASSIFY_BY_RIGHTS"
+], "V0.2 rights-based criterion alignment missing")
+require(contract.get("issuance_sales_terminology") == "elective, not a mandatory scoring skill",
+        "G5 still incorrectly tests issuance sales classifications")
+require("B2_ISSUANCE_DISTINCT" not in str(contract) + str(fixtures),
+        "Legacy specialized issuance exam skill leaked into v0.2")
 require(fixtures["status"] == "synthetic-review-only",
         "Synthetic fixtures must not resemble actual learner progress")
 require(fixtures["criteria_weights"] == {key: value["criterion_weights"]
