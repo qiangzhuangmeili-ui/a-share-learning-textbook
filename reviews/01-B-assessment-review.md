@@ -65,3 +65,11 @@ G4教材内完整示范人物/金额（王女士3万+面包店20万、海川5000
 - [ ] 2026法律法规生效及所有细分市场适用范围的发布前复核、版权/辅助技术/公开产物与各refs全历史审计仍需G6/G7完成。
 
 **阶段状态**：G5结构和内容草稿已形成，等待完整远端回读、CI和编辑签署；**当前不发布、不合并、不创建真实学员掌握证据**。AI自评不等于真实独立金融审核。
+
+
+## 七、最终远端回读与CI异常（2026-10-21后补）
+
+- **GitHub学生题Draft PR #49**：`https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/49`；base `draft/01-B-reader-textbook`，head `assessment/01-B-g5-student-cards`。**8个路径**变更，私有编纂仓库保持Private；PR仍Draft、未合并。教师Private Vault Draft PR #1另行存在，不进入学生编纂PR。
+- **已真实远端回读并独立结构演算**：从GitHub读取7份路径（学生卡、学生题、无答案合同、18组合成评分、node CSV、教材正文、Python验证脚本），在独立JS逻辑里检查：7张卡、3节点、3正式题、节点锚点与答案opaque引用均匹配；评分规则在**18组合成用例中6组通过、12组不通过**，其中已覆盖“高分但必备技能漏答”“高分但严重误解”两类阻断；报告**0条发现的不一致**。该JS检查不是GitHub Actions运行成功，也不等于自然语言自动评分。
+- **GitHub Actions客观状态**：首轮run `39529276683` `completed/failure`；修复脚本中“中文全角括号导致可能漏识正式题标题”后再次触发run `39529458725` `completed/failure`，并请求一次失败作业重跑，run attempt=2仍`completed/failure`。三次失败的GitHub job均显示**`steps=[]`、`runner_name=""`，没有任何执行的测试步骤或实际运行器**。工具无法取得有效job log（下载返回BlobNotFound），因此**无法核定根因**；不把它判断为代码测试失败或成功，更不能称GitHub CI绿色。
+- **重要门禁**：此状态为`G5 files prepared / manual structural check passed / GitHub Actions blocked before execution / editorial and independent review pending`。后续必须排查GitHub Actions运行器/工作流未执行的原因并在真正运行器上重测`python scripts/validate_01_b_assessment.py`，记录通过的run ID。G6不能在该CI缺口未闭合时发表正式审定结论。
