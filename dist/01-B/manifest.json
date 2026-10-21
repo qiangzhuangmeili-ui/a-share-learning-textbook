@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "01-B",
+  "student_version": "0.2",
+  "date": "2026-10-21",
+  "status": "g7-private-candidate-not-released",
+  "repository_visibility": "private",
+  "repository": "qiangzhuangmeili-ui/a-share-learning-textbook",
+  "process_policy": {
+    "pr": 59,
+    "merge_commit": "5298d72068d18626e55e13b87a9eb52ea2aebffe",
+    "g6_spec_version": "0.2",
+    "workflow_version": "0.5"
+  },
+  "g6": {
+    "review_pr": 58,
+    "review_report": "reviews/01-B.md",
+    "review_report_git_blob_sha": "5a60a8f09b69cd3250a4f3fc48d38ec3b0775b71",
+    "reviewed_lesson_git_blob_sha": "30b242dd670748620f584528ff17106b060e31af",
+    "score": 93,
+    "critical": 0,
+    "major": 0,
+    "minor": 3,
+    "kind": "independent-AI-review",
+    "not_human_financial_legal_certification": true,
+    "minor_changes": "borrower legal identity, banking terminology, Q3 risk lens",
+    "full_rereview_required": false
+  },
+  "source": {
+    "lesson_git_blob_sha": "cb516d377664d70bde780f1b56cfa7a3ab4783dc",
+    "assessment_git_blob_sha": "0533a28dc75a230ae3350e4ab11405ad86b5bd0d",
+    "source_check_date": "2026-10-21",
+    "legal_publication_cutoff": "2026-10-21"
+  },
+  "student_whitelist": [
+    {
+      "path": "index.html",
+      "git_blob_sha": "0408ed3a830a32afa38acded6195bf293e0f209d"
+    },
+    {
+      "path": "assessment.html",
+      "git_blob_sha": "0adaa84301bed33cc4f0a71c407a068df8da392d"
+    },
+    {
+      "path": "figures/01-B-contracts.svg",
+      "git_blob_sha": "a93c153b91b2b5fb7262c651a705259b91870998"
+    },
+    {
+      "path": "figures/01-B-financing-routes.svg",
+      "git_blob_sha": "8b596998919cc3b71a69c30f7a024f4bac8ef3b7"
+    },
+    {
+      "path": "cards.json",
+      "git_blob_sha": "f23a215419deff75b9c640fc6bf5443543f87ff3"
+    },
+    {
+      "path": "graph.json",
+      "git_blob_sha": "a55cb026f595c4fa08834bc7d3c4e9bc3838edea"
+    }
+  ],
+  "graph": {
+    "nodes": 21,
+    "edges": 35,
+    "requires": 29,
+    "acyclic": true
+  },
+  "cards_count": 7,
+  "formal_assessment_count": 3,
+  "validation": {
+    "connected_github_structural_checks": {
+      "count": 14,
+      "passed": 14,
+      "failed": 0
+    },
+    "python_ci": "not-executed-no-runner",
+    "pdf_artifacts": "not-built",
+    "human_learner_trial": "not-performed-deferred",
+    "mobile_device_test": "not-performed-deferred",
+    "student_bundle_answers_leak": "not_detected_in_whitelisted_files"
+  },
+  "pdf_build": {
+    "script": "scripts/g7_build_01_b.py",
+    "command": "python scripts/g7_build_01_b.py",
+    "requires": "weasyprint>=66,<70",
+    "expected_outputs": [
+      "01-B.pdf",
+      "01-B-assessment.pdf"
+    ],
+    "actual_outputs": [],
+    "status": "pending-verified-execution"
+  },
+  "privacy": {
+    "entire_repository_must_remain_private": true,
+    "teacher_key_separate_private_vault": true,
+    "never_publish_full_git_history": true,
+    "only_whitelisted_student_files_may_be_distributed": true
+  },
+  "formal_release_authorized": false
+}
