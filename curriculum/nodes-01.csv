@@ -2,9 +2,9 @@
 K-01-A-01,01-A,货币与储蓄的基本作用,concept,结合日常情境说明货币三项基本职能，区分现有存款余额与一段时间内留存资金的变化,15,金融市场资金流向图,lessons/unit-01/01-A.md#node-K-01-A-01,Q-01-A-01,SRC-ECB-01;SRC-BEA-01,planned
 K-01-A-02,01-A,资金盈余方与资金需求方,concept,根据明确时间和用途的计划计算资金缺口，区分单项融资需要与个人或企业的整体资金状况,15,金融市场资金流向图,lessons/unit-01/01-A.md#node-K-01-A-02,Q-01-A-02,SRC-NBS-01;SRC-NBS-02;SRC-FED-01,planned
 K-01-A-03,01-A,金融中介与金融体系的主要功能,concept,区分储户对银行与银行对借款企业的两种债权关系，解释至少两项金融中介功能及一项未消除的风险,15,金融市场资金流向图,lessons/unit-01/01-A.md#node-K-01-A-03,Q-01-A-03,SRC-WB-01;SRC-IMF-02;SRC-BOE-01;SRC-FED-01,planned
-K-01-B-01,01-B,银行存贷款的资金流,concept,在给定储户银行借款企业情境中区分两份债权合同并标注权利义务且不将某笔存款视为机械转贷,15,三种融资路径比较表,lessons/unit-01/01-B.md#node-K-01-B-01,Q-01-B-01,SRC-CN-COMMBANKLAW-2015;SRC-CN-CIVILCODE-2020;SRC-BOE-01,planned
-K-01-B-02,01-B,直接融资与间接融资,concept,区分银行贷款与证券发行两种融资路径并说明券商服务不改变融资类别且区分融资与发行销售方式,15,三种融资路径比较表,lessons/unit-01/01-B.md#node-K-01-B-02,Q-01-B-02,SRC-CSRC-ISSUER-2012;SRC-CSRC-ISSUANCE-2012;SRC-CN-SECURITIESLAW-2019;SRC-CN-COMPANYLAW-2023,planned
-K-01-B-03,01-B,股票债券银行贷款融资比较,concept,在符合法定条件的假设下比较普通股公司债券和银行贷款的出资者权利偿还义务与风险,15,三种融资路径比较表,lessons/unit-01/01-B.md#node-K-01-B-03,Q-01-B-03,SRC-CN-COMPANYLAW-2023;SRC-CSRC-BOND-222;SRC-CSRC-IPO-205;SRC-CN-CIVILCODE-2020;SRC-CN-COMMBANKLAW-2015,planned
+K-01-B-01,01-B,银行存贷款的资金流,concept,在给定储户银行借款企业情境中区分两份债权合同并标注权利义务且不将某笔存款视为机械转贷,10,三种融资路径比较表,lessons/unit-01/01-B.md#node-K-01-B-01,Q-01-B-01,SRC-CN-COMMBANKLAW-2015;SRC-CN-CIVILCODE-2020;SRC-BOE-01,planned
+K-01-B-02,01-B,直接融资与间接融资,concept,区分银行贷款与证券发行两种融资路径并依出资者权利判断类别，说明券商承销不自动改变融资类别,15,三种融资路径比较表,lessons/unit-01/01-B.md#node-K-01-B-02,Q-01-B-02,SRC-CSRC-ISSUER-2012;SRC-CSRC-ISSUANCE-2012;SRC-CN-SECURITIESLAW-2019;SRC-CN-COMPANYLAW-2023,planned
+K-01-B-03,01-B,股票债券银行贷款融资比较,concept,在符合法定条件的假设下比较普通股公司债券和银行贷款的出资者权利偿还义务与风险,20,三种融资路径比较表,lessons/unit-01/01-B.md#node-K-01-B-03,Q-01-B-03,SRC-CN-COMPANYLAW-2023;SRC-CSRC-BOND-222;SRC-CSRC-IPO-205;SRC-CN-CIVILCODE-2020;SRC-CN-COMMBANKLAW-2015,planned
 K-01-C-01,01-C,股票作为权益凭证,concept,解释普通股的所有权属性及主要股东权利,15,股债六维对照表,lessons/unit-01/01-C.md#node-K-01-C-01,Q-01-C-01,SRC-SZSE-02;SRC-SZSE-05;SRC-SEC-01,planned
 K-01-C-02,01-C,债券作为债权凭证,concept,解释债券的债权属性及约定偿付义务和信用风险,15,股债六维对照表,lessons/unit-01/01-C.md#node-K-01-C-02,Q-01-C-02,SRC-SZSE-02;SRC-SZSE-05;SRC-SEC-01,planned
 K-01-C-03,01-C,收益来源与清偿顺序,concept,区分股息利息和价差，并解释清偿顺序的不确定性,15,股债六维对照表,lessons/unit-01/01-C.md#node-K-01-C-03,Q-01-C-03,SRC-SZSE-02;SRC-SZSE-05;SRC-SEC-01,planned
