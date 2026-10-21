@@ -1,0 +1,25 @@
+# 01-B G6 独立评分｜交接记录
+
+- 对话角色/本次任务：角色07独立质量审稿人；审读01-B最新V0.2课程、证据、题卡、图谱，提交独立评分报告。
+- 日期/课号/节点ID：2026-10-21；01-B；K-01-B-01/02/03。
+- 仓库/工作分支：`qiangzhuangmeili-ui/a-share-learning-textbook` / `review/01-B-g6-independent-20261021`。
+- 依赖的冻结基线：`policy/g6-content-review-v04`，commit `37877ae7393abadcc6c1c6b89779af30f3a9f201`；此分支是**未合并**的Draft PR #56，基于教材修改Draft PR #55。相关Issues #50、#54。
+- 本轮真实写入：`reviews/01-B.md`，新增独立G6内容审查与93/100评分；`reviews/01-B-g6-handoff.md`，本交接文档。**未改写**任何教材正文、题卡、教师答案、真实学习记录或仓库可见性。
+- 主要已读取文件（冻结版本blob SHA）：
+  - `lessons/unit-01/01-B.md`：`30b242dd670748620f584528ff17106b060e31af`
+  - `assessment/unit-01/01-B.md`：`7ec69f039fda3524e3bdf06d4a9417449fc2bb4c`
+  - `cards/unit-01/01-B.json`：`a8a177516305d850abc9f0174777d845e288b984`
+  - `curriculum/nodes-01.csv`：`ced38add2f9f4d88b492defc41b17970012a385a`
+  - `curriculum/edges-01.csv`：`c6203cedfe82878bed1b9de01cfba03690bf3a40`
+  - `reviews/01-B-grading-contract.json`：`e1f7f92556aa72db94eb7968ef8b14f228655cdd`
+  - `reviews/01-B-mastery-regression.json`：另见相同commit。
+  - `reviews/01-B-reader-editorial-map.md`：`1b2ab91b6dc48a5e53032c6395c0153643e672bf`
+  - `figures/unit-01/01-B-contracts.svg`：`a93c153b91b2b5fb7262c651a705259b91870998`
+  - `figures/unit-01/01-B-financing-routes.svg`：`8b596998919cc3b71a69c30f7a024f4bac8ef3b7`
+  - `blueprints/01-B.md`、`sources/claim-ledgers/01-B.csv`、`docs/SOURCE_POLICY.md`、`docs/G6_ACCEPTANCE_SCOPE.md`、`docs/PROJECT_WORKFLOW.md`、`prompts/roles/07_INDEPENDENT_REVIEWER.md`、`templates/HANDOFF.md`。
+- 本轮官方来源核验：九个教材末尾原始站点链接均可通过浏览工具读取；交叉检查《商业银行法》第2/29/33/35/37条、《民法典》第667/675条、2023《公司法》第4/147/194条、《证券法》第9/25/26条、证监会第205和222号令原文关键适用规定，以及2012投教概念、英国央行2014银行贷款创造存款的一般描述。
+- 独立代码逻辑核验：使用远端CSV和JSON数据在临时JS逻辑中运行拓扑算法，21节点/35边（29 requires）、端点均有效、无环；检查3个锚点、3正式题和7自检卡2/2/3对应；根据真实grading-contract规则重算18个纯合成例，**18/18一致，6通过/12阻断**。
+- 没有执行及不可声称的操作：未取得有效GitHub Actions Python CI日志；未实际进行手机、打印、屏幕阅读器及真人计时；未开展自动中文语义评分；未逐笔验证所有2026地方或板块配套细则；未查看教师完整参考答案。
+- 已证实状态：内容审稿得分93/100，Critical 0 / Major 0 / Minor 3；按拟议G6范围建议通过内容层评估，**非最终合并/发布许可**。
+- 重要待办：三项Minor在`reviews/01-B.md`详述；G6规范PR #56及上游G0–G5仍Draft；旧库历史含教师受控信息，保持Private；G7须审批准入、工程及发布安全；实际学员/设备验收属后续专项。
+- 下一角色：01-B教材编辑在独立修订PR精修三项Minor；项目总编辑审核G6规范及本次报告后决定是否采纳并合并；G7发布工程师**只有在获得授权且审查通过后**才执行静态导出、CI与数据/版权安全审查。勿拿本报告替代专业法务核查、学生学习记录或正式已发布状态。
