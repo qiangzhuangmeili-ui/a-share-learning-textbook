@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0",
+  "status": "draft-g5-pending-review",
+  "lesson_id": "01-B",
+  "based_on_lesson_version": "0.1",
+  "content_standard": "docs/CONTENT_STANDARD.md V0.4",
+  "student_facing": true,
+  "assessment_policy": {
+    "read_or_flip_is_mastery": false,
+    "prompts_do_not_contain_answers": true,
+    "feedback_only_after_attempt": true,
+    "cards_are_practice_not_automatic_mastery": true,
+    "independent_exam": "assessment/unit-01/01-B.md",
+    "grading_reference": "separate restricted private instructor vault (not embedded or downloadable with cards)",
+    "semantic_grading": "human_assessor_only",
+    "learner_progress": "authorized private learner records; never commit real responses to textbook repository"
+  },
+  "cards": [
+    {
+      "card_id": "CARD-01-B-01",
+      "node_id": "K-01-B-01",
+      "kind": "recall",
+      "difficulty": 1,
+      "answer_format": "文字箭头图及两句解释",
+      "front": "假设许女士在丁商业银行有1.1万元存款，丁银行另向一家修理店发放9万元贷款。请闭卷画出两份合同关系，分别写明谁对谁享有相应债权、谁承担支付或偿还义务。",
+      "hint": "分别检查两组合同的当事人，再辨认每组的给付义务，不必追踪银行内部资金来源。",
+      "common_mistake_tags": [
+        "B-DEPOSIT-COUNTERPARTY",
+        "B-LOAN-COUNTERPARTY"
+      ],
+      "reveal_hint": "after_initial_response",
+      "learning_anchor": "lessons/unit-01/01-B.md#node-K-01-B-01",
+      "answer_ref": "private-key/CARD-01-B-01"
+    },
+    {
+      "card_id": "CARD-01-B-02",
+      "node_id": "K-01-B-01",
+      "kind": "compare",
+      "difficulty": 2,
+      "answer_format": "判断并解释",
+      "front": "某人认为：‘戊银行一笔14万元企业贷款，必定由银行先收到的某位储户14万元存款原样转借而来；因此该储户直接对企业有贷款债权。’请把这句话拆成两个可检查的判断，分别说明为什么单凭信息不足以成立。",
+      "hint": "用两份合同和贷款资金路径的区别检查这一推断，关注“必定”和“直接”两个词。",
+      "common_mistake_tags": [
+        "B-MECHANICAL-RELEN",
+        "B-CONTRACT-CONFLATION"
+      ],
+      "reveal_hint": "after_initial_response",
+      "learning_anchor": "lessons/unit-01/01-B.md#node-K-01-B-01",
+      "answer_ref": "private-key/CARD-01-B-02"
+    },
+    {
+      "card_id": "CARD-01-B-03",
+      "node_id": "K-01-B-02",
+      "kind": "recall",
+      "difficulty": 2,
+      "answer_format": "两种融资渠道的文字关系图",
+      "front": "不看教材，分别举出一条企业通过银行贷款融资和一条企业通过证券发行融资的典型路径，并说明判断‘直接/间接融资’主要应看什么关系。",
+      "hint": "先写最终需要筹资的企业，再写它的资金来源和对方取得的主要权利。",
+      "common_mistake_tags": [
+        "B-FINANCE-ROUTE",
+        "B-RIGHTS-RELATION"
+      ],
+      "reveal_hint": "after_initial_response",
+      "learning_anchor": "lessons/unit-01/01-B.md#node-K-01-B-02",
+      "answer_ref": "private-key/CARD-01-B-03"
+    },
+    {
+      "card_id": "CARD-01-B-04",
+      "node_id": "K-01-B-02",
+      "kind": "apply",
+      "difficulty": 3,
+      "answer_format": "双方案辨析及一句理由",
+      "front": "假设一家股份公司已经具备各自方案所需条件：方案甲向商业银行借款700万元；方案乙向投资者发行新股筹集700万元，并请证券公司提供承销服务。请分别判断两条融资路径的类别，并解释券商在方案乙中的作用是否自动改变融资类别。",
+      "hint": "区分融资渠道和证券的销售服务；有一家机构参与，并不能仅凭名称判断谁持有哪一种权利。",
+      "common_mistake_tags": [
+        "B-BROKER-EQUALS-BANK",
+        "B-ISSUE-VS-FINANCING"
+      ],
+      "reveal_hint": "after_initial_response",
+      "learning_anchor": "lessons/unit-01/01-B.md#node-K-01-B-02",
+      "answer_ref": "private-key/CARD-01-B-04"
+    },
+    {
+      "card_id": "CARD-01-B-05",
+      "node_id": "K-01-B-03",
+      "kind": "compare",
+      "difficulty": 2,
+      "answer_format": "三列对比及理由",
+      "front": "在一家假设符合相应融资条件的股份有限公司中，普通股认购者、一般公司债券持有人和贷款银行，分别会取得何种主要权利？公司对三者都负有固定期限还本付息的同一种义务吗？",
+      "hint": "先按出资者身份分类，再看每一种安排是否以债务合同或债券条款约定偿付。",
+      "common_mistake_tags": [
+        "B-STOCK-REPAYMENT",
+        "B-DEBT-VS-EQUITY"
+      ],
+      "reveal_hint": "after_initial_response",
+      "learning_anchor": "lessons/unit-01/01-B.md#node-K-01-B-03",
+      "answer_ref": "private-key/CARD-01-B-05"
+    },
+    {
+      "card_id": "CARD-01-B-06",
+      "node_id": "K-01-B-03",
+      "kind": "apply",
+      "difficulty": 3,
+      "answer_format": "风险与发行条件的因果解释",
+      "front": "某投资者看到一家企业依法注册发行公司债券，就说‘监管部门已保证公司不会违约’。另一人说‘既然一家公司缺钱，它就能直接公开发行普通股’。请分别指出判断中应核查的风险或法定条件，不必计算发行门槛。",
+      "hint": "把‘程序上允许发行’与‘发行之后能否履约’，以及‘有融资需求’与‘有发行资格’分开想。",
+      "common_mistake_tags": [
+        "B-REGISTRATION-GUARANTEE",
+        "B-AUTOMATIC-ELIGIBILITY"
+      ],
+      "reveal_hint": "after_initial_response",
+      "learning_anchor": "lessons/unit-01/01-B.md#node-K-01-B-03",
+      "answer_ref": "private-key/CARD-01-B-06"
+    },
+    {
+      "card_id": "CARD-01-B-07",
+      "node_id": "K-01-B-03",
+      "aligned_node_ids": [
+        "K-01-B-01",
+        "K-01-B-02",
+        "K-01-B-03"
+      ],
+      "kind": "connect",
+      "difficulty": 4,
+      "answer_format": "关系图+三方式比较表",
+      "front": "假设一家符合各自相关条件的设备制造股份公司计划筹2600万元，可考虑银行贷款、发行一般公司债券或发行普通股。与此同时，一名居民在候选贷款银行有存款。请画出居民、银行、企业、债券投资者与普通股认购者之间的不同权利关系，比较三种融资方式的偿还义务及一项重大风险。",
+      "hint": "分为两份银行合同、发行证券融资、三种出资权利三个层次作图，不要求解释发行审核的细节。",
+      "common_mistake_tags": [
+        "B-CONTRACT-CONFLATION",
+        "B-ISSUE-VS-FINANCING",
+        "B-REGISTRATION-GUARANTEE",
+        "B-STOCK-REPAYMENT"
+      ],
+      "reveal_hint": "after_initial_response",
+      "learning_anchor": "lessons/unit-01/01-B.md#node-K-01-B-03",
+      "answer_ref": "private-key/CARD-01-B-07"
+    }
+  ]
+}
