@@ -49,13 +49,13 @@ contract, fixtures = data(CONTRACT), data(FIXTURES)
 # Student Markdown may retain hidden machine metadata for curriculum linking,
 # but G-stage codes and Q IDs must not appear in actual reader-facing text.
 def rendered_reader_text(markdown):
-    without_comments = re.sub(r"<!--[\\s\\S]*?-->", "", markdown)
+    without_comments = re.sub(r"<!--.*?-->", "", markdown, flags=re.S)
     return re.sub(r"<[^>]+>", "", without_comments)
 
 
 for material, label in ((lesson, "lesson"), (exam, "assessment")):
     visible = rendered_reader_text(material)
-    require(re.search(r"(?<![A-Za-z0-9])(?:G[0-7]|Q-01-B-(?:X)?[0-9]+)\\b",
+    require(re.search(r"(?<![A-Za-z0-9])(?:G[0-7]|Q-01-B-(?:X)?[0-9]+)(?![A-Za-z0-9])",
                       visible) is None,
             "Internal editor or exam IDs leaked to student-visible " + label)
 require("<!-- assessment_id: Q-01-B-01;" in exam and
