@@ -5,9 +5,9 @@ K-01-A-03,01-A,金融中介与金融体系的主要功能,concept,解释金融�
 K-01-B-01,01-B,银行存贷款的资金流,concept,画出储户、银行、借款企业的债权及资金关系,15,三种融资路径比较表,lessons/unit-01/01-B.md#node-K-01-B-01,Q-01-B-01,SRC-IMF-02;SRC-SZSE-01,planned
 K-01-B-02,01-B,直接融资与间接融资,concept,区分直接融资与间接融资，解释直接融资中的中介服务,15,三种融资路径比较表,lessons/unit-01/01-B.md#node-K-01-B-02,Q-01-B-02,SRC-IMF-02;SRC-SZSE-01,planned
 K-01-B-03,01-B,股票债券银行贷款融资比较,concept,比较股权融资、债务融资和银行贷款的核心权利义务,15,三种融资路径比较表,lessons/unit-01/01-B.md#node-K-01-B-03,Q-01-B-03,SRC-IMF-02;SRC-SZSE-01,planned
-K-01-C-01,01-C,股票作为权益凭证,concept,解释普通股的所有权属性及主要股东权利,15,股债六维对照表,lessons/unit-01/01-C.md#node-K-01-C-01,Q-01-C-01,SRC-SZSE-02;SRC-SZSE-05;SRC-SEC-01,planned
-K-01-C-02,01-C,债券作为债权凭证,concept,解释债券的债权属性及约定偿付义务和信用风险,15,股债六维对照表,lessons/unit-01/01-C.md#node-K-01-C-02,Q-01-C-02,SRC-SZSE-02;SRC-SZSE-05;SRC-SEC-01,planned
-K-01-C-03,01-C,收益来源与清偿顺序,concept,区分股息利息和价差，并解释清偿顺序的不确定性,15,股债六维对照表,lessons/unit-01/01-C.md#node-K-01-C-03,Q-01-C-03,SRC-SZSE-02;SRC-SZSE-05;SRC-SEC-01,planned
+K-01-C-01,01-C,股票作为权益凭证,concept,解释普通股的所有权属性及主要股东权利,15,股债六维对照表,lessons/unit-01/01-C.md#node-K-01-C-01,Q-01-C-01,SRC-CN-COMPANYLAW-2023;SRC-CN-SECURITIESLAW-2019,planned
+K-01-C-02,01-C,债券作为债权凭证,concept,解释债券的债权属性及约定偿付义务和信用风险,15,股债六维对照表,lessons/unit-01/01-C.md#node-K-01-C-02,Q-01-C-02,SRC-CN-COMPANYLAW-2023;SRC-CSRC-BOND-222,planned
+K-01-C-03,01-C,收益来源与清偿顺序,concept,区分股息利息和价差，并解释清偿顺序的不确定性,15,股债六维对照表,lessons/unit-01/01-C.md#node-K-01-C-03,Q-01-C-03,SRC-CN-BANKRUPTCYLAW-2006;SRC-CN-COMPANYLAW-2023;SRC-CN-SECURITIESLAW-2019,planned
 K-01-D-01,01-D,现金、债权、权益及实物资产,concept,根据资产属性区分现金、债权、权益和实物资产,15,金融资产分类树,lessons/unit-01/01-D.md#node-K-01-D-01,Q-01-D-01,SRC-SEC-01;SRC-SEC-02,planned
 K-01-D-02,01-D,基金ETF与底层资产,concept,解释基金ETF作为投资载体与底层资产的关系,15,金融资产分类树,lessons/unit-01/01-D.md#node-K-01-D-02,Q-01-D-02,SRC-SEC-01;SRC-SEC-02,planned
 K-01-D-03,01-D,风险收益与流动性,concept,对给定资产比较风险来源、流动性与收益方式,15,金融资产分类树,lessons/unit-01/01-D.md#node-K-01-D-03,Q-01-D-03,SRC-SEC-01;SRC-SEC-02,planned
