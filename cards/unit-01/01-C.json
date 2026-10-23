@@ -29,7 +29,8 @@
       "answer_ref": null,
       "rubric_ref": null,
       "mastery_auto_award": false,
-      "status": "draft"
+      "status": "draft",
+      "assessment_link": "../../assessment/unit-01/01-C.md#Q-01-C-01"
     },
     {
       "card_id": "CARD-01-C-02",
@@ -46,7 +47,8 @@
       "answer_ref": null,
       "rubric_ref": null,
       "mastery_auto_award": false,
-      "status": "draft"
+      "status": "draft",
+      "assessment_link": "../../assessment/unit-01/01-C.md#Q-01-C-01"
     },
     {
       "card_id": "CARD-01-C-03",
@@ -63,7 +65,8 @@
       "answer_ref": null,
       "rubric_ref": null,
       "mastery_auto_award": false,
-      "status": "draft"
+      "status": "draft",
+      "assessment_link": "../../assessment/unit-01/01-C.md#Q-01-C-02"
     },
     {
       "card_id": "CARD-01-C-04",
@@ -80,7 +83,8 @@
       "answer_ref": null,
       "rubric_ref": null,
       "mastery_auto_award": false,
-      "status": "draft"
+      "status": "draft",
+      "assessment_link": "../../assessment/unit-01/01-C.md#Q-01-C-02"
     },
     {
       "card_id": "CARD-01-C-05",
@@ -97,7 +101,8 @@
       "answer_ref": null,
       "rubric_ref": null,
       "mastery_auto_award": false,
-      "status": "draft"
+      "status": "draft",
+      "assessment_link": "../../assessment/unit-01/01-C.md#Q-01-C-03"
     },
     {
       "card_id": "CARD-01-C-06",
@@ -114,7 +119,8 @@
       "answer_ref": null,
       "rubric_ref": null,
       "mastery_auto_award": false,
-      "status": "draft"
+      "status": "draft",
+      "assessment_link": "../../assessment/unit-01/01-C.md#Q-01-C-03"
     }
   ]
 }
