@@ -6,8 +6,8 @@
   "purpose": "课后主动回忆、比较与迁移；答题后再回教材复核，不自动评定掌握。",
   "student_answer_embedded": false,
   "teacher_key_location": null,
-  "teacher_key_status": "not_created_no_authorized_separate_destination",
-  "rubric_storage_status": "not_created_no_authorized_separate_destination",
+  "teacher_key_status": "created_in_separate_private_vault_independent_review_pending",
+  "rubric_storage_status": "created_in_separate_private_vault_independent_review_pending",
   "suggested_review_days": [
     7,
     30
