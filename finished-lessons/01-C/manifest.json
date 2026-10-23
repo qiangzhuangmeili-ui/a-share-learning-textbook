@@ -18,7 +18,13 @@
     "pdf_status": "not_generated",
     "python_actions_status": "failure_without_runner_or_steps",
     "link_status": "relative_html_hrefs_and_unique_id_targets_checked",
-    "history_security": "not_full_audit_public_release_blocked"
+    "history_security": "not_full_audit_public_release_blocked",
+    "reproduction_script": "scripts/validate_01c_release_candidate.py",
+    "reproduction_script_git_blob_sha1": "321559a9397b8bafdb78de21054a23aeafdfc4ba",
+    "reproduction_script_execution": "not_executed_in_full_private_checkout",
+    "example_private_command": "python scripts/validate_01c_release_candidate.py --pdf-out /private/verified-candidates",
+    "pdf_renderer_optional_dependency": "weasyprint",
+    "pdf_visual_quality_review": "pending"
   },
   "outputs": [
     {
