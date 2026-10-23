@@ -15,16 +15,17 @@
     "commit_scope": "lesson/01-C PR #65 Private Draft",
     "html_status": "committed-source-level-validated",
     "rendered_browser_status": "not_verified",
-    "pdf_status": "not_generated",
+    "pdf_status": "generated_14_page_candidate_rendered_all_pages_contact_sheet",
     "python_actions_status": "failure_without_runner_or_steps",
     "link_status": "relative_html_hrefs_and_unique_id_targets_checked",
     "history_security": "not_full_audit_public_release_blocked",
     "reproduction_script": "scripts/validate_01c_release_candidate.py",
     "reproduction_script_git_blob_sha1": "321559a9397b8bafdb78de21054a23aeafdfc4ba",
-    "reproduction_script_execution": "not_executed_in_full_private_checkout",
-    "example_private_command": "python scripts/validate_01c_release_candidate.py --pdf-out /private/verified-candidates",
-    "pdf_renderer_optional_dependency": "weasyprint",
-    "pdf_visual_quality_review": "pending"
+    "reproduction_script_execution": "repo script not executed; separate authorized Windows Edge/pypdf build and verification actually performed",
+    "example_private_command": "private-edge-headless --no-pdf-header-footer (two HTMLs), pypdf merge with bookmarks; see reviews/01-C-g7-pdf-build-audit.md",
+    "pdf_renderer_optional_dependency": "weasyprint for alternate controlled private build; actual candidate built with Edge+pypdf",
+    "pdf_visual_quality_review": "all_14_pages_contact_sheet_inspected_sample_pages_extracted; detailed_accessibility_pending",
+    "pdf_renderer_actual": "Microsoft Edge headless on authorized Windows device, then pypdf PdfWriter merge"
   },
   "outputs": [
     {
@@ -40,10 +41,25 @@
       "contains_teacher_answers": false
     },
     {
-      "path": "finished-lessons/01-C/01-C-完整学习材料.pdf",
+      "path": "finished-lessons/01-C/01-C-完整学习材料-G7候选.pdf",
       "media_type": "application/pdf",
-      "status": "not_generated",
-      "git_blob_sha1": null
+      "status": "generated-private-unreleased-candidate",
+      "git_blob_sha1": "97fbaed1d0502fb874d12fcbbe86f7e057755575",
+      "sha256": "521b6a3598e80109388b353349f8d5cbb9ac4b81df6eb242fef8173ae593bdd5",
+      "byte_size": 1317599,
+      "pages": 14,
+      "parts": [
+        {
+          "name": "01-C textbook",
+          "pages": 11
+        },
+        {
+          "name": "01-C assessment",
+          "pages": 3
+        }
+      ],
+      "embedded_illustrations": "SVG vector print output (not raster image objects)",
+      "qa_notes": "source Git SHA match, PDF Chinese text samples/pages 1/5/10/12/14, all-page montage rendered, no blank text pages; full accessibility/legal/security audit pending"
     }
   ],
   "source_files": [
@@ -73,7 +89,7 @@
   },
   "approval_requirements": [
     "actual HTML browser screenshot and offline link checks",
-    "PDF generation, inspection and hashes",
+    "PDF generated, hashes checked and all-page contact sheet inspected; detailed accessibility and full page visual sign-off pending",
     "reproducible validation logs independent of zero-step CI",
     "full teacher answer isolation and Git ref history audit",
     "latest law effectiveness review before actual release",
