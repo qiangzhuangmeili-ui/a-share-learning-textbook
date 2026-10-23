@@ -32,7 +32,7 @@ REQUIRED_NODE_IDS = [f"node-K-01-C-{i:02}" for i in (1,2,3)]
 REQUIRED_Q_IDS = [f"Q-01-C-{i:02}" for i in (1,2,3)]
 
 def git_blob_sha(data):
-    return hashlib.sha1(b"blob " + str(len(data)).encode("ascii") + b"\\0" + data).hexdigest()
+    return hashlib.sha1(b"blob " + str(len(data)).encode("ascii") + bytes((0,)) + data).hexdigest()
 
 class Scan(HTMLParser):
     def __init__(self):
@@ -146,8 +146,9 @@ def validate():
         data = (ROOT / entry["path"]).read_bytes()
         if git_blob_sha(data) != entry["git_blob_sha1"]:
             errors.append("manifest source blob hash mismatch " + entry["path"])
+    graph_result = check_graph(errors)
     return {"status":"PASS" if not errors else "FAIL", "errors":errors,
-            "graph":check_graph(errors), "html_blob_sha1":blob_info,
+            "graph":graph_result, "html_blob_sha1":blob_info,
             "html_files":list(OUTPUTS), "pdf_rendered":False,
             "warning":"This is NOT a complete Git history, copyright, law, visual or final release audit."}
 
