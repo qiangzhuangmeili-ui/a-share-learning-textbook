@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="700" viewBox="0 0 840 700" role="img" aria-labelledby="t d">
+  <title id="t">银行存款和企业贷款是两份不同的合同关系</title>
+  <desc id="d">上半部王女士向甲银行存入3万元，甲银行依约承担支付存款本息的义务；下半部甲银行向面包店发放20万元贷款，借款方面包店依贷款合同偿还本息。两笔金额不同，不表示某位储户的存款被逐笔转贷。</desc>
+  <defs>
+    <marker id="right" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#174a75" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="left" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M9 1 L1 5 L9 9" fill="none" stroke="#8b4c25" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  </defs>
+  <rect width="840" height="700" fill="#ffffff"/>
+  <text x="32" y="45" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#17304a">两份合同，两个不同的权利关系</text>
+  <text x="34" y="76" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" fill="#536476">下列金额均为虚构示例，箭头上的文字说明了具体动作或义务</text>
+  <rect x="24" y="100" width="792" height="242" rx="17" fill="#f4f8fc" stroke="#c8d8e6" stroke-width="2"/>
+  <text x="49" y="133" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="700" font-size="22" fill="#174a75">合同 A：储户与银行</text>
+  <rect x="52" y="158" width="218" height="113" rx="13" fill="#ffffff" stroke="#6688a7" stroke-width="2"/>
+  <text x="161" y="204" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="700" font-size="25" fill="#17304a">王女士</text>
+  <text x="161" y="239" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="19" fill="#41586b">存款人</text>
+  <rect x="568" y="158" width="218" height="113" rx="13" fill="#ffffff" stroke="#6688a7" stroke-width="2"/>
+  <text x="677" y="204" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="700" font-size="25" fill="#17304a">甲银行</text>
+  <text x="677" y="239" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="19" fill="#41586b">存款义务人</text>
+  <line x1="290" y1="192" x2="540" y2="192" stroke="#174a75" stroke-width="3" marker-end="url(#right)"/>
+  <text x="417" y="181" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="700" fill="#174a75">存入 3万元</text>
+  <line x1="550" y1="250" x2="294" y2="250" stroke="#8b4c25" stroke-width="3" marker-end="url(#left)"/>
+  <text x="420" y="239" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" fill="#8b4c25">依法及依约支付存款本息</text>
+  <text x="50" y="316" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" fill="#334e63">权利归属：王女士对甲银行享有相应存款债权。</text>
+  <rect x="24" y="362" width="792" height="242" rx="17" fill="#fffaf3" stroke="#e7d4bb" stroke-width="2"/>
+  <text x="49" y="395" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="700" font-size="22" fill="#874c25">合同 B：银行与借款企业</text>
+  <rect x="52" y="421" width="218" height="113" rx="13" fill="#ffffff" stroke="#b39576" stroke-width="2"/>
+  <text x="161" y="465" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="700" font-size="25" fill="#17304a">甲银行</text>
+  <text x="161" y="502" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="19" fill="#41586b">贷款债权人</text>
+  <rect x="568" y="421" width="218" height="113" rx="13" fill="#ffffff" stroke="#b39576" stroke-width="2"/>
+  <text x="677" y="465" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="700" font-size="25" fill="#17304a">面包店</text>
+  <text x="677" y="502" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="19" fill="#41586b">贷款债务人</text>
+  <line x1="290" y1="455" x2="540" y2="455" stroke="#174a75" stroke-width="3" marker-end="url(#right)"/>
+  <text x="420" y="443" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="700" fill="#174a75">发放贷款 20万元</text>
+  <line x1="550" y1="514" x2="294" y2="514" stroke="#8b4c25" stroke-width="3" marker-end="url(#left)"/>
+  <text x="422" y="503" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" fill="#8b4c25">依贷款合同偿还本息</text>
+  <text x="50" y="580" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" fill="#334e63">权利归属：甲银行对借款企业享有相应贷款债权。</text>
+  <rect x="24" y="626" width="792" height="56" rx="12" fill="#eaf2f6"/>
+  <text x="420" y="650" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#17304a">两份合同相互独立，不能画成王女士把3万元直接借给面包店。</text>
+  <text x="420" y="672" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" fill="#546474">图示不追踪银行贷款的逐笔资金来源。</text>
+</svg>
