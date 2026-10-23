@@ -18,7 +18,7 @@
 
 |优先级|课程|当前状态|下一步具体产出|管理入口|
 |---|---|---|---|---|
-|P0|01-C 股票与债券的本质|**项目负责人于2026-10-23明确“同意”，`editor-approved`已实际归档**（`reviews/01-C-editor-approval.md`）；G6定向复核由项目方报告92/100、Critical0/Major0/Minor4，且原88分历史审稿保留。**G7只完成法律/结构/仓库安全预检**，详见`reviews/01-C-g7-preflight.md`。|待G7生成并实际验收HTML/PDF、安全白名单/独立新历史、静态图与全部链接、版权及2026时效；最近GitHub Actions失败但无runner、无steps，不能算脚本执行；教师仓库完整权限审计未做。G7最终发行须另获明确授权；原PR Draft、Private、未合并，禁止直接公开旧Git历史。|Issue #64；`lesson/01-C`；Draft PR #65|
+|P0|01-C 股票与债券的本质|**`editor-approved`已获用户确认；G7已在Private分支实际生成并回读两份HTML候选**（`finished-lessons/01-C/index.html`、`assessment.html`），源级导航/三图内联ID/三K三Q锚点/无答案核验通过。`01-C-G7-rc1`是内部候选，见`manifest.json`和`reviews/01-C-g7-html-candidate.md`。|**G7仍未通过/未发布**：两HTML未实际浏览器渲染；PDF尚未生成；验证及可选PDF脚本已提交但尚未在完整Private checkout执行；Actions仍需排查零runner/steps；法律时效、完整Git历史和受控教师仓库权限及发行白名单安全未终验。需另行最终发行授权，严禁直接Public原Git历史或合并PR。|Issue #64；`lesson/01-C`；Draft PR #65|
 |P1|01-D 金融资产的主要类型|21节点中已有3个planned节点，尚未开始课程生产|待01-C G0完成并确认资源后按序立项；资产类别、ETF底层资产、风险流动性|将来独立Issue+主PR，**本轮不创建**|
 |P2|01-E 金融市场参与者及职能|已规划未编写|按课序核验券商、交易所、监管、中国结算|待立项|
 |P3|01-F 一级市场与二级市场|已规划未编写|发行/流通资金和证券权利的转移|待立项|
