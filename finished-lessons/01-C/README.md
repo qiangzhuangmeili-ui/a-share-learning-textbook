@@ -8,7 +8,7 @@
 - [独立练习HTML（assessment.html）](assessment.html)：依据`assessment/unit-01/01-C.md`生成，保留三个正式题的隐藏稳定锚点，**无参考答案**。
 - [构建与来源清单（manifest.json）](manifest.json)：记录源文件/网页的Git blob SHA、G7已执行的源级检查和PDF、浏览器渲染及安全审核缺项。
 
-HTML包含针对A4打印的基础样式，**但“可使用浏览器打印”不等于已经创建并检查PDF**。本轮`01-C-完整学习材料.pdf`尚未生成，因此目录中不会出现虚假的PDF链接或校验哈希。
+已实际生成 **[01-C完整学习材料｜14页PDF候选](01-C-完整学习材料-G7候选.pdf)**（教材11页＋练习3页）。本文件为**仅在Private分支中的G7构建候选，不是已批准发行的PDF**。经原文件SHA核对、PDF全文抽检、14页实际渲染拼图查看，并将7处构建机`file://`超链接改为PDF内跳转，保留4条官方HTTPS引用；详细SHA-256和校验状态见[manifest.json](manifest.json)。
 
 ## 可复现的本地校验与PDF候选构建
 
@@ -24,7 +24,7 @@ python scripts/validate_01c_release_candidate.py
 python scripts/validate_01c_release_candidate.py --pdf-out /private/verified-candidates
 ```
 
-请使用您真正有权读写、不会自动共享的私有目录替换示例输出路径。**截至当前没有实际执行这些命令，也没有产生可下载的01-C PDF文件**；仅提交了脚本和源码级预检记录。生成后应逐页渲染检查汉字、图示、表格、分页和书签，再汇总是否满足最终发布门槛。
+请使用您真正有权读写、不会自动共享的私有目录替换示例输出路径。**此备用WeasyPrint命令仍未实际执行**；本次14页候选PDF是在连接的授权Windows设备中由Microsoft Edge无头打印两张HTML、再用pypdf合并、改写本地超链接并使用pypdfium2渲染检查生成。**GitHub Actions与原仓库的通用本地复核脚本仍没有运行成功的证据**；最终验收需独立可复现日志及安全副本审计。
 
 ## 私有发行候选限制
 
