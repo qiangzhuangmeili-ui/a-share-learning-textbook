@@ -39,3 +39,9 @@
 - [Draft PR #67](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/67) 实际为 `open/draft/unmerged`，base=`main`、head=`lesson/01-D`；GitHub返回仅5个变更路径：本G0蓝图、来源候选、审核、交接及双队列，没有学生题答案或教师评分资料。
 - GitHub Actions与当时PR head关联的run **40075617658**：`completed/failure`。其 `structure` job ID **120818192772** 返回 `completed/failure`，**没有返回可用的步骤列表**（`steps=null`），也没有提供runner名称。这与执行并未证实的历史问题相似，但未核实本次失败根因；不能认定Python脚本或课程图谱断言失败，**也不能宣称CI成功**。
 - 真实且仅适用于G0的结构结果仍是本报告上述GitHub CSV→内存JS核查；项目CI标记 `CI-not-verified / Actions-failed-without-step-evidence`。后续G1/G3/G7如需等效验证，须有可复现脚本执行、退出码、日志与产物，或修复runner后重跑。
+
+
+## G1阶段末次远端结构核查（2026-10-24）
+- 最新PR head关联Actions run **40084257049**：`completed/failure`；job `structure` ID **120843830462** 无可用步骤列表（`steps=null`）。失败原因未证实；不可写CI通过，也不能据此判断资料卡内容失败。
+- 远端回读 `sources/sources.csv`：24条数据记录，source_id全部唯一，数据行列数11；G1新增12条与既有12条共24条。来源卡目录有12张卡片及索引README。
+- PR远端变更路径数：22；最新head：`40f0224b54d7b082aceffb4b7e02502fa7ba5a6e`。以上是GitHub内容/结构读取与手工JS检查，不等同于CI运行成功、G2事实核验或独立内容审稿。
