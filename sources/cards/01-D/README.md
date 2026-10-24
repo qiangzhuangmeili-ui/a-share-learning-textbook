@@ -11,6 +11,10 @@
 - [SRC-CSRC-FUNDOP-DRAFT-01](SRC-CSRC-FUNDOP-DRAFT-01.md) — 2026-10-09修订征求意见公告：仅用于法规时效，不作为现行规则。
 - [SRC-MOJ-DEPOSIT-01](SRC-MOJ-DEPOSIT-01.md) — 《存款保险条例》：被保险存款范围与偿付限额。
 
+## 中国证监会债券投教
+- [SRC-CSRC-BOND-INTRO-01](SRC-CSRC-BOND-INTRO-01.md) — 债券定义、可能收益来源及本金/利息合同关系。
+- [SRC-CSRC-BOND-STRATEGY-01](SRC-CSRC-BOND-STRATEGY-01.md) — 债券持有至到期、交易价差、利率变化与信用风险。
+
 ## 上海证券交易所ETF投教
 - [SRC-SSE-ETF-BASE-01](SRC-SSE-ETF-BASE-01.md) — ETF基本定义与交易/指数/基金三方面。
 - [SRC-SSE-ETF-STOCK-01](SRC-SSE-ETF-STOCK-01.md) — 股票ETF及宽基/行业/主题分类。
