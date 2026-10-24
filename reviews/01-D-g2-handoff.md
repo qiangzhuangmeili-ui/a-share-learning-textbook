@@ -48,3 +48,26 @@
 - 新增`reviews/01-D-coverage-matrix.md`逐行映射G0的三个冻结节点；新增`reviews/01-D-g2-supplement-01.md`记录复审意见、补证和定向复核范围；`sources/cards/01-D/README.md`已修正目录卡片计数与访问状态。
 - 当前G2状态：`G2-returned-for-evidence-coverage / targeted-review-pending`。不得写成G2通过，不得进入G4；PR #67继续Draft、未合并，仓库Private。
 - 本轮来源页面的具体定位和限制见补充报告；所有新source_id须在提交后再次结构校验。复核者只需定向检查新增7条claim、覆盖矩阵及README计数，无须机械重审初审全部28条。
+
+## 2026-10-24补证产物SHA快照（本节覆盖上文初审时的旧SHA）
+
+以下SHA在远端重新读取后核验，供定向复审锁定输入：
+
+- `sources/claim-ledgers/01-D.csv` — `da7a9de0553fb1c6a7db26dea08571dffed163af`（35条claim）
+- `sources/sources.csv` — `546c79cd109d62e911b8294e13ba20e8c22b2a5f`（34条source）
+- `sources/cards/01-D/README.md` — `abcd5a0871d21564ebf3a9d6666d91a7a3653576`（25张卡；23张已核验所列定位；2张unverified）
+- `sources/cards/01-D/SRC-RMB-REG-01.md` — `da96c5e987327b5beb017597e0daa764ed04fd9d`
+- `sources/cards/01-D/SRC-COMM-BANKLAW-01.md` — `d6d23f05818dd14f6e10ed3077832a6c9f3960cc`
+- `sources/cards/01-D/SRC-COMPANY-LAW-01.md` — `e1472b47bb63aafce934bb628ea6b7b4ab09b41c`
+- `sources/cards/01-D/SRC-MOF-TREASURY-01.md` — `361b57ce45a95024284b8fb46c7ec6d05f084fbe`
+- `sources/cards/01-D/SRC-MOF-SAVINGSBOND-01.md` — `4f8bec743deba5c7bb0a1d09c5da3fc2379ba894`
+- `sources/cards/01-D/SRC-CSRC-CORPBOND-RULE-01.md` — `8a8c57985aebfd228c5f153302adb762bab017a8`
+- `sources/cards/01-D/SRC-CSRC-CORPBOND-FAQ-01.md` — `1d21a2e1bf3144b72213fb213d7386088983c7da`
+- `reviews/01-D-coverage-matrix.md` — `094f2dfe15a5c527e0492ee1471417ad1c9c997e`
+- `reviews/01-D-g2-supplement-01.md` — `40c40c841ea60710ca9fc751ca137b6b4cf99bbb`
+- `reviews/01-D-source-review.md` — `2ba752e4e4d361b93616136d83a26dff5d40e49b`
+- `docs/WORK_QUEUE.md` — `f1d1c3287443188d0cdc70fb09848a8cb5127637`
+
+结构校验结果：35条claim、35个唯一claim_id、每行9列；34条source、34个唯一source_id、每行11列；全部claim引用均可在source index找到；覆盖矩阵中引用的claim_id与source_id均存在；README目录列出25张来源卡，明确标记两张未核实卡片。该校验是读取远端内容后的结构检查，不是CI通过证明。
+
+**当前门禁**：`G2-returned-for-evidence-coverage / targeted-review-pending`。以上SHA是复审输入快照；本交接文件本身随后更新，其新SHA应以远端回读为准。
