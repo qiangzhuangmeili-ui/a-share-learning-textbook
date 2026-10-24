@@ -18,7 +18,7 @@
 
 |优先级|课程|当前状态|下一步具体产出|管理入口|
 |---|---|---|---|---|
-|P0|01-C 股票与债券的本质|**G6由项目方提供的独立定向复核92分归档，项目负责人已同意`editor-approved`；G7现已真正生成并远端确认14页完整学生PDF候选（11页教材+3页练习）**及2份HTML，PDF当前Git blob `0e614cd29a28e633b5ea69e888cf6b138e8a43e6`、SHA-256 `12e6fc40e8a57f7698a11d4d2abd3e65a1814f35dc87eff0ba08b6184b331129`。PDF已渲染14页缩略拼图并修复7处本地file://链接、保留4官方链接，见`reviews/01-C-g7-pdf-build-audit.md`。|**仍非`G7-released`**：原Private源码Git历史存在教师资料/此前不安全PDF对象、必须采用白名单新历史独立发行并核安全；教师Vault全部协作者权限和最大发行许可/版权终审未通过；Actions无runner/steps，原仓库脚本未跑，但受控Windows实际Edge+pypdf打印与阅读检测已执行。2026破产法法效仍需发行日终核；四项Minor不阻断。PR继续Draft/Private、不合并；最终发行需另获明确授权。|Issue #64；`lesson/01-C`；Draft PR #65|
+|P0|01-C 股票与债券的本质|**2026-10-24项目负责人明确批准正式发布，01-C v1.0.0已实际提交独立Private学生资料仓库供授权用户使用。** 学生发行仓库`a-share-learning-student-preview`的main提交`a3e11a1a6649b0ec41549879990971b897d0fa65`，版本分支`release/01-C-v1.0.0`，包括HTML/Markdown/题卡/三原创图/图谱/清单；实际交付见`reviews/01-C-g7-authorized-private-release.md`。G6报告92分、Critical/Major=0，已editor-approved。|**区分发布范围**：私有授权读者正式版已发行，但并非Public网站。14页已验证PDF仍在原Private教材仓库，因连接器无法跨库复制二进制尚未内嵌学生新库；所有旧源码/教师库及含01-A未批预览的学生库不得直接切Public。若未来需要全网公开须另做仅01-C白名单新公开仓库/站点和权限/历史审查；原PR #65保持Draft、Private、未合并。|Issue #64；`lesson/01-C`；Draft PR #65|
 |P1|01-D 金融资产的主要类型|21节点中已有3个planned节点，尚未开始课程生产|待01-C G0完成并确认资源后按序立项；资产类别、ETF底层资产、风险流动性|将来独立Issue+主PR，**本轮不创建**|
 |P2|01-E 金融市场参与者及职能|已规划未编写|按课序核验券商、交易所、监管、中国结算|待立项|
 |P3|01-F 一级市场与二级市场|已规划未编写|发行/流通资金和证券权利的转移|待立项|
