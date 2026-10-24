@@ -12,3 +12,8 @@
 - **G2不可做**：不得把草案作为现行法规；不得把ETF投教中的宣传式概括当成无条件事实；不得写学生正文、替学生解题、把教师rubric/答案放进学生仓库。
 - **开放问题**：人民币现钞与存款教学分类；具体黄金ETF的合同/持仓；股票/债券ETF的实际流动性与风险边界；中国房产/实物资产的教学分类口径；2026征求意见稿最终状态；来源版权与再传播许可。
 - **状态**：`G1-source-collection-draft-complete / G2-fact-check-pending / PR-draft-private-unmerged`。
+
+## 2026-10-24后续状态更新（保留原始G1交接记录）
+- G2已在同一主PR继续开展，不能再按本交接单原始时间点理解为“未开始”。新增 `sources/claim-ledgers/01-D.csv` 28条主张、`reviews/01-D-source-review.md`逐条核验报告及 `reviews/01-D-g2-handoff.md`。
+- G2台账完成结构检查：28个唯一claim_id、每行9列；来源索引27条、source_id唯一、每行11列；所有claim引用的source_id均存在。
+- 事实核验报告由当前执行会话中的AI形成，**不是独立第二审稿人签署**；总编辑/独立复核签收仍待办。PR保持Draft、仓库保持Private。
