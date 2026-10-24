@@ -24,3 +24,9 @@
 - 本轮新增CL-01-D-029至CL-01-D-035，补齐现钞/存款、普通股权利、国债与公司债债权性质，并拆分流动性风险与价格/偿付风险。
 - 当前claim ledger应为35条唯一主张；source index应为34条唯一来源记录。引用完整性须在提交后再次运行结构校验。
 - **状态仍为 `G2-returned-for-evidence-coverage / targeted-review-pending`。** 新增证据与覆盖表需由复核者定向审查后，才能决定是否签收G2。
+
+
+
+## 当前阶段状态更新（2026-10-24）
+
+本矩阵形成时记录的G2退回状态为历史状态。用户现已明确确认G2通过，阶段决定见reviews/01-D-g2-editor-signoff.md。该矩阵继续作为G3/G4目标—证据映射依据；G3蓝图见blueprints/01-D-g3.md。没有因此更改冻结节点或解除blocked主张。
