@@ -17,3 +17,9 @@
 - G2已在同一主PR继续开展，不能再按本交接单原始时间点理解为“未开始”。新增 `sources/claim-ledgers/01-D.csv` 28条主张、`reviews/01-D-source-review.md`逐条核验报告及 `reviews/01-D-g2-handoff.md`。
 - G2台账完成结构检查：28个唯一claim_id、每行9列；来源索引27条、source_id唯一、每行11列；所有claim引用的source_id均存在。
 - 事实核验报告由当前执行会话中的AI形成，**不是独立第二审稿人签署**；总编辑/独立复核签收仍待办。PR保持Draft、仓库保持Private。
+
+
+## 2026-10-24补证后续状态（保留原始G1记录）
+- G2初审收到复审者的覆盖不完整意见后，已新增7张来源卡并补入CL-01-D-029至CL-01-D-035；详细证据与精确定位见`reviews/01-D-g2-supplement-01.md`。
+- `sources/cards/01-D/README.md`已按实际卡片路径修正为25张来源卡，其中23张已打开并阅读所列定位，`SRC-SZSE-05`和`SRC-SZSE-03`仍为unverified。
+- 当前G2状态为`G2-returned-for-evidence-coverage / targeted-review-pending`；新增映射待复核，不得将G2写成通过。
