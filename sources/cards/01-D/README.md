@@ -17,6 +17,8 @@
 - [SRC-SSE-ETF-CLASS-01](SRC-SSE-ETF-CLASS-01.md) — 按投资标的/投资方式两种分类轴。
 - [SRC-SSE-ETF-FAQ-01](SRC-SSE-ETF-FAQ-01.md) — 交易价格与申购赎回、场内价格与净值；易变交易细节暂不引用。
 
+- [SRC-CFA-REALASSET-01](SRC-CFA-REALASSET-01.md) — CFA Institute关于实物资产概念的专业教育材料；强调定义多样，非中国法律/会计分类。
+
 ## 一般投资者教育（明确标注外国法域）
 - [SRC-SEC-ASSET-01](SRC-SEC-ASSET-01.md) — 美国SEC关于资产类别、投资期限、风险承受与分散投资的一般解释；不能替代中国制度。
 
