@@ -11,4 +11,4 @@
 - **License / reuse**：未找到允许整篇转载或翻译的专项许可；仅使用必要法条定位、链接和原创概述，G7前再检查站点版权声明。
 - **Cross-check for legal status**：中国证监会法规数据库条目将《中华人民共和国证券投资基金法》标注为“现行有效”，并列出2015-04-24为最近修正日期（访问2026-10-24）：https://neris.csrc.gov.cn/falvfagui/rdqsHeader/mainbody?secFutrsLawId=e5cc920d0af7475ca44f1e69c5378244 。这比单独依赖托管全文页面更强，但发布前仍应复核是否出现新的法律修订。
 - **Verification status**：`official-full-text-opened / locator-read / CSRC-database-listed-effective-as-of-2026-10-24`。
-- **G2 follow-up**：复核最新法效与修法历史；将法条与具体教材主张逐条配对。
+- **G2 outcome**：本轮已将第3条、第5条与CL-01-D-001/002逐项配对；证监会法规数据库状态交叉核对见上文。**G7 follow-up**：正式发行前重新确认法规数据库状态与是否有新修订。
