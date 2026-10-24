@@ -34,3 +34,8 @@
 **已完成**：三稳定节点和题号、60分钟结构、分类树学习作品、必须规避的概念错误、官方资料初探、历史工作分线。**未完成**：G0独立编辑签收、G1正式采集、G2逐条核验、G3对齐、G4学生正文与原创配图、G5题卡/教师隔离、G6独立评分、G7构建发行。
 
 状态建议：`G0-artifacts-committed / editor-review-pending`（在GitHub实际提交完成后才使用前半句）；**不得**因总编辑自检就勾选G6或宣布G7。
+
+## PR建成后的远端与Actions核查（2026-10-24追加）
+- [Draft PR #67](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/67) 实际为 `open/draft/unmerged`，base=`main`、head=`lesson/01-D`；GitHub返回仅5个变更路径：本G0蓝图、来源候选、审核、交接及双队列，没有学生题答案或教师评分资料。
+- GitHub Actions与当时PR head关联的run **40075617658**：`completed/failure`。其 `structure` job ID **120818192772** 返回 `completed/failure`，**没有返回可用的步骤列表**（`steps=null`），也没有提供runner名称。这与执行并未证实的历史问题相似，但未核实本次失败根因；不能认定Python脚本或课程图谱断言失败，**也不能宣称CI成功**。
+- 真实且仅适用于G0的结构结果仍是本报告上述GitHub CSV→内存JS核查；项目CI标记 `CI-not-verified / Actions-failed-without-step-evidence`。后续G1/G3/G7如需等效验证，须有可复现脚本执行、退出码、日志与产物，或修复runner后重跑。
