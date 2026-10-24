@@ -71,3 +71,9 @@
 4. 结构校验结果与source_id引用完整性。
 
 **当前判定仍是G2退回补充、待定向复审。** 本补充报告不构成G2通过，也不授权开始G4写作。PR #67继续保持Draft、未合并；仓库保持Private。
+
+
+
+## 后续阶段决定（2026-10-24；覆盖本补充报告形成时的待复审状态）
+
+用户随后明确确认G2已通过，并授权推进G3。故本报告中的G2-not-approved / targeted-review-pending只描述本报告形成时的状态。当前阶段决定记录于reviews/01-D-g2-editor-signoff.md；G3蓝图见blueprints/01-D-g3.md。此更新不改变本报告中的证据边界，也不解除任何blocked主张。
