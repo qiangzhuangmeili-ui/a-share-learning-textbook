@@ -1,0 +1,41 @@
+# 跨对话交接单
+
+- **对话角色/本次任务**：角色02事实核验；完成01-D现有主张台账的逐条核验、补齐流动性来源缺口、形成正式报告与交接记录。
+- **日期/课号/节点ID**：2026-10-24；01-D；`K-01-D-01`、`K-01-D-02`、`K-01-D-03`。
+- **仓库/分支/关联Issue或PR**：`qiangzhuangmeili-ui/a-share-learning-textbook` / `lesson/01-D` / [Issue #66](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/66) / [Draft PR #67](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/67)。
+- **实际已读取文件及SHA（无法获取写未知）**：
+  - `prompts/roles/02_FACT_CHECKER.md` — `ea6459e24e796d205780c193d6ae9c7fc4ef1a22`
+  - `docs/SOURCE_POLICY.md` — `4fed7b2841fe9034f953b455667c0907a05509ea`
+  - `docs/PROJECT_WORKFLOW.md` — `9c9baebe518aa527d95372ecd98e059bde667093`
+  - `docs/HANDOFF_PROTOCOL.md` — `44090d51a18b9cfd82d342f740e53ea58038731e`
+  - `templates/HANDOFF.md` — 本轮实际读取；创建交接时模板SHA未另记录
+  - `sources/claim-ledgers/01-D.csv` — `45f6f973bce06965168f33541e2162e709b21068`
+  - `sources/sources.csv` — `908b39b2ce886837e7c89161799cfb6eed535e43`
+  - `reviews/01-D-source-review.md` — `09250cb7f7d9e6bdc19b26dab64fb4a0ac1cfe03`
+  - `sources/cards/01-D/SRC-NPCSC-FUNDLAW-01.md` 已更新；其最终blob SHA可在后续回读确认。
+  - `docs/WORK_QUEUE.md` 已更新；其最终blob SHA可在后续回读确认。
+- **本次实际创建/修改文件（含路径）**：
+  - 创建：`reviews/01-D-source-review.md`（28条逐项结论、原始来源链接、动态规则和产品特定边界、阶段结论）。
+  - 创建：`reviews/01-D-g2-handoff.md`（本文件）。
+  - 修改：`sources/claim-ledgers/01-D.csv`（CL-028补入深交所股票流动性条件及上交所ETF FAQ证据；CL-025限缩为中国法域来源；其余反面命题明确阻断）。
+  - 修改：`sources/cards/01-D/SRC-NPCSC-FUNDLAW-01.md`（补充中国证监会法规数据库“现行有效”状态交叉核对）。
+  - 修改：`sources/sources.csv`（更新基金法现行状态交叉核查备注）。
+  - 修改：`reviews/01-D-g1-handoff.md`（保留原始G1交接，并追加G2实际进展）。
+  - 修改：`docs/WORK_QUEUE.md`（更新B线01-D真实状态）。
+- **工具执行结果（若未真实提交，明确写未提交）**：以上G2文件已实际提交至GitHub的`lesson/01-D`分支；PR #67仍open/draft/unmerged，仓库保持Private。此交接文件提交后，PR head会继续前进，最终head需再次远端回读。
+- **已证实事实及来源编号**：
+  - CL-001/002：基金法第3、5条；证监会法规数据库条目标注现行有效、最近修正2015-04-24（截至2026-10-24）。
+  - CL-003/023：证监会第104号令第4条、第15—29条；2026-10-09修订公告仍明确为征求意见程序，反馈截止2026-11-08。
+  - CL-015/016：司法部《存款保险条例》第2、4、5条，最高偿付限额50万元并允许依法调整。
+  - CL-005/007/010/012/014/024：上交所ETF基础、股票ETF、债券ETF、黄金ETF、货币ETF、分类与FAQ页面，已对具体范围及动态交易规则加限制。
+  - CL-008/009/028：深交所《揭开股票的神秘面纱》第1—3问，明确股票收益不确定且流动性描述有条件；上交所FAQ明确ETF按市场价格交易、申赎依合同办理、债券ETF场内价格与场外净值机制不同。
+  - CL-027：证监会天津监管局债券投教页支持债券可能有利息与价差收益，并提示信用/价格风险；不等于保证收益。
+- **未核问题/假设/阻断错误**：
+  - CL-011、013、019、020、021、022为被明确否决的反面命题，不能写入学生教材作为正确结论；若作为错误示例，须在题目中清楚标示为待判断而非事实。
+  - 2026-10-09修订稿最终是否在后续出台，须在G7发行前复核。
+  - 具体ETF的持仓、交易/申赎、价格偏离、实物权利须依具体产品文件与现行交易所规则核对；本课不使用T+0/T+1等动态规则作通用事实。
+  - 来源可访问不等于取得全文转载/翻译许可；只使用原创概述与必要链接。
+  - 当前会话此前参与G1及台账创建，故本报告不是独立第二审稿上下文的签署；总编辑或独立复核签收待办。
+- **校验命令及结果**：对GitHub远端CSV执行读取后JS结构扫描（不是CI）：claim ledger 28条、28个唯一claim_id、每条9列；source index 27条、27个唯一source_id、每条11列；所有claim引用的source_id均存在。最新Actions显示failure且无可用steps，失败原因未证实，不宣称CI通过。
+- **任务门禁**：`G2-claim-review-draft-complete / editor-and-independent-signoff-pending`。28条主张均有明确处置；CL-028证据缺口已补。尚未正式标记G2通过。
+- **下一角色、必读输入、仅允许完成的工作**：总编辑/独立复核者先读本交接单、`reviews/01-D-source-review.md`、最新`sources/claim-ledgers/01-D.csv`及`sources/sources.csv`；签收或列出具体异议。获签收后角色03/06可推进G3教学蓝图与目标—证据—案例—练习对齐。禁止直接跳入G4、禁止将教师答案写入学生仓库、禁止合并或公开PR。
