@@ -3,6 +3,9 @@
 本目录属于编辑工作区，不是学生阅读材料。检索/访问日期：2026-10-24。来源可访问不等于获准全文转载；每张卡均区分直接支持范围、不可推断事项与后续核验。
 
 ## 中国官方法律与监管
+- [SRC-SZSE-02](SRC-SZSE-02.md) — 深交所股票定义、风险与可能收益来源；原文已打开。
+- [SRC-SZSE-05](SRC-SZSE-05.md) — 深交所债券基础候选；原始页面本轮超时，标为unverified。
+- [SRC-SZSE-03](SRC-SZSE-03.md) — 深交所债券市场候选；原始页面本轮超时，标为unverified。
 - [SRC-NPCSC-FUNDLAW-01](SRC-NPCSC-FUNDLAW-01.md) — 《证券投资基金法》：基金份额持有人收益/风险、基金财产独立、份额权利。
 - [SRC-CSRC-FUNDOP-01](SRC-CSRC-FUNDOP-01.md) — 公募基金运作管理办法第104号令：监管不保证投资价值、申赎条件、法定基金类别。
 - [SRC-CSRC-FUNDOP-DRAFT-01](SRC-CSRC-FUNDOP-DRAFT-01.md) — 2026-10-09修订征求意见公告：仅用于法规时效，不作为现行规则。
