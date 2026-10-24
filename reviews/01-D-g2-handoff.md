@@ -39,3 +39,12 @@
 - **校验命令及结果**：对GitHub远端CSV执行读取后JS结构扫描（不是CI）：claim ledger 28条、28个唯一claim_id、每条9列；source index 27条、27个唯一source_id、每条11列；所有claim引用的source_id均存在。最新Actions显示failure且无可用steps，失败原因未证实，不宣称CI通过。
 - **任务门禁**：`G2-claim-review-draft-complete / editor-and-independent-signoff-pending`。28条主张均有明确处置；CL-028证据缺口已补。尚未正式标记G2通过。
 - **下一角色、必读输入、仅允许完成的工作**：总编辑/独立复核者先读本交接单、`reviews/01-D-source-review.md`、最新`sources/claim-ledgers/01-D.csv`及`sources/sources.csv`；签收或列出具体异议。获签收后角色03/06可推进G3教学蓝图与目标—证据—案例—练习对齐。禁止直接跳入G4、禁止将教师答案写入学生仓库、禁止合并或公开PR。
+
+
+## 2026-10-24补证复审状态更新（优先于上文初审快照）
+- 复审者退回G2，原因是初版28条claim未映射G0要求的现钞/存款、普通股权利、国债/公司债债权性质等全部核心知识。已采纳并补证，不将原报告“G2 draft complete”视为最终放行。
+- 当前claim ledger：35条数据记录、35个唯一claim_id、每条9列；当前source index：34条数据记录、34个唯一source_id、每条11列。新claim为CL-01-D-029至CL-01-D-035。
+- 新增7张来源卡：SRC-RMB-REG-01、SRC-COMM-BANKLAW-01、SRC-COMPANY-LAW-01、SRC-MOF-TREASURY-01、SRC-MOF-SAVINGSBOND-01、SRC-CSRC-CORPBOND-RULE-01、SRC-CSRC-CORPBOND-FAQ-01。
+- 新增`reviews/01-D-coverage-matrix.md`逐行映射G0的三个冻结节点；新增`reviews/01-D-g2-supplement-01.md`记录复审意见、补证和定向复核范围；`sources/cards/01-D/README.md`已修正目录卡片计数与访问状态。
+- 当前G2状态：`G2-returned-for-evidence-coverage / targeted-review-pending`。不得写成G2通过，不得进入G4；PR #67继续Draft、未合并，仓库Private。
+- 本轮来源页面的具体定位和限制见补充报告；所有新source_id须在提交后再次结构校验。复核者只需定向检查新增7条claim、覆盖矩阵及README计数，无须机械重审初审全部28条。
