@@ -71,3 +71,12 @@
 结构校验结果：35条claim、35个唯一claim_id、每行9列；34条source、34个唯一source_id、每行11列；全部claim引用均可在source index找到；覆盖矩阵中引用的claim_id与source_id均存在；README目录列出25张来源卡，明确标记两张未核实卡片。该校验是读取远端内容后的结构检查，不是CI通过证明。
 
 **当前门禁**：`G2-returned-for-evidence-coverage / targeted-review-pending`。以上SHA是复审输入快照；本交接文件本身随后更新，其新SHA应以远端回读为准。
+
+
+
+## 2026-10-24用户确认G2通过与G3启动（覆盖上文历史待复核状态）
+
+- 用户在项目对话中明确确认G2已通过并要求进入下一阶段；据此记录G2已通过，进入G3。该记录不虚构独立审稿人姓名，也不声称存在额外的GitHub正式APPROVE审查事件。
+- 签收记录：reviews/01-D-g2-editor-signoff.md。
+- G3蓝图：blueprints/01-D-g3.md；G3交接：reviews/01-D-g3-handoff.md。
+- 当前状态：G2-approved-by-user-confirmation / G3-blueprint-draft-complete / G3-editor-review-pending / G4-not-started。
