@@ -9,5 +9,6 @@
 - **Direct use for 01-D**：说明基金份额代表受法律及基金合同约束的持有人权利；基金份额持有人承担相应投资风险；基金份额不是银行存款的同义词。与ETF定义配合时应避免把“产品份额”和“底层资产”混成同一分类轴。
 - **Do not infer**：该法不单独证明每一只ETF的实际持仓、交易规则、赎回安排或本金保障；页面所载2015年修正状态不能替代发行日的最新法规沿革核查。
 - **License / reuse**：未找到允许整篇转载或翻译的专项许可；仅使用必要法条定位、链接和原创概述，G7前再检查站点版权声明。
-- **Verification status**：`official-full-text-opened / locator-read / current-amendment-history-not-exhaustively-checked`。
+- **Cross-check for legal status**：中国证监会法规数据库条目将《中华人民共和国证券投资基金法》标注为“现行有效”，并列出2015-04-24为最近修正日期（访问2026-10-24）：https://neris.csrc.gov.cn/falvfagui/rdqsHeader/mainbody?secFutrsLawId=e5cc920d0af7475ca44f1e69c5378244 。这比单独依赖托管全文页面更强，但发布前仍应复核是否出现新的法律修订。
+- **Verification status**：`official-full-text-opened / locator-read / CSRC-database-listed-effective-as-of-2026-10-24`。
 - **G2 follow-up**：复核最新法效与修法历史；将法条与具体教材主张逐条配对。
