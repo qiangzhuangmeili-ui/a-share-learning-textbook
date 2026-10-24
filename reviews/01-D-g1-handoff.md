@@ -5,7 +5,7 @@
 - **工作分支**：`lesson/01-D`。
 - **当前阶段**：G0总编辑范围签收完成；G1来源卡与来源索引已提交；G2未开始。
 - **已读项目规范**：`docs/PROJECT_WORKFLOW.md` V0.5、`docs/SOURCE_POLICY.md` V0.1、`docs/HANDOFF_PROTOCOL.md`、`prompts/roles/01_SOURCE_RESEARCHER.md`。
-- **新增来源卡**：`sources/cards/01-D/README.md`及12张以source_id命名的卡；`sources/sources.csv`新增12条记录。
+- **新增来源卡**：`sources/cards/01-D/README.md`及15张新增source_id卡片；另对3条既有深交所种子来源建卡并更新访问状态；`sources/sources.csv`新增15条记录。
 - **原始来源范围**：中国证监会、国家市场监督管理总局托管的法律全文、司法部国家行政法规库、上交所ETF教育/FAQ、美国SEC Investor.gov（只作外国法域的一般概念对照）。
 - **实际核验**：已打开原始官方页面及选定条文/段落；具体范围见每张source card。没有完成完整法律沿革/所有产品合同/版权许可的穷尽核查。来源存在不代表claim已证实。
 - **G2可做**：对分类轴、基金份额权利、ETF与底层敞口、存款保险范围、基金申赎和风险陈述建立逐条claim ledger；优先用中国法律/监管/交易所原始资料，明确法域和适用时间；对不支持的主张标记unsupported或needs-source。
