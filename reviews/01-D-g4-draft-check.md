@@ -54,3 +54,10 @@
 4. G4不是G6/G7通过，不生成HTML/PDF发布版本，不变更PR Draft或仓库权限。
 
 **状态：G3-editor-approved / G4-student-manuscript-committed / G4-author-self-check-complete / G4-independent-editor-review-pending / G5-G7-not-approved。**
+
+
+## 2026-10-25 中文表达改写后复核（覆盖原稿SHA及字数）
+- 旧稿SHA`5b5a03833ef2f64089f06f5d3c5321aed00372dd`对应本报告形成时的初稿；**现行正文**已更新为SHA`59bf8138157c034dd4976bb1fa699508737afba4`，373行、10,992字符。
+- 改写着重调整导入顺序、术语引入、债权和权益的生活例子、ETF基金份额与底层资产区别、收益和三类风险，详情见`reviews/01-D-g4-language-polish.md`。
+- 现行稿3个节点锚点、17条原来源URL、同一原创SVG路径、无答案综合练习及7/30天复习已在GitHub回读后核实仍然存在；全部17条URL在来源索引中有对应记录，未逐页实时核验URL可用性。
+- 仍待真正独立中文可读性与金融范围审查；本次作者自改不能视为G4独立审核或G6通过。
