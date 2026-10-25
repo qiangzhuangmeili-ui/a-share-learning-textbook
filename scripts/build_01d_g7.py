@@ -97,6 +97,10 @@ def validate_inputs() -> tuple[dict, dict]:
     missing = [str(p) for p in SOURCE_FILES if not (ROOT / p).is_file()]
     if missing:
         raise RuntimeError("Missing source files: " + ", ".join(missing))
+    lesson_text = (ROOT / "lessons/unit-01/01-D.md").read_text("utf-8")
+    assert "两轴资产识别图/表" in lesson_text, "Revised two-axis learning artifact is missing"
+    assert "它们不是同一逻辑层级" in lesson_text, "Heterogeneous-label caveat is missing"
+    assert "分类树" not in lesson_text, "Outdated single-tree terminology remains in student lesson"
     cards = json.loads((ROOT / "cards/unit-01/01-D.json").read_text("utf-8"))
     arr = cards["cards"]
     assert len(arr) == 9 and len({a["card_id"] for a in arr}) == 9
@@ -198,9 +202,9 @@ def build(outdir: Path) -> None:
                 assert secret not in contents, f"Forbidden teacher material reference in {rel}"
     manifest = {
         "lesson_id": "01-D",
-        "status": "g7-engineering-candidate-not-released",
+        "status": "classification-revision-candidate-not-released",
         "candidate_date": "2026-10-25",
-        "review": "G6-content-pass 95/100 C=0 M=0 per targeted review, owner authorized G7 entry",
+        "review": "classification-model revision 2026-10-25; prior G6 95/100 applies only to pre-revision SHA; targeted review pending",
         "input_sha256": {p: sha256(ROOT/p) for p in SOURCE_FILES},
         "build_sha256": {p: sha256(outdir/p) for p in sorted(allowed)},
         "checks": {**checks, **link_check, "pdf_built": len(pdf_files),

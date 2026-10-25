@@ -17,7 +17,7 @@
 
 |优先|课程|当前阶段与门禁|下一份实际交付|入口|
 |---|---|---|---|---|
-|P0|01-D 金融资产的主要类型|**G0–G5已完成必要学生/隔离教师内容交付；G6独立AI定向复核95/100、Critical0、Major0、Minor2，已记录G6-content-pass；2026-10-25用户确认采纳并允许进入G7。G7已创建Private学生HTML工程候选并完成27处内部链接、6处知识/考核锚点及9卡检查；新Minor已工程修正；尚未实际生成PDF/ZIP或完成全部G7构建、法规/版权/权限校验，未发布**|在授权的中文字体/构建环境按`docs/01-D-G7-BUILD.md`实际生成并渲染核验HTML/PDF/ZIP，记录SHA-256和构建日志；逐一复核外链、法规时效和隔离权限，向负责人提交明确发行范围审批；勿合并PR/公开仓库/擅自发布。当前进展见`reviews/01-D-g7-entry-preflight.md`|[Issue #66](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/66) / [Draft PR #67](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/67)|
+|P0|01-D 金融资产的主要类型|**分类框架修订中**：用户要求全量调整中间产物与最终教材。已将学生正文、练习、自检卡、题卡初步改为“两轴资产识别图/表”；G0/G3、证据覆盖、图谱、SVG及教师评分合同还需同步。修订前G6 95/100与G7构建报告只适用于旧SHA，不能当作新版通过。|完成全部源文件/教师rubric与回归测试同步；更新HTML、PDF、ZIP；运行静态一致性检查；由独立审稿上下文对受影响目标、题目和判分合同定向复核。此期间不得把旧PDF作为最新版或声称新版已通过G6/G7。|[Issue #66](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/66) / [Draft PR #67](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/67)|
 |P1|01-E 金融市场参与者及职能|21节点中有planned节点，未正式写课|01-D达到必要编辑准入并留完整交接后按序立项|未来Issue|
 |P2|01-F 一级市场与二级市场|已规划未编写|在01-E后按既定课程顺序G0启动|未来Issue|
 |P3|01-G 知识整合与综合验收|已规划未编写|学生自主提交金融市场结构图并进行100分验收；禁止代答|未来Issue|
