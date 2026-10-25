@@ -91,19 +91,19 @@
       "assessment_id": "Q-01-D-01",
       "kind": "apply",
       "difficulty": 3,
-      "front": "给定人民币纸币、银行活期存款、普通股、普通公司债、金条和住宅，画出允许交叉标签的分类示意，并解释至少三项依据。",
-      "answer_format": "分类图或表格＋三条理由",
+      "front": "给定人民币纸币、银行活期存款、普通股、普通公司债、金条和住宅，制作两轴资产识别图/表，分别记录直接持有的对象或权利、适用的产品形式/投资标的，并解释至少三项依据。",
+      "answer_format": "两轴识别图/表＋三条理由",
       "time_estimate_minutes": 4,
       "hint_strategy": {
         "release": "after-first-independent-attempt",
-        "hint": "逐项问是什么资产或权利、是否有具体义务人、是否直接持有实物。"
+        "hint": "先分别写“直接持有的对象或权利”与“相关投资标的/价格因素”；四组入门标签采用的判断角度不同，不要把它们当成互斥且穷尽的分类。"
       },
       "feedback_strategy": {
         "release": "after-answer-saved",
         "kind": "process-feedback-only",
         "instructions": "先检查有没有完成题目要求、提供分类理由和指出资料边界；正确性须依独立受控的评分标准核验。"
       },
-      "observable_standard": "完成六项分类；为至少三项写下实质性理由；允许交叉标签。",
+      "observable_standard": "区分六项的直接持有对象/权利与适用的产品形式/投资关联；至少三项有实质性理由；不把四组入门标签当作同层级互斥分类。",
       "student_self_check": "核对回答是否覆盖题目的各项要求；若缺少判断理由或出现无条件保证，标记需复习，不自行认定已掌握。",
       "critical_error_handling": "出现核心概念混淆或没有依据的绝对化保证时暂停掌握判定，重读相关章节并重新作答；具体评分由受控独立标准处理。",
       "study_link": "../../lessons/unit-01/01-D.md#node-K-01-D-01",
