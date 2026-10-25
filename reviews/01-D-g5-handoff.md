@@ -42,3 +42,11 @@
 - **不允许**：自报G6审稿独立性/评分通过；合并PR、公开仓库、发布HTML/PDF、修改G0冻结ID，或写入教师答案/学员信息。
 
 **阶段结论：`G5-student-materials-complete / G5-structural-check-pass / private-answer-rubric-pending / G5-not-final / G6-G7-not-started`。**
+
+
+## 2026-10-25：经用户授权，教师专用私有仓库内评分资源已建立（覆盖上述历史待办状态）
+
+- 用户授权在既有教师专用私有仓库中选择目录，已按既有约定建立受控教师评分合同v1及合成回归样例。该仓库目前Private，授权连接可写；教师资源只存在于教师库，**不得复制到本学生仓库或其Git历史**。
+- 已创建完整三道冻结Q题教师答案和分项评分细则、九张自检卡的教师核验规则，以及8份虚构一致性/关键错误边界答卷。教师内容已远端回读并通过基本结构校验，尚未获独立定向G6签收。
+- 安全、版本与交付证据（无教师答案）详见`reviews/01-D-g5-private-scoring-evidence.md`。学生JSON仍保留`answer_ref:null`，不把教师实际存储路径暴露给学生端。
+- 当前状态更新为：`G5-private-teacher-rubric-v1-created / G5-independent-scoring-review-pending / G6-Major-01-evidence-delivered-but-not-cleared / G6-content-pass-no`。本文件前文所述“私有评分资源未创建”仅代表提交本次补交材料之前的历史情况。
