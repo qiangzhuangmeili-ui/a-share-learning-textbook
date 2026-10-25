@@ -1,5 +1,8 @@
 # 01-D｜G4学生教材中文表达与知识点呈现优化记录
 
+> **版本状态补记（2026-10-25）**：本文件的审查结论适用于此前冻结的学生教材/题目SHA。随后用户提出分类框架问题，已启动实质性修订：把“四组入门标签”明确为不同判断角度，并将学习产出和Q-01-D-01改为“两轴资产识别图/表”。本报告不构成新版通过证据；请以 `reviews/01-D-classification-model-revision.md` 为当前状态入口，等待受影响范围的定向复核。
+
+
 - **日期**：2026-10-25
 - **课程/分支**：01-D / `lesson/01-D`
 - **Issue / PR**：[Issue #66](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/66) / [Draft PR #67](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/67)

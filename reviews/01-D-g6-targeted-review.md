@@ -1,5 +1,8 @@
 # 01-D｜G6第二轮定向复审及内容放行记录
 
+> **版本状态补记（2026-10-25）**：本文件的审查结论适用于此前冻结的学生教材/题目SHA。随后用户提出分类框架问题，已启动实质性修订：把“四组入门标签”明确为不同判断角度，并将学习产出和Q-01-D-01改为“两轴资产识别图/表”。本报告不构成新版通过证据；请以 `reviews/01-D-classification-model-revision.md` 为当前状态入口，等待受影响范围的定向复核。
+
+
 - **日期**：2026-10-25
 - **身份与范围**：`independent-AI-review / same-reviewer-targeted-rereview`。此复审独立于01-D撰稿及评分合同编写角色，但与上一轮AI G6审稿在同一对话上下文，**不是第二位独立人类/AI评分者的盲审，不是持证金融或法律专业人士复核**。
 - **仓库/PR**：`qiangzhuangmeili-ui/a-share-learning-textbook`（Private）/ `lesson/01-D` / [Issue #66](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/66) / [Draft PR #67](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/67)
