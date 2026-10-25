@@ -1,0 +1,62 @@
+{
+  "lesson_id": "01-C",
+  "version": "v1.0.0",
+  "published_on": "2026-10-24",
+  "student_progress_included": false,
+  "nodes": [
+    {
+      "node_id": "K-01-C-01",
+      "title": "股票作为权益凭证",
+      "objective": "解释普通股的所有权属性及主要股东权利",
+      "node_kind": "concept",
+      "lesson_anchor": "lessons/unit-01/01-C.md#node-K-01-C-01",
+      "assessment_id": "Q-01-C-01",
+      "estimate_minutes": 15,
+      "status": "published"
+    },
+    {
+      "node_id": "K-01-C-02",
+      "title": "债券作为债权凭证",
+      "objective": "解释债券的债权属性及约定偿付义务和信用风险",
+      "node_kind": "concept",
+      "lesson_anchor": "lessons/unit-01/01-C.md#node-K-01-C-02",
+      "assessment_id": "Q-01-C-02",
+      "estimate_minutes": 15,
+      "status": "published"
+    },
+    {
+      "node_id": "K-01-C-03",
+      "title": "收益来源与清偿顺序",
+      "objective": "区分股息利息和价差，并解释清偿顺序的不确定性",
+      "node_kind": "concept",
+      "lesson_anchor": "lessons/unit-01/01-C.md#node-K-01-C-03",
+      "assessment_id": "Q-01-C-03",
+      "estimate_minutes": 15,
+      "status": "published"
+    }
+  ],
+  "internal_edges": [
+    {
+      "source_id": "K-01-C-01",
+      "target_id": "K-01-C-03",
+      "relation": "requires",
+      "status": "published"
+    },
+    {
+      "source_id": "K-01-C-02",
+      "target_id": "K-01-C-03",
+      "relation": "requires",
+      "status": "published"
+    },
+    {
+      "source_id": "K-01-C-01",
+      "target_id": "K-01-C-02",
+      "relation": "contrasts_with",
+      "status": "published"
+    }
+  ],
+  "external_prerequisite_ids": [
+    "K-01-B-03"
+  ],
+  "note": "课程先修图快照；外部节点暂只列ID，不能认作本课内可点击链接"
+}

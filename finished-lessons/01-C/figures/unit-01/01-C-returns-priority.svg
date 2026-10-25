@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1130" height="670" viewBox="0 0 1130 670" role="img" aria-labelledby="title desc">
+<title id="title">三类收益的支付路径与企业破产清偿的两类财产视角</title>
+<desc id="desc">图上部区分公司向股东有条件支付股息、发行人向债券持有人按约支付利息、证券买方向卖方支付交易价款。图下部分将特定担保财产的优先受偿与一般破产财产的法定顺序分开表示，注明担保不足部分转普通债权且存在法定特殊情形。</desc>
+<rect width="1130" height="670" rx="22" fill="#f8fafc"/>
+<text x="40" y="53" font-family="sans-serif" font-size="29" font-weight="700" fill="#0f172a">收益来自谁？遇到破产又要先看什么？</text>
+<text x="44" y="93" font-family="sans-serif" font-size="21" font-weight="700" fill="#334155">上：三条不同的付款关系</text>
+<rect x="45" y="111" width="325" height="122" rx="13" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+<text x="207" y="153" text-anchor="middle" font-family="sans-serif" font-size="23" font-weight="700" fill="#075985">股息（分红）</text>
+<text x="207" y="190" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#075985">公司 → 股东</text>
+<text x="207" y="217" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#475569">符合利润分配条件时</text>
+<rect x="403" y="111" width="325" height="122" rx="13" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="565" y="153" text-anchor="middle" font-family="sans-serif" font-size="23" font-weight="700" fill="#166534">债券利息</text>
+<text x="565" y="190" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#166534">债务人 → 持券人</text>
+<text x="565" y="217" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#475569">依条款约定，不保证到账</text>
+<rect x="760" y="111" width="325" height="122" rx="13" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="922" y="153" text-anchor="middle" font-family="sans-serif" font-size="23" font-weight="700" fill="#92400e">交易买卖价差</text>
+<text x="922" y="190" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#92400e">证券买方 ↔ 卖方</text>
+<text x="922" y="217" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#475569">买卖价格之差可盈可亏</text>
+<text x="44" y="284" font-family="sans-serif" font-size="21" font-weight="700" fill="#334155">下：企业破产清算时应分开看两种财产关系</text>
+<rect x="45" y="308" width="500" height="254" rx="15" fill="#f0f9ff" stroke="#0284c7" stroke-width="2"/>
+<text x="295" y="351" text-anchor="middle" font-family="sans-serif" font-size="23" font-weight="700" fill="#075985">特定设有担保权的财产</text>
+<text x="295" y="389" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#0c4a6e">有效担保权人对该财产原则上优先受偿</text>
+<path d="M295 407 V443" stroke="#0284c7" stroke-width="4"/><path d="M295 452 l -9 -13 h18 z" fill="#0284c7"/>
+<rect x="91" y="465" width="408" height="67" rx="10" fill="white" stroke="#7dd3fc"/>
+<text x="295" y="492" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#075985">如担保物不足清偿</text>
+<text x="295" y="519" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#075985">未受偿部分转为普通债权</text>
+<rect x="585" y="308" width="500" height="254" rx="15" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+<text x="835" y="351" text-anchor="middle" font-family="sans-serif" font-size="23" font-weight="700" fill="#166534">一般破产财产的分配</text>
+<text x="835" y="390" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#166534">先支付破产费用、共益债务</text>
+<path d="M835 406 V440" stroke="#16a34a" stroke-width="4"/><path d="M835 449 l -9 -13 h18 z" fill="#16a34a"/>
+<rect x="630" y="460" width="410" height="76" rx="10" fill="white" stroke="#86efac"/>
+<text x="835" y="489" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#166534">再依法处理职工等法定优先债权</text>
+<text x="835" y="517" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#166534">其后才是普通破产债权</text>
+<rect x="45" y="581" width="1040" height="60" rx="12" fill="#fff7ed" stroke="#fb923c" stroke-width="2"/>
+<text x="565" y="609" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#9a3412">顺位不等于足额兑现；同顺位财产不足时可能按比例分配</text>
+<text x="565" y="634" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#9a3412">图仅示意基本规则；特定历史职工债权等法定例外另须注意</text>
+</svg>

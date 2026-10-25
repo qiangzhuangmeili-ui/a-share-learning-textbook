@@ -1,0 +1,66 @@
+{
+  "lesson_id": "01-C",
+  "version": "v1.0.0",
+  "release_date": "2026-10-24",
+  "status": "published_private_authorized_readers_only",
+  "public_internet_access": false,
+  "approved_by_owner": true,
+  "reported_G6": {
+    "score": 92,
+    "critical": 0,
+    "major": 0,
+    "minor": 4
+  },
+  "student_only": true,
+  "files": [
+    "index.html",
+    "assessment.html",
+    "lessons/unit-01/01-C.md",
+    "assessment/unit-01/01-C.md",
+    "cards/unit-01/01-C.json",
+    "figures/unit-01/01-C-equity-rights.svg",
+    "figures/unit-01/01-C-bond-cashflows.svg",
+    "figures/unit-01/01-C-returns-priority.svg",
+    "curriculum/01-C-graph.json",
+    "README.md",
+    "manifest.json"
+  ],
+  "pdf": {
+    "location": "private_source_repository_main_finished_lessons",
+    "url": "https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/blob/main/finished-lessons/01-C/01-C-%E5%AE%8C%E6%95%B4%E5%AD%A6%E4%B9%A0%E6%9D%90%E6%96%99.pdf",
+    "pages": 14,
+    "sha256": "12e6fc40e8a57f7698a11d4d2abd3e65a1814f35dc87eff0ba08b6184b331129",
+    "copied_into_student_repository": false,
+    "reason": "connected GitHub tool does not provide binary cross-repository copy",
+    "original_build_sha256": "12e6fc40e8a57f7698a11d4d2abd3e65a1814f35dc87eff0ba08b6184b331129",
+    "archive_note": "PDF blob copied unchanged from its private lesson/01-C candidate to the common finished-lessons entry; original PDF may retain pre-approval candidate wording."
+  },
+  "law_checked_on": "2026-10-24",
+  "official_sources": [
+    {
+      "name": "2023公司法",
+      "url": "https://policy.mofcom.gov.cn/claw/clawContent.shtml?id=98771"
+    },
+    {
+      "name": "2006企业破产法（国家法律法规数据库）",
+      "url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf63c7c0343"
+    },
+    {
+      "name": "公司债券发行与交易管理办法（222号令）",
+      "url": "https://www.csrc.gov.cn/csrc/c101953/c7438204/content.shtml"
+    },
+    {
+      "name": "2019证券法",
+      "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/202111/t20211124_2544351.html"
+    }
+  ],
+  "source_repo_history_inherited": false,
+  "teacher_answer_material_included": false,
+  "learner_data_included": false,
+  "notes": [
+    "2026企业破产法二审稿未证实生效",
+    "4项Minor不阻断出版",
+    "本次限私有授权读者分发；真正公共网络发布尚未启用",
+    "同意发布不表示同意将包含01-A预览的整个仓库设为Public"
+  ]
+}
