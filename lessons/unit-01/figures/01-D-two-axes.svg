@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 470" role="img" aria-labelledby="title desc">
+<title id="title">基金份额与底层资产：两个需要分别回答的问题</title>
+<desc id="desc">左侧展示投资者直接持有股票ETF、债券ETF或黄金ETF的基金份额，右侧分别列出股票相关、债券相关和黄金相关的经济敞口。中间的虚线表示投资标的或风险关联，不代表投资者直接拥有对应实物或所有成分证券。具体产品持仓以基金文件为准。</desc>
+<rect x="0" y="0" width="1040" height="470" rx="22" fill="#f8fafc"/>
+<text x="42" y="50" font-size="26" font-weight="700" fill="#17324f" font-family="Noto Sans CJK SC,PingFang SC,Microsoft YaHei,sans-serif">为什么“持有ETF”与“持有什么资产敞口”是两道题？</text>
+<text x="45" y="84" font-size="16" fill="#557086" font-family="Noto Sans CJK SC,PingFang SC,Microsoft YaHei,sans-serif">分别看法律上的直接持有形式，以及产品价格主要关联的投资标的</text>
+<rect x="38" y="110" width="432" height="270" rx="16" fill="#e7f0f8" stroke="#9fc1da" stroke-width="1.8"/>
+<rect x="570" y="110" width="432" height="270" rx="16" fill="#eaf3eb" stroke="#a7caa9" stroke-width="1.8"/>
+<text x="61" y="148" font-size="20" font-weight="700" fill="#164268" font-family="Noto Sans CJK SC,PingFang SC,Microsoft YaHei,sans-serif">问题一：投资者直接持有什么？</text>
+<text x="593" y="148" font-size="20" font-weight="700" fill="#256244" font-family="Noto Sans CJK SC,PingFang SC,Microsoft YaHei,sans-serif">问题二：投资风险与什么相关？</text>
+<g font-family="Noto Sans CJK SC,PingFang SC,Microsoft YaHei,sans-serif" font-size="19" text-anchor="middle">
+<rect x="70" y="173" width="360" height="52" rx="10" fill="white" stroke="#93b9d4"/>
+<rect x="70" y="241" width="360" height="52" rx="10" fill="white" stroke="#93b9d4"/>
+<rect x="70" y="309" width="360" height="52" rx="10" fill="white" stroke="#93b9d4"/>
+<text x="250" y="207" fill="#17324f">股票ETF的基金份额</text>
+<text x="250" y="275" fill="#17324f">债券ETF的基金份额</text>
+<text x="250" y="343" fill="#17324f">黄金ETF的基金份额</text>
+<rect x="602" y="173" width="360" height="52" rx="10" fill="white" stroke="#a9c9a8"/>
+<rect x="602" y="241" width="360" height="52" rx="10" fill="white" stroke="#a9c9a8"/>
+<rect x="602" y="309" width="360" height="52" rx="10" fill="white" stroke="#a9c9a8"/>
+<text x="782" y="207" fill="#256244">股票相关指数或组合敞口</text>
+<text x="782" y="275" fill="#256244">债券相关指数或组合敞口</text>
+<text x="782" y="343" fill="#256244">黄金相关价格敞口</text>
+</g>
+<g fill="none" stroke="#758a9b" stroke-width="2.6" stroke-dasharray="7 5" stroke-linecap="round">
+<path d="M438 199 L596 199"/>
+<path d="M438 267 L596 267"/>
+<path d="M438 335 L596 335"/>
+</g>
+<g fill="#758a9b"><path d="M595 199 l-12 -6 v12 z"/><path d="M595 267 l-12 -6 v12 z"/><path d="M595 335 l-12 -6 v12 z"/></g>
+<rect x="38" y="398" width="964" height="49" rx="10" fill="#fff2dc"/>
+<text x="55" y="429" fill="#795328" font-size="16" font-family="Noto Sans CJK SC,PingFang SC,Microsoft YaHei,sans-serif">注意：虚线仅表示标的或风险关联，不表示持有人直接拥有基金的各项底层资产或指定金条。</text>
+</svg>
