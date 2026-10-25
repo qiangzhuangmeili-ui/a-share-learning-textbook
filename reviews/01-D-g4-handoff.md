@@ -52,3 +52,10 @@ G4稿件**已真实提交，当前为作者初稿和自检完成、待独立编�
 - 最新`lessons/unit-01/01-D.md` blob SHA为`59bf8138157c034dd4976bb1fa699508737afba4`（旧版`5b5a03833ef2f64089f06f5d3c5321aed00372dd`仅为历史快照）。
 - 逐项改写理由及自检见`reviews/01-D-g4-language-polish.md`。节点锚点3个、17个原来源链接、同一SVG图示及无答案练习保留；G2范围与六条blocked未改变。
 - 当前阶段：`G4-Chinese-rewrite-committed / independent-readability-review-pending`。不得自报为独立中文审稿或G6验收通过。
+
+
+## 2026-10-25 用户中文表达初审通过（最新审核状态）
+
+- 用户阅读现行G4中文修订稿后确认“可以，初审通过了”。本轮以教材blob SHA `59bf8138157c034dd4976bb1fa699508737afba4` 为初审对应版本。
+- 正式记录：`reviews/01-D-g4-initial-review-signoff.md`。该确认只表示本轮中文表达**初审通过**，不能冒充独立中文审稿或G6/G7验收。
+- 下一阶段允许依据该稿准备G5学生练习与自检卡，但需先实际提交对应文件才可报告G5已开始/完成；教师答案与评分密钥严禁写入学生仓库。
