@@ -17,7 +17,7 @@
 
 |优先|课程|当前阶段与门禁|下一份实际交付|入口|
 |---|---|---|---|---|
-|P0|01-D 金融资产的主要类型|**G0–G2已签收；G3蓝图实际复核并补齐教学递进及7/30天复习，已签收；G4中文学生教材Markdown和原创SVG已提交，作者静态自检已完成，等待独立中文/事实编辑复核；G5–G7未通过**|先审阅`lessons/unit-01/01-D.md`、`figures/01-D-two-axes.svg`与`reviews/01-D-g4-draft-check.md`；纠正实质问题后再定G4准入；G5题卡与教师答案隔离、G6独立内容审读、G7技术授权均未启动|[Issue #66](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/66) / [Draft PR #67](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/67)|
+|P0|01-D 金融资产的主要类型|**G0–G3已签收；G4中文教材完成整篇语言重写（正文新SHA 59bf8138…），原图和节点未变；作者静态自检完成、独立中文可读性及金融事实复核仍待办；G5–G7未通过**|定向审阅`lessons/unit-01/01-D.md`与`reviews/01-D-g4-language-polish.md`，重点核对句式自然度、知识解释台阶及关键金融概念是否准确；G5题卡/独立G6及G7发布均未授权|[Issue #66](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/66) / [Draft PR #67](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/67)|
 |P1|01-E 金融市场参与者及职能|21节点中有planned节点，未正式写课|01-D达到必要编辑准入并留完整交接后按序立项|未来Issue|
 |P2|01-F 一级市场与二级市场|已规划未编写|在01-E后按既定课程顺序G0启动|未来Issue|
 |P3|01-G 知识整合与综合验收|已规划未编写|学生自主提交金融市场结构图并进行100分验收；禁止代答|未来Issue|
