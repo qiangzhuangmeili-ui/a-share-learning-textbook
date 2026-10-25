@@ -1,6 +1,6 @@
 # Source card｜SRC-CFA-REALASSET-01
 
-- **Title**：Real assets: definition and investing basics
+- **Title**：Real asset investment: The infrastructure moment is now
 - **Publisher**：CFA Institute（特许金融分析师协会）。
 - **Original URL**：https://www.cfainstitute.org/insights/articles/real-asset-investment-infrastructure
 - **Date**：2025-01-24；本轮访问2026-10-24。
