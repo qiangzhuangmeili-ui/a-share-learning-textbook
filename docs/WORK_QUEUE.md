@@ -17,7 +17,7 @@
 
 |优先|课程|当前阶段与门禁|下一份实际交付|入口|
 |---|---|---|---|---|
-|P0|01-D 金融资产的主要类型|**G0–G3已签收；G4中文表达修订版获得用户“初审通过”确认（SHA 59bf8138…），记录见`reviews/01-D-g4-initial-review-signoff.md`；教材与原创图已提交；G5学生题卡可按既定蓝图开始起草但尚未完成；G6独立审稿及G7发布未通过**|下一步G5在同一主PR编制无答案学生练习与自检卡，严格沿用Q-01-D-01/02/03并隔离教师答案；G6应由独立审稿上下文审核中文、事实、题目及图示，G7另作工程/版权/法规时效与发布批准|[Issue #66](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/66) / [Draft PR #67](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/67)|
+|P0|01-D 金融资产的主要类型|**G0–G3已签收，G4中文表达获用户初审通过；G5学生端三道正式Q题、九张自检卡及机器可读JSON均已提交，结构检查通过；教师私有完整答案和评分rubric未获授权存放，G5最终关卡仍待办；G6独立审稿与G7未启动**|先在受控、明确授权的独立私有位置完成教师答案和详细rubric并复核不进入学生历史；随后锁定G5候选内容SHA，安排独立G6内容审查；学生端交付见`reviews/01-D-g5-assessment-audit.md`和`reviews/01-D-g5-handoff.md`|[Issue #66](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/66) / [Draft PR #67](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/67)|
 |P1|01-E 金融市场参与者及职能|21节点中有planned节点，未正式写课|01-D达到必要编辑准入并留完整交接后按序立项|未来Issue|
 |P2|01-F 一级市场与二级市场|已规划未编写|在01-E后按既定课程顺序G0启动|未来Issue|
 |P3|01-G 知识整合与综合验收|已规划未编写|学生自主提交金融市场结构图并进行100分验收；禁止代答|未来Issue|
