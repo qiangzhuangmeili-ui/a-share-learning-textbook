@@ -1,0 +1,312 @@
+{
+  "schema_version": "1.0",
+  "status": "draft-student-only",
+  "lesson_id": "01-D",
+  "title": "金融资产的主要类型",
+  "assessment_ids": [
+    "Q-01-D-01",
+    "Q-01-D-02",
+    "Q-01-D-03"
+  ],
+  "learning_material": "../../lessons/unit-01/01-D.md",
+  "student_assessment": "../../assessment/unit-01/01-D.md",
+  "student_self_check": "../../assessment/unit-01/01-D-self-check.md",
+  "coverage_policy": "Each frozen node has at least three cards; kinds include recall, compare, apply, connect.",
+  "hint_policy": "Reveal optional hints only after first independent response. Hints contain no completed answers.",
+  "mastery_policy": "Completing or viewing a card does not establish mastery. Correctness and critical error review require an authorized independent grading process.",
+  "private_answer_policy": {
+    "destination": null,
+    "status": "isolated-private-teacher-rubric-created-review-pending",
+    "note": "Teacher grading resources exist only in a separately controlled private vault. Do not expose any teacher repository path, scoring rubric, or key through this student JSON."
+  },
+  "cards": [
+    {
+      "card_id": "CARD-01-D-01",
+      "lesson_id": "01-D",
+      "node_id": "K-01-D-01",
+      "assessment_id": "Q-01-D-01",
+      "kind": "recall",
+      "difficulty": 2,
+      "front": "假设某人钱包里有人民币现钞，同时在银行有一笔活期存款。为什么金额即使相同，分析时仍需分别看待？",
+      "answer_format": "文字，两三句话",
+      "time_estimate_minutes": 3,
+      "hint_strategy": {
+        "release": "after-first-independent-attempt",
+        "hint": "先问手里直接有什么，再问是否有另一方需要依法或依约履行义务。"
+      },
+      "feedback_strategy": {
+        "release": "after-answer-saved",
+        "kind": "process-feedback-only",
+        "instructions": "先检查有没有完成题目要求、提供分类理由和指出资料边界；正确性须依独立受控的评分标准核验。"
+      },
+      "observable_standard": "分别描述两种持有情况，并提出至少一个具体的比较理由。",
+      "student_self_check": "核对回答是否覆盖题目的各项要求；若缺少判断理由或出现无条件保证，标记需复习，不自行认定已掌握。",
+      "critical_error_handling": "出现核心概念混淆或没有依据的绝对化保证时暂停掌握判定，重读相关章节并重新作答；具体评分由受控独立标准处理。",
+      "study_link": "../../lessons/unit-01/01-D.md#node-K-01-D-01",
+      "answer_ref": null,
+      "answer_key_status": "not-created-no-authorized-private-destination",
+      "mastery_policy": "viewed-or-attempted-is-not-mastered",
+      "review_intervals_days": [
+        7,
+        30
+      ],
+      "status": "student-draft"
+    },
+    {
+      "card_id": "CARD-01-D-02",
+      "lesson_id": "01-D",
+      "node_id": "K-01-D-01",
+      "assessment_id": "Q-01-D-01",
+      "kind": "compare",
+      "difficulty": 3,
+      "front": "假设同一家公司发行了普通股和普通公司债券。比较两类持有人获得的身份、权利与收益取得条件。",
+      "answer_format": "文字比较，至少一处差别",
+      "time_estimate_minutes": 3,
+      "hint_strategy": {
+        "release": "after-first-independent-attempt",
+        "hint": "可以从持有人能依据什么主张权利，以及是否存在约定偿付安排入手。"
+      },
+      "feedback_strategy": {
+        "release": "after-answer-saved",
+        "kind": "process-feedback-only",
+        "instructions": "先检查有没有完成题目要求、提供分类理由和指出资料边界；正确性须依独立受控的评分标准核验。"
+      },
+      "observable_standard": "比较至少两个角度，并以自己的话说明一处不能混同的理由。",
+      "student_self_check": "核对回答是否覆盖题目的各项要求；若缺少判断理由或出现无条件保证，标记需复习，不自行认定已掌握。",
+      "critical_error_handling": "出现核心概念混淆或没有依据的绝对化保证时暂停掌握判定，重读相关章节并重新作答；具体评分由受控独立标准处理。",
+      "study_link": "../../lessons/unit-01/01-D.md#node-K-01-D-01",
+      "answer_ref": null,
+      "answer_key_status": "not-created-no-authorized-private-destination",
+      "mastery_policy": "viewed-or-attempted-is-not-mastered",
+      "review_intervals_days": [
+        7,
+        30
+      ],
+      "status": "student-draft"
+    },
+    {
+      "card_id": "CARD-01-D-03",
+      "lesson_id": "01-D",
+      "node_id": "K-01-D-01",
+      "assessment_id": "Q-01-D-01",
+      "kind": "apply",
+      "difficulty": 3,
+      "front": "给定人民币纸币、银行活期存款、普通股、普通公司债、金条和住宅，画出允许交叉标签的分类示意，并解释至少三项依据。",
+      "answer_format": "分类图或表格＋三条理由",
+      "time_estimate_minutes": 4,
+      "hint_strategy": {
+        "release": "after-first-independent-attempt",
+        "hint": "逐项问是什么资产或权利、是否有具体义务人、是否直接持有实物。"
+      },
+      "feedback_strategy": {
+        "release": "after-answer-saved",
+        "kind": "process-feedback-only",
+        "instructions": "先检查有没有完成题目要求、提供分类理由和指出资料边界；正确性须依独立受控的评分标准核验。"
+      },
+      "observable_standard": "完成六项分类；为至少三项写下实质性理由；允许交叉标签。",
+      "student_self_check": "核对回答是否覆盖题目的各项要求；若缺少判断理由或出现无条件保证，标记需复习，不自行认定已掌握。",
+      "critical_error_handling": "出现核心概念混淆或没有依据的绝对化保证时暂停掌握判定，重读相关章节并重新作答；具体评分由受控独立标准处理。",
+      "study_link": "../../lessons/unit-01/01-D.md#node-K-01-D-01",
+      "answer_ref": null,
+      "answer_key_status": "not-created-no-authorized-private-destination",
+      "mastery_policy": "viewed-or-attempted-is-not-mastered",
+      "review_intervals_days": [
+        7,
+        30
+      ],
+      "status": "student-draft"
+    },
+    {
+      "card_id": "CARD-01-D-04",
+      "lesson_id": "01-D",
+      "node_id": "K-01-D-02",
+      "assessment_id": "Q-01-D-02",
+      "kind": "recall",
+      "difficulty": 2,
+      "front": "假设买入一只ETF。请分别说明如何判断投资者直接持有什么，以及需要到哪里确认产品主要投资什么。",
+      "answer_format": "两栏文字",
+      "time_estimate_minutes": 3,
+      "hint_strategy": {
+        "release": "after-first-independent-attempt",
+        "hint": "将持有形式和产品投资目标拆开写，避免仅根据名称猜测全部持仓。"
+      },
+      "feedback_strategy": {
+        "release": "after-answer-saved",
+        "kind": "process-feedback-only",
+        "instructions": "先检查有没有完成题目要求、提供分类理由和指出资料边界；正确性须依独立受控的评分标准核验。"
+      },
+      "observable_standard": "同时回答持有形式与投资目标查询这两个问题。",
+      "student_self_check": "核对回答是否覆盖题目的各项要求；若缺少判断理由或出现无条件保证，标记需复习，不自行认定已掌握。",
+      "critical_error_handling": "出现核心概念混淆或没有依据的绝对化保证时暂停掌握判定，重读相关章节并重新作答；具体评分由受控独立标准处理。",
+      "study_link": "../../lessons/unit-01/01-D.md#node-K-01-D-02",
+      "answer_ref": null,
+      "answer_key_status": "not-created-no-authorized-private-destination",
+      "mastery_policy": "viewed-or-attempted-is-not-mastered",
+      "review_intervals_days": [
+        7,
+        30
+      ],
+      "status": "student-draft"
+    },
+    {
+      "card_id": "CARD-01-D-05",
+      "lesson_id": "01-D",
+      "node_id": "K-01-D-02",
+      "assessment_id": "Q-01-D-02",
+      "kind": "compare",
+      "difficulty": 3,
+      "front": "甲直接持有某公司普通股，乙持有跟踪股票类指数的ETF。比较直接取得的权利与投资价格关联，并指出还要核对的一项产品信息。",
+      "answer_format": "两列比较＋一项待查资料",
+      "time_estimate_minutes": 3,
+      "hint_strategy": {
+        "release": "after-first-independent-attempt",
+        "hint": "分别分析对谁享有什么权利、投资价值受哪些因素影响。"
+      },
+      "feedback_strategy": {
+        "release": "after-answer-saved",
+        "kind": "process-feedback-only",
+        "instructions": "先检查有没有完成题目要求、提供分类理由和指出资料边界；正确性须依独立受控的评分标准核验。"
+      },
+      "observable_standard": "两种持有形式分别写明，并指出至少一项需要查阅的正式产品资料。",
+      "student_self_check": "核对回答是否覆盖题目的各项要求；若缺少判断理由或出现无条件保证，标记需复习，不自行认定已掌握。",
+      "critical_error_handling": "出现核心概念混淆或没有依据的绝对化保证时暂停掌握判定，重读相关章节并重新作答；具体评分由受控独立标准处理。",
+      "study_link": "../../lessons/unit-01/01-D.md#node-K-01-D-02",
+      "answer_ref": null,
+      "answer_key_status": "not-created-no-authorized-private-destination",
+      "mastery_policy": "viewed-or-attempted-is-not-mastered",
+      "review_intervals_days": [
+        7,
+        30
+      ],
+      "status": "student-draft"
+    },
+    {
+      "card_id": "CARD-01-D-06",
+      "lesson_id": "01-D",
+      "node_id": "K-01-D-02",
+      "assessment_id": "Q-01-D-02",
+      "kind": "apply",
+      "difficulty": 3,
+      "front": "仅已知某产品被称为黄金ETF，没有看到基金合同。写出可以提出的判断问题，并列出至少两项需要进一步查阅才能确认的信息。",
+      "answer_format": "问题清单，至少两项待查",
+      "time_estimate_minutes": 4,
+      "hint_strategy": {
+        "release": "after-first-independent-attempt",
+        "hint": "可考虑持仓结构、权利安排和交易申赎条件；不要自行补足未给出的规则。"
+      },
+      "feedback_strategy": {
+        "release": "after-answer-saved",
+        "kind": "process-feedback-only",
+        "instructions": "先检查有没有完成题目要求、提供分类理由和指出资料边界；正确性须依独立受控的评分标准核验。"
+      },
+      "observable_standard": "区分已知描述与未知事项，明确写出不少于两项待核信息。",
+      "student_self_check": "核对回答是否覆盖题目的各项要求；若缺少判断理由或出现无条件保证，标记需复习，不自行认定已掌握。",
+      "critical_error_handling": "出现核心概念混淆或没有依据的绝对化保证时暂停掌握判定，重读相关章节并重新作答；具体评分由受控独立标准处理。",
+      "study_link": "../../lessons/unit-01/01-D.md#node-K-01-D-02",
+      "answer_ref": null,
+      "answer_key_status": "not-created-no-authorized-private-destination",
+      "mastery_policy": "viewed-or-attempted-is-not-mastered",
+      "review_intervals_days": [
+        7,
+        30
+      ],
+      "status": "student-draft"
+    },
+    {
+      "card_id": "CARD-01-D-07",
+      "lesson_id": "01-D",
+      "node_id": "K-01-D-03",
+      "assessment_id": "Q-01-D-03",
+      "kind": "recall",
+      "difficulty": 2,
+      "front": "假设投资者担心证券价格下跌、发行人无法履约，以及急需用钱时卖不出去。请给每种担忧分类并解释不同类别之间的区别。",
+      "answer_format": "风险分类＋理由",
+      "time_estimate_minutes": 3,
+      "hint_strategy": {
+        "release": "after-first-independent-attempt",
+        "hint": "不要只写有风险；从价格、履约、成交条件三个方面分别思考。"
+      },
+      "feedback_strategy": {
+        "release": "after-answer-saved",
+        "kind": "process-feedback-only",
+        "instructions": "先检查有没有完成题目要求、提供分类理由和指出资料边界；正确性须依独立受控的评分标准核验。"
+      },
+      "observable_standard": "至少区分三种担忧，并说明其判断依据。",
+      "student_self_check": "核对回答是否覆盖题目的各项要求；若缺少判断理由或出现无条件保证，标记需复习，不自行认定已掌握。",
+      "critical_error_handling": "出现核心概念混淆或没有依据的绝对化保证时暂停掌握判定，重读相关章节并重新作答；具体评分由受控独立标准处理。",
+      "study_link": "../../lessons/unit-01/01-D.md#node-K-01-D-03",
+      "answer_ref": null,
+      "answer_key_status": "not-created-no-authorized-private-destination",
+      "mastery_policy": "viewed-or-attempted-is-not-mastered",
+      "review_intervals_days": [
+        7,
+        30
+      ],
+      "status": "student-draft"
+    },
+    {
+      "card_id": "CARD-01-D-08",
+      "lesson_id": "01-D",
+      "node_id": "K-01-D-03",
+      "assessment_id": "Q-01-D-03",
+      "kind": "apply",
+      "difficulty": 3,
+      "front": "假设某公司债券写有偿付安排。评估其实际收益和可能损失时，除了债券条款，还需要了解哪些条件？",
+      "answer_format": "简答，至少两项条件",
+      "time_estimate_minutes": 4,
+      "hint_strategy": {
+        "release": "after-first-independent-attempt",
+        "hint": "区分约定内容、发行人实际情况及市场交易条件。"
+      },
+      "feedback_strategy": {
+        "release": "after-answer-saved",
+        "kind": "process-feedback-only",
+        "instructions": "先检查有没有完成题目要求、提供分类理由和指出资料边界；正确性须依独立受控的评分标准核验。"
+      },
+      "observable_standard": "至少说明两个需要进一步判断的条件，不作无条件的收益保证。",
+      "student_self_check": "核对回答是否覆盖题目的各项要求；若缺少判断理由或出现无条件保证，标记需复习，不自行认定已掌握。",
+      "critical_error_handling": "出现核心概念混淆或没有依据的绝对化保证时暂停掌握判定，重读相关章节并重新作答；具体评分由受控独立标准处理。",
+      "study_link": "../../lessons/unit-01/01-D.md#node-K-01-D-03",
+      "answer_ref": null,
+      "answer_key_status": "not-created-no-authorized-private-destination",
+      "mastery_policy": "viewed-or-attempted-is-not-mastered",
+      "review_intervals_days": [
+        7,
+        30
+      ],
+      "status": "student-draft"
+    },
+    {
+      "card_id": "CARD-01-D-09",
+      "lesson_id": "01-D",
+      "node_id": "K-01-D-03",
+      "assessment_id": "Q-01-D-03",
+      "kind": "connect",
+      "difficulty": 4,
+      "front": "假设某人持有银行存款、普通股和一只ETF，计划将来用钱。请先比较直接持有形式，再对其中两项说明可能收益、风险及变现条件。",
+      "answer_format": "跨资产比较表＋条件说明",
+      "time_estimate_minutes": 5,
+      "hint_strategy": {
+        "release": "after-first-independent-attempt",
+        "hint": "先写持有什么，再分别考虑收益、损失来源和变现方式；具体产品缺信息时注明待查。"
+      },
+      "feedback_strategy": {
+        "release": "after-answer-saved",
+        "kind": "process-feedback-only",
+        "instructions": "先检查有没有完成题目要求、提供分类理由和指出资料边界；正确性须依独立受控的评分标准核验。"
+      },
+      "observable_standard": "正确区分任务涉及的三类分析维度，并对两项给出有条件的理由；涉及ETF时不凭名称猜规则。",
+      "student_self_check": "核对回答是否覆盖题目的各项要求；若缺少判断理由或出现无条件保证，标记需复习，不自行认定已掌握。",
+      "critical_error_handling": "出现核心概念混淆或没有依据的绝对化保证时暂停掌握判定，重读相关章节并重新作答；具体评分由受控独立标准处理。",
+      "study_link": "../../lessons/unit-01/01-D.md#node-K-01-D-03",
+      "answer_ref": null,
+      "answer_key_status": "not-created-no-authorized-private-destination",
+      "mastery_policy": "viewed-or-attempted-is-not-mastered",
+      "review_intervals_days": [
+        7,
+        30
+      ],
+      "status": "student-draft"
+    }
+  ]
+}

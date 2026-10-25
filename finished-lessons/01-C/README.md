@@ -6,7 +6,7 @@
 
 **[01-C完整学习材料PDF（14页）](01-C-完整学习材料.pdf)**。PDF来自既有已校验的G7候选源文件，内容与此前获批准的01-C私有学习版对应；源PDF个别页面可能保留“候选”措辞，但这次未改写其二进制内容。
 
-- [教材HTML](index.html) · [课后练习HTML](assessment.html)（下载后可在浏览器中阅读）
+- [教材HTML](index.html) · [课后练习HTML](assessment.html) · **[离线网页ZIP](01-C-网页学习包.zip)**（下载解压后可在浏览器中阅读；ZIP不含PDF）
 - [教材Markdown](lessons/unit-01/01-C.md) · [独立练习Markdown](assessment/unit-01/01-C.md)
 - [六张学生知识卡](cards/unit-01/01-C.json) · [知识图谱](curriculum/01-C-graph.json)
 - 原创插图： [股东权利](figures/unit-01/01-C-equity-rights.svg) · [债券现金流](figures/unit-01/01-C-bond-cashflows.svg) · [清偿顺序示意](figures/unit-01/01-C-returns-priority.svg)

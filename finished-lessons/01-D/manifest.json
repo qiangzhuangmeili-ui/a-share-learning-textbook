@@ -1,0 +1,52 @@
+{
+  "lesson": "01-D",
+  "version": "g7-private-candidate-2026-10-25",
+  "status": "engineering-preview-only-not-released",
+  "source_repo": "a-share-learning-textbook",
+  "source_branch": "lesson/01-D",
+  "source_blobs": {
+    "lessons/unit-01/01-D.md": "aa9b41e5b3567ddacd9ed49eca71b6e31c41364c",
+    "assessment/unit-01/01-D.md": "fbe39dad988192f16dbd6f309cf45d71438a3aa2",
+    "assessment/unit-01/01-D-self-check.md": "c523b14965f90bf5c53bed4f410ef6606af98159",
+    "cards/unit-01/01-D.json": "ea89ad5865d5cc3d83e5f5ad53bb4f09963a07cb",
+    "lessons/unit-01/figures/01-D-two-axes.svg": "b40fbea27a146fe49751ea087949ef93c95f1f53",
+    "curriculum/nodes-01.csv": "a529622920c82971872905db3591945a0f60b684",
+    "curriculum/edges-01.csv": "6fdaab5bf4bffa77b0e42ed8049464a8a75f5832"
+  },
+  "included_paths": [
+    "index.html",
+    "assessment.html",
+    "self-check.html",
+    "lessons/unit-01/01-D.md",
+    "assessment/unit-01/01-D.md",
+    "assessment/unit-01/01-D-self-check.md",
+    "cards/unit-01/01-D.json",
+    "lessons/unit-01/figures/01-D-two-axes.svg",
+    "curriculum/nodes-01.csv",
+    "curriculum/edges-01.csv"
+  ],
+  "student_only": true,
+  "teacher_materials_excluded": true,
+  "teacher_keys_included": false,
+  "g6": "G6-content-pass 95/100 Critical=0 Major=0 per independent-targeted-review; project owner authorized entering G7, not publication",
+  "pre_release_qa": {
+    "html3": true,
+    "anchor_check": true,
+    "card_answer_refs_null": true,
+    "pdf_build": false,
+    "device_testing": false,
+    "ci_runner_pass": false
+  },
+  "note": "No claim of public deployment, fully verified links, final copyright clearance or actual learner mastery.",
+  "archive": {
+    "location": "source_private_repo/main/finished-lessons/01-D",
+    "date": "2026-10-25",
+    "status": "private_study_archive_with_html_and_student_zip",
+    "pdf_built": "yes_from_actual_local_build",
+    "pdf_in_github": "no_binary_transfer_unavailable",
+    "pdf_17page_sha256": "de462476ae452d44144a41d66db0f79107dea199cebcc5c66718e0bb4bc16ba9",
+    "teacher_answers_included": false,
+    "official_g7_release": false,
+    "ci_required_for_local_build": false
+  }
+}
