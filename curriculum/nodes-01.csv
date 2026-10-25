@@ -8,9 +8,9 @@ K-01-B-03,01-B,股票债券银行贷款融资比较,concept,比较股权融资�
 K-01-C-01,01-C,股票作为权益凭证,concept,解释普通股的所有权属性及主要股东权利,15,股债六维对照表,lessons/unit-01/01-C.md#node-K-01-C-01,Q-01-C-01,SRC-SZSE-02;SRC-SZSE-05;SRC-SEC-01,planned
 K-01-C-02,01-C,债券作为债权凭证,concept,解释债券的债权属性及约定偿付义务和信用风险,15,股债六维对照表,lessons/unit-01/01-C.md#node-K-01-C-02,Q-01-C-02,SRC-SZSE-02;SRC-SZSE-05;SRC-SEC-01,planned
 K-01-C-03,01-C,收益来源与清偿顺序,concept,区分股息利息和价差，并解释清偿顺序的不确定性,15,股债六维对照表,lessons/unit-01/01-C.md#node-K-01-C-03,Q-01-C-03,SRC-SZSE-02;SRC-SZSE-05;SRC-SEC-01,planned
-K-01-D-01,01-D,现金、债权、权益及实物资产,concept,根据资产属性区分现金、债权、权益和实物资产,15,金融资产分类树,lessons/unit-01/01-D.md#node-K-01-D-01,Q-01-D-01,SRC-SEC-01;SRC-SEC-02,planned
-K-01-D-02,01-D,基金ETF与底层资产,concept,解释基金ETF作为投资载体与底层资产的关系,15,金融资产分类树,lessons/unit-01/01-D.md#node-K-01-D-02,Q-01-D-02,SRC-SEC-01;SRC-SEC-02,planned
-K-01-D-03,01-D,风险收益与流动性,concept,对给定资产比较风险来源、流动性与收益方式,15,金融资产分类树,lessons/unit-01/01-D.md#node-K-01-D-03,Q-01-D-03,SRC-SEC-01;SRC-SEC-02,planned
+K-01-D-01,01-D,直接持有对象与权利性质：入门标签的边界,concept,区分直接持有的对象/权利与相关投资标的，说明现金形式、债权、权益、实物四组标签采用不同判断角度且不构成完整互斥分类,15,两轴资产识别图/表,lessons/unit-01/01-D.md#node-K-01-D-01,Q-01-D-01,SRC-SEC-01;SRC-SEC-02,planned
+K-01-D-02,01-D,基金份额与底层投资敞口,concept,区分直接持有的基金份额与产品投资标的/价格关联,15,两轴资产识别图/表,lessons/unit-01/01-D.md#node-K-01-D-02,Q-01-D-02,SRC-SEC-01;SRC-SEC-02,planned
+K-01-D-03,01-D,风险收益与流动性,concept,对给定资产比较收益来源、风险机制与变现条件,15,两轴识别图/表及风险收益比较表,lessons/unit-01/01-D.md#node-K-01-D-03,Q-01-D-03,SRC-SEC-01;SRC-SEC-02,planned
 K-01-E-01,01-E,发行人、投资者与中介,concept,识别发行人、投资者、券商、银行等基本市场主体,15,金融机构关系图,lessons/unit-01/01-E.md#node-K-01-E-01,Q-01-E-01,SRC-SSE-01;SRC-SZSE-01;SRC-CSDC-01,planned
 K-01-E-02,01-E,交易所与监管机构,concept,区分交易所组织交易与监管机构行政监管的职责,15,金融机构关系图,lessons/unit-01/01-E.md#node-K-01-E-02,Q-01-E-02,SRC-SSE-01;SRC-SZSE-01;SRC-CSDC-01,planned
 K-01-E-03,01-E,登记清算及交收,concept,区分证券交易撮合、登记、清算与交收,15,金融机构关系图,lessons/unit-01/01-E.md#node-K-01-E-03,Q-01-E-03,SRC-SSE-01;SRC-SZSE-01;SRC-CSDC-01,planned
