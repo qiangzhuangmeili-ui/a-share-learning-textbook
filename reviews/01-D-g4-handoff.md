@@ -45,3 +45,10 @@ G4稿件**已真实提交，当前为作者初稿和自检完成、待独立编�
 - 是否有需补证的事实或动态图表/法律信息。
 
 **当前门禁：G3-editor-approved / G4-author-draft-submitted / G4-independent-content-review-pending / G5-G7-not-approved**。PR保持Draft、仓库Private；禁止擅自合并、发布、公开或将教师答案加入学生文件。
+
+
+## 2026-10-25 中文表达全面优化记录（优先于上文原稿SHA）
+- 用户反馈原教材“表达比较生硬奇怪、语序不符合中文阅读习惯”，作者已按反馈在同一PR中重写学生阅读正文。
+- 最新`lessons/unit-01/01-D.md` blob SHA为`59bf8138157c034dd4976bb1fa699508737afba4`（旧版`5b5a03833ef2f64089f06f5d3c5321aed00372dd`仅为历史快照）。
+- 逐项改写理由及自检见`reviews/01-D-g4-language-polish.md`。节点锚点3个、17个原来源链接、同一SVG图示及无答案练习保留；G2范围与六条blocked未改变。
+- 当前阶段：`G4-Chinese-rewrite-committed / independent-readability-review-pending`。不得自报为独立中文审稿或G6验收通过。
