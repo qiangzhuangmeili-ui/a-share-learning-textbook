@@ -16,8 +16,8 @@
   "mastery_policy": "Completing or viewing a card does not establish mastery. Correctness and critical error review require an authorized independent grading process.",
   "private_answer_policy": {
     "destination": null,
-    "status": "pending-explicitly-authorized-private-location",
-    "note": "Do not put teacher answers or detailed grading rubrics in this repository or student files."
+    "status": "isolated-private-teacher-rubric-created-review-pending",
+    "note": "Teacher grading resources exist only in a separately controlled private vault. Do not expose any teacher repository path, scoring rubric, or key through this student JSON."
   },
   "cards": [
     {
