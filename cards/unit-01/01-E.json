@@ -1,0 +1,64 @@
+{
+  "status": "draft",
+  "lesson_id": "01-E",
+  "version": "g5-draft-2026-10-26",
+  "cards": [
+    {
+      "card_id": "CARD-01-E-01",
+      "node_id": "K-01-E-01",
+      "kind": "connect",
+      "difficulty": 3,
+      "response_format": "文字与带标签的关系图",
+      "front": "不看教材，列出一笔已上市股票买入中至少五类相关角色，并为其中至少三条关系写出准确标签。再解释发行人与二级市场卖方、指定存管银行与所有商业银行之间的区别。",
+      "hint": "逐条检查：这条关系表达的是委托、交易组织、登记结算，还是监管/自律职责？",
+      "feedback_condition": "学习者必须先独立提交答案；之后才可显示教师反馈或参考答案。",
+      "answer_ref": "private-key/01-E/CARD-01-E-01",
+      "pass_criteria": "主要角色分类正确；至少三条关系标签能准确表达职责；能说明发行人不自动等于当前卖方，且银行角色有适用条件。",
+      "common_errors": [
+        "将发行人自动画成二级市场当前卖方",
+        "将所有商业银行视为每笔股票交易的参与者",
+        "只写机构名称而没有标注关系含义"
+      ],
+      "remediation_link": "lessons/unit-01/01-E.md#node-K-01-E-01",
+      "estimated_minutes": 5
+    },
+    {
+      "card_id": "CARD-01-E-02",
+      "node_id": "K-01-E-02",
+      "kind": "compare",
+      "difficulty": 2,
+      "response_format": "两栏对照表加一段解释",
+      "front": "不用看教材，分别写出证券交易所与中国证监会的主要职责，并用一句话说明为什么二者不能互相替代。",
+      "hint": "分别说明交易组织/自律管理与依法实施的证券市场监督管理；不要只写机构名称。",
+      "feedback_condition": "学习者必须先独立提交答案；之后才可显示教师反馈或参考答案。",
+      "answer_ref": "private-key/01-E/CARD-01-E-02",
+      "pass_criteria": "分别描述两类机构的职责；明确职责不同、相互衔接但不能互相替代。",
+      "common_errors": [
+        "将交易所与中国证监会视为同一机构",
+        "认为交易所没有任何监督或自律管理职责",
+        "把中国证监会描述为直接组织投资者下单的交易场所"
+      ],
+      "remediation_link": "lessons/unit-01/01-E.md#node-K-01-E-02",
+      "estimated_minutes": 4
+    },
+    {
+      "card_id": "CARD-01-E-03",
+      "node_id": "K-01-E-03",
+      "kind": "apply",
+      "difficulty": 3,
+      "response_format": "概念匹配与简短理由",
+      "front": "把四项工作分别匹配到交易组织、证券登记、清算、交收：组织集中交易并形成交易结果；记录证券账户持有情况及变动；计算相关应收应付证券与资金；按规则完成证券与资金交付。每项写一句理由，并解释清算和交收为何不同。",
+      "hint": "比较每项工作要解决的问题；特别检查“计算应收应付”和“完成交付”是否被你当成同一个动作。",
+      "feedback_condition": "学习者必须先独立提交答案；之后才可显示教师反馈或参考答案。",
+      "answer_ref": "private-key/01-E/CARD-01-E-03",
+      "pass_criteria": "四项概念匹配正确；能区分清算与交收；不把某一种处理顺序或结算模式推广到所有证券品种。",
+      "common_errors": [
+        "将清算和交收当成同义词",
+        "认为软件显示成交就必然代表全部后续处理同时完成",
+        "假定所有证券品种都采用相同结算模式或时间顺序"
+      ],
+      "remediation_link": "lessons/unit-01/01-E.md#node-K-01-E-03",
+      "estimated_minutes": 5
+    }
+  ]
+}
