@@ -11,7 +11,7 @@ K-01-C-03,01-C,收益来源与清偿顺序,concept,区分股息利息和价差�
 K-01-D-01,01-D,现金、债权、权益及实物资产,concept,根据资产属性区分现金、债权、权益和实物资产,15,金融资产分类树,lessons/unit-01/01-D.md#node-K-01-D-01,Q-01-D-01,SRC-SEC-01;SRC-SEC-02,planned
 K-01-D-02,01-D,基金ETF与底层资产,concept,解释基金ETF作为投资载体与底层资产的关系,15,金融资产分类树,lessons/unit-01/01-D.md#node-K-01-D-02,Q-01-D-02,SRC-SEC-01;SRC-SEC-02,planned
 K-01-D-03,01-D,风险收益与流动性,concept,对给定资产比较风险来源、流动性与收益方式,15,金融资产分类树,lessons/unit-01/01-D.md#node-K-01-D-03,Q-01-D-03,SRC-SEC-01;SRC-SEC-02,planned
-K-01-E-01,01-E,发行人、投资者与中介,concept,根据证券市场情境，区分发行人、投资者、证券公司及基金管理/托管角色，并说明商业银行只在适用的指定存管或结算安排中承担相应职责,15,金融机构关系图（角色图例与标注关系箭头）,lessons/unit-01/01-E.md#node-K-01-E-01,Q-01-E-01,SRC-CSLAW-01;SRC-CSRC-ISSUER-01;SRC-CSRC-CUSTODY-01;SRC-FUNDLAW-01,planned
+K-01-E-01,01-E,发行人、投资者与中介,concept,根据证券市场情境，区分发行人、投资者、证券公司及基金管理/托管角色，并说明商业银行只在适用的指定存管或结算安排中承担相应职责,15,金融机构关系图（角色图例与标注关系箭头）,lessons/unit-01/01-E.md#node-K-01-E-01,Q-01-E-01,SRC-CSLAW-01;SRC-CSRC-ISSUER-01;SRC-CSRC-SETTLEMENT-01;SRC-CSRC-CUSTODY-01;SRC-FUNDLAW-01,planned
 K-01-E-02,01-E,交易所与监管机构,concept,用职责对照说明证券交易所组织、监督交易和自律管理，与中国证监会依法实施证券市场监督管理的区别，并指出二者不能互相替代,15,金融机构关系图（监管与自律关系标注）,lessons/unit-01/01-E.md#node-K-01-E-02,Q-01-E-02,SRC-CSLAW-01;SRC-CSRC-ORG-01;SRC-SSE-01;SRC-SZSE-ROLE-01,planned
 K-01-E-03,01-E,登记清算及交收,concept,区分交易组织、证券登记、清算和交收；在概念图中标注登记结算机构及结算参与人的职责边界，不把清算与交收混为一谈,15,金融机构关系图（交易后处理职责与箭头图例）,lessons/unit-01/01-E.md#node-K-01-E-03,Q-01-E-03,SRC-CSLAW-01;SRC-CSRC-SETTLEMENT-01;SRC-CSRC-CUSTODY-01;SRC-CSDC-01,planned
 K-01-F-01,01-F,证券发行及IPO,concept,描述公司首次公开发行证券的筹资过程,15,IPO和二级市场资金流图,lessons/unit-01/01-F.md#node-K-01-F-01,Q-01-F-01,SRC-SZSE-04;SRC-SZSE-03,planned

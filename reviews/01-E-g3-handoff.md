@@ -7,7 +7,7 @@
 - 实际创建/修改文件：blueprints/01-E-g3.md；reviews/01-E-g3-coverage.csv；reviews/01-E-g3-design-review.md；reviews/01-E-g3-handoff.md；curriculum/nodes-01.csv；curriculum/edges-01.csv；docs/WORK_QUEUE.md。
 - 已证实事实及来源编号：G2 claim ledger 18条主张CL-01-E-001—018；主要依据SRC-CSLAW-01、SRC-CSRC-SETTLEMENT-01、SRC-CSRC-CUSTODY-01、SRC-FUNDLAW-01。
 - 校验结果：21节点、37条边、30条requires；节点ID/题号无重复；边端点完整；requires无环；节点source_id全部存在于来源索引；claim ledger ID无重复。结构化脚本检查，不是CI。
-- 未核问题/阻断错误：两条related_to边等待图谱角色/负责人签收；独立G3签收未完成；G4学生正文、G5题面/评分、G6独立审稿、G7发布未完成。
+- 未核问题/阻断错误：两条related_to边经角色06图谱复核后保留为planned；G3设计与图谱复核通过。G4学生正文、G5题面/评分、G6独立审稿、G7发布未完成。
 - 安全/版权：未复制法规全文；未创建学生标准答案、教师评分密钥或真实学员资料。
-- 任务门禁：G3设计稿已提交，结构检查通过；独立签收待办，不放行G4。
-- 下一角色/仅允许完成的工作：图谱建模师/独立G3审查者；复核blueprints/01-E-g3.md、reviews/01-E-g3-coverage.csv、nodes/edges CSV和G2台账；评估节点目标—证据—测评对齐、两条related_to边的价值和DAG约束。不得撰写G4正文或生成教师答案。
+- 任务门禁：G3设计与图谱复核通过；允许下一阶段按蓝图开始G4，但本轮未撰写学生正文。
+- 下一角色/仅允许完成的工作：图谱建模师/独立G3审查者；复核blueprints/01-E-g3.md、reviews/01-E-g3-coverage.csv、nodes/edges CSV和G2台账；已完成节点目标—证据—测评对齐、两条related_to边价值和DAG约束复核；下一角色可按用户后续指示开始G4，不生成教师答案。
