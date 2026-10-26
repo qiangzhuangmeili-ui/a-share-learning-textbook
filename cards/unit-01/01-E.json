@@ -20,7 +20,10 @@
         "只写机构名称而没有标注关系含义"
       ],
       "remediation_link": "lessons/unit-01/01-E.md#node-K-01-E-01",
-      "estimated_minutes": 5
+      "estimated_minutes": 5,
+      "assessment_id": "Q-01-E-01",
+      "scoring_method": "使用私有分析性评分合同；核查角色分类、关系标签和角色边界解释。",
+      "feedback_strategy": "先指出已满足和缺失的作答证据；如出现常见错误，给出对应教材锚点与重练提示。学习者独立重答后才展示参考答案。"
     },
     {
       "card_id": "CARD-01-E-02",
@@ -39,7 +42,10 @@
         "把中国证监会描述为直接组织投资者下单的交易场所"
       ],
       "remediation_link": "lessons/unit-01/01-E.md#node-K-01-E-02",
-      "estimated_minutes": 4
+      "estimated_minutes": 4,
+      "assessment_id": "Q-01-E-02",
+      "scoring_method": "使用私有分析性评分合同；核查职责对照、错误辨析和改写结论。",
+      "feedback_strategy": "分别反馈职责对照、理由和结论是否完整；若混淆职责，指向对应教材锚点并要求用新表述重答。学习者独立重答后才展示参考答案。"
     },
     {
       "card_id": "CARD-01-E-03",
@@ -58,7 +64,10 @@
         "假定所有证券品种都采用相同结算模式或时间顺序"
       ],
       "remediation_link": "lessons/unit-01/01-E.md#node-K-01-E-03",
-      "estimated_minutes": 5
+      "estimated_minutes": 5,
+      "assessment_id": "Q-01-E-03",
+      "scoring_method": "使用私有分析性评分合同；核查概念匹配、理由、清算/交收区分和适用范围边界。",
+      "feedback_strategy": "逐项反馈概念匹配和理由质量；若将计算与交付混同或泛化流程，指向对应教材锚点并要求完成新情境匹配。学习者独立重答后才展示参考答案。"
     }
   ]
 }
