@@ -8,7 +8,7 @@
 | **01-B 资金如何流向企业？** | [完整学习材料PDF](01-B/01-B-完整学习材料.pdf) | [教材](01-B/教材.md) · [练习](01-B/课后练习.md) · [网页ZIP](01-B/01-B-学习包.zip) |
 | **01-C 股票与债券的本质** | **[完整学习材料PDF（14页）](01-C/01-C-完整学习材料.pdf)** | [教材](01-C/lessons/unit-01/01-C.md) · [练习](01-C/assessment/unit-01/01-C.md) · [网页ZIP](01-C/01-C-网页学习包.zip) |
 | **01-D 金融资产的主要类型** | **已构建17页PDF合集，下载见本次ChatGPT会话附件；尚未上传此GitHub目录** | [教材](01-D/lessons/unit-01/01-D.md) · [练习](01-D/assessment/unit-01/01-D.md) · [9张自检卡](01-D/assessment/unit-01/01-D-self-check.md) · [网页ZIP](01-D/01-D-网页学习包.zip) |
-| **01-E 金融市场参与者及职能** | G7工程验收候选，未发行；PDF已按01-A版式重建（13页） | [教材HTML](01-E/index.html) · [正式练习](01-E/assessment.html) · [学生自检卡](01-E/self-check.html) · [PDF](01-E/01-E-完整学习材料.pdf) · [离线网页ZIP](01-E/01-E-网页学习包.zip) |
+| **01-E 金融市场参与者及职能** | G7工程验收候选，未发行；HTML已统一为01-A版式 | [教材HTML](01-E/index.html) · [正式练习](01-E/assessment.html) · [学生自检卡](01-E/self-check.html) · [PDF](01-E/01-E-完整学习材料.pdf) · [离线网页ZIP](01-E/01-E-网页学习包.zip) |
 
 **详细入口**：[01-C目录](01-C/README.md) · [01-D目录](01-D/README.md)。HTML离线包解压后打开`index.html`，可直接阅读；练习与自检不提供教师答案。
 
