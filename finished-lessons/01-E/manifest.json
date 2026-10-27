@@ -1,7 +1,7 @@
 {
   "lesson_id": "01-E",
   "title": "金融市场参与者及职能",
-  "version": "v0.1.0-g7-candidate-2026-10-27",
+  "version": "v0.1.1-g7-layout-revision-2026-10-27",
   "build_date": "2026-10-27",
   "status": "engineering-preview-only-not-released",
   "repository_visibility": "private",
@@ -33,14 +33,12 @@
     "CHANGELOG.md",
     "lessons/unit-01/01-E.md",
     "assessment/unit-01/01-E.md",
+    "lessons/unit-01/figures/01-E-market-participants.svg",
     "cards/unit-01/01-E.json",
     "figures/01-E-market-participants.svg",
-    "curriculum/nodes-01.csv",
-    "curriculum/edges-01.csv",
     "curriculum/01-E-graph.json",
     "01-E-完整学习材料.pdf",
-    "01-E-网页学习包.zip",
-    "manifest.json"
+    "01-E-网页学习包.zip"
   ],
   "pre_release_qa": {
     "html_pages": 3,
@@ -56,11 +54,11 @@
     "graph_edges": 37,
     "all_graph_endpoints_valid": true,
     "pdf_built": true,
-    "pdf_pages": 7,
+    "pdf_pages": 14,
     "offline_zip_built": true,
     "external_link_urls": 8,
     "external_link_status": "7 official URLs fetched successfully; SSE intro returned cache miss, inconclusive",
-    "pdf_visual_review": "pending manual spot-check",
+    "pdf_visual_review": "Rebuilt using the established 01-A layout baseline; structural page geometry, xref, page count and footer checks pass. Final PDF viewer visual spot-check remains pending.",
     "github_actions": "not passed; current run failed with no recorded steps; manual structural checks are separate",
     "release_authorized": false
   },
@@ -68,6 +66,12 @@
     "No public deployment or release was performed.",
     "The source repository remains Private and PR #69 remains Open/Draft/unmerged.",
     "Shanghai Stock Exchange intro page returned cache miss; not confirmed broken.",
-    "PDF visual spot-check remains pending; the PDF contains the diagram's text alternative and HTML/ZIP contain the original SVG."
-  ]
+    "The revised PDF restores the established 01-A cover/header/footer/spacing/table hierarchy and embeds a vector participant diagram.",
+    "A final viewer-based visual spot-check and independent ZIP extraction test remain outstanding."
+  ],
+  "pdf_sha": "a5ba223a7a12844e4a2dd65345dea2882ae26deb",
+  "zip_sha": "7df894679511cf0965ab9a96152ea32bdfe7ed52",
+  "pdf_pages": 14,
+  "zip_entries": 13,
+  "pdf_layout_baseline": "finished-lessons/01-A/01-A-完整学习材料.pdf"
 }
