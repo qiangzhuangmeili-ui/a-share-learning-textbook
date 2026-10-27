@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 1000" role="img" aria-labelledby="title desc">
   <title id="title">金融市场参与者与职责关系图</title>
-  <desc id="desc">图示中国内地一笔已上市股票买入中常见的参与者及职责关系。投资者向证券公司提交委托，证券公司按规则办理交易申报，证券交易所组织和监督交易并反馈相关结果。交易结果依适用规则进入相关登记结算处理；证券登记结算机构与符合资格的结算参与人按规则办理相关业务。指定存管银行只在适用的资金存管或结算安排中承担特定职责。图下方另列中国证监会依法监督管理、交易所自律管理，以及发行人和基金相关角色的边界。图是职责示意，不代表所有证券品种使用完全相同的技术流程、结算模式或时间顺序。</desc>
+  <desc id="desc">图示中国内地一笔已上市股票买入中常见的参与者及职责关系。投资者向证券公司提交委托，证券公司按规则办理交易申报，证券交易所组织和监督交易并反馈相关结果。交易结果依适用规则进入相关登记结算处理；证券登记结算机构与符合资格的结算参与人按规则办理相关业务。指定存管银行只在适用的资金存管或结算安排中承担特定职责。图下方另列中国证监会依法监督管理、交易所自律管理，以及发行人和基金管理人、基金托管人的不同职责边界。图是职责示意，不代表所有证券品种使用完全相同的技术流程、结算模式或时间顺序。</desc>
   <defs>
     <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#315b7d"/></marker>
     <marker id="greenArrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#39745b"/></marker>
@@ -15,6 +15,7 @@
       .section { font-size: 17px; font-weight: 700; fill: #17324f; }
       .order { stroke: #315b7d; stroke-width: 3; fill: none; marker-end: url(#arrow); }
       .settlement { stroke: #39745b; stroke-width: 3; fill: none; marker-start: url(#greenArrow); marker-end: url(#greenArrow); }
+      .settlementForward { stroke: #39745b; stroke-width: 3; fill: none; marker-end: url(#greenArrow); }
     </style>
   </defs>
   <rect width="1280" height="1000" rx="24" fill="#f7f9fc"/>
@@ -72,7 +73,7 @@
   <text x="867" y="535" class="body">登记：记录证券账户、持有情况及变动</text>
   <text x="867" y="558" class="body">清算：计算相关应收应付的证券与资金</text>
   <text x="867" y="581" class="body">交收：按适用规则完成证券与资金交付</text>
-  <path d="M760 291 C760 382 200 382 200 469" class="settlement"/>
+  <path d="M760 291 C760 382 200 382 200 469" class="settlementForward"/>
   <rect x="374" y="369" width="286" height="24" rx="7" fill="#edf6f0"/>
   <text x="517" y="386" text-anchor="middle" class="label">交易结果依适用规则进入相关登记结算处理</text>
   <path d="M343 541 L435 541" class="settlement"/>
@@ -93,12 +94,15 @@
 
   <rect x="648" y="714" width="596" height="132" rx="18" fill="#fff7eb" stroke="#e5c89a" stroke-width="1.5"/>
   <text x="670" y="746" class="section">D. 其他服务角色：只在适用安排中出现</text>
-  <rect x="670" y="765" width="260" height="58" rx="10" fill="#ffffff" stroke="#d8b16b" stroke-width="1.7"/>
-  <text x="800" y="789" text-anchor="middle" class="cardtitle">指定存管／结算银行</text>
-  <text x="800" y="811" text-anchor="middle" class="small">特定资金存管、划付或相关结算服务</text>
-  <rect x="949" y="765" width="272" height="58" rx="10" fill="#ffffff" stroke="#d8b16b" stroke-width="1.7"/>
-  <text x="1085" y="789" text-anchor="middle" class="cardtitle">基金管理人／托管人</text>
-  <text x="1085" y="811" text-anchor="middle" class="small">基金管理与托管职责不同于股票交易链</text>
+  <rect x="670" y="765" width="200" height="58" rx="10" fill="#ffffff" stroke="#d8b16b" stroke-width="1.7"/>
+  <text x="770" y="789" text-anchor="middle" class="cardtitle">指定存管／结算银行</text>
+  <text x="770" y="811" text-anchor="middle" class="small">特定资金存管／结算服务</text>
+  <rect x="885" y="765" width="155" height="58" rx="10" fill="#ffffff" stroke="#d8b16b" stroke-width="1.7"/>
+  <text x="962" y="789" text-anchor="middle" class="cardtitle">基金管理人</text>
+  <text x="962" y="811" text-anchor="middle" class="small">依法管理基金财产</text>
+  <rect x="1055" y="765" width="166" height="58" rx="10" fill="#ffffff" stroke="#d8b16b" stroke-width="1.7"/>
+  <text x="1138" y="789" text-anchor="middle" class="cardtitle">基金托管人</text>
+  <text x="1138" y="811" text-anchor="middle" class="small">依法承担基金托管职责</text>
 
   <rect x="36" y="865" width="1208" height="94" rx="16" fill="#ffffff" stroke="#cbd5df" stroke-width="1.4"/>
   <text x="58" y="895" class="section">读图图例与边界</text>
