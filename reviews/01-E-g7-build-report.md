@@ -24,6 +24,8 @@
 - `finished-lessons/01-E/curriculum/01-E-graph.json` — Git blob `b59585a2e355249f3d42f627df49488c32c4a539`。
 - `finished-lessons/01-E/manifest.json` — Git blob `489a4f085b9808f7cc1577f700f8d59709321c61`。
 
+题号对齐核查基于正式练习Markdown的内部`assessment_id`注释与卡片JSON的`assessment_id`字段。HTML构建时按设计移除这些HTML注释，因此不应要求学生页面显示内部题号。
+
 ## 已执行检查
 
 |检查项|结果|证据/说明|
@@ -31,7 +33,7 @@
 |HTML静态页面|通过|生成index、assessment、self-check三个页面，均带`noindex,nofollow`|
 |稳定节点锚点|通过|K-01-E-01、K-01-E-02、K-01-E-03均存在于教材HTML|
 |本地导航与图示路径|通过|三个页面互相链接；教材图示路径指向本地SVG|
-|正式题号与自检卡映射|通过|Q-01-E-01/02/03均在题面中出现；三张卡分别绑定对应节点与题号|
+|正式题号与自检卡映射|通过|源Markdown中的assessment_id注释与三张卡的assessment_id逐一匹配；这些内部ID注释按设计不显示在学生HTML中|
 |图谱结构|通过|21节点、37边；所有边端点可解析。此项为本轮工具内结构检查，不是CI结果|
 |答案隔离|通过|学生包卡片`answer_ref=null`；未发现`private-key/01-E/`、`KE-01-E-`或回归评分字段泄漏|
 |PDF构建|已生成|7页；PDF对象/xref结构由生成器构造；**视觉抽查仍待完成**|
