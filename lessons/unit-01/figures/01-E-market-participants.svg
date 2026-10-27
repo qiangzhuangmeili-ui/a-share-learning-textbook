@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 1000" role="img" aria-labelledby="title desc">
+  <title id="title">金融市场参与者与职责关系图</title>
+  <desc id="desc">图示中国内地一笔已上市股票买入中常见的参与者及职责关系。投资者向证券公司提交委托，证券公司按规则办理交易申报，证券交易所组织和监督交易并反馈相关结果。交易结果依适用规则进入相关登记结算处理；证券登记结算机构与符合资格的结算参与人按规则办理相关业务。指定存管银行只在适用的资金存管或结算安排中承担特定职责。图下方另列中国证监会依法监督管理、交易所自律管理，以及发行人和基金管理人、基金托管人的不同职责边界。图是职责示意，不代表所有证券品种使用完全相同的技术流程、结算模式或时间顺序。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#315b7d"/></marker>
+    <marker id="greenArrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#39745b"/></marker>
+    <style>
+      text { font-family: "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+      .title { font-size: 29px; font-weight: 700; fill: #17324f; }
+      .subtitle { font-size: 16px; fill: #536b7e; }
+      .cardtitle { font-size: 21px; font-weight: 700; fill: #17324f; }
+      .body { font-size: 15px; fill: #294357; }
+      .small { font-size: 13px; fill: #3f5669; }
+      .label { font-size: 13px; font-weight: 700; fill: #25465f; }
+      .section { font-size: 17px; font-weight: 700; fill: #17324f; }
+      .order { stroke: #315b7d; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+      .settlement { stroke: #39745b; stroke-width: 3; fill: none; marker-start: url(#greenArrow); marker-end: url(#greenArrow); }
+      .settlementForward { stroke: #39745b; stroke-width: 3; fill: none; marker-end: url(#greenArrow); }
+    </style>
+  </defs>
+  <rect width="1280" height="1000" rx="24" fill="#f7f9fc"/>
+  <text x="42" y="52" class="title">一笔已上市股票买入，涉及哪些角色？</text>
+  <text x="44" y="82" class="subtitle">先区分交易委托、交易组织、登记结算、资金服务，以及监管与自律管理</text>
+
+  <rect x="36" y="110" width="1208" height="286" rx="18" fill="#eef4f9" stroke="#c6d8e6" stroke-width="1.5"/>
+  <text x="58" y="142" class="section">A. 委托与交易组织</text>
+  <rect x="58" y="169" width="205" height="122" rx="14" fill="#ffffff" stroke="#8fb4d0" stroke-width="2"/>
+  <text x="160" y="202" text-anchor="middle" class="cardtitle">投资者</text>
+  <text x="160" y="231" text-anchor="middle" class="body">作出投资决定</text>
+  <text x="160" y="254" text-anchor="middle" class="body">提交买入或卖出委托</text>
+  <text x="160" y="276" text-anchor="middle" class="small">个人或符合规则的机构</text>
+  <rect x="334" y="169" width="230" height="122" rx="14" fill="#ffffff" stroke="#8fb4d0" stroke-width="2"/>
+  <text x="449" y="202" text-anchor="middle" class="cardtitle">证券公司</text>
+  <text x="449" y="231" text-anchor="middle" class="body">在许可范围内提供服务</text>
+  <text x="449" y="254" text-anchor="middle" class="body">按委托及规则办理业务</text>
+  <text x="449" y="276" text-anchor="middle" class="small">不是交易所，也非包办一切</text>
+  <rect x="641" y="169" width="238" height="122" rx="14" fill="#ffffff" stroke="#8fb4d0" stroke-width="2"/>
+  <text x="760" y="202" text-anchor="middle" class="cardtitle">证券交易所</text>
+  <text x="760" y="231" text-anchor="middle" class="body">提供交易场所和设施</text>
+  <text x="760" y="254" text-anchor="middle" class="body">依法组织、监督交易</text>
+  <text x="760" y="276" text-anchor="middle" class="small">并实行自律管理</text>
+  <path d="M263 218 L329 218" class="order"/>
+  <rect x="267" y="187" width="58" height="23" rx="7" fill="#eef4f9"/>
+  <text x="296" y="203" text-anchor="middle" class="label">委托</text>
+  <path d="M564 218 L636 218" class="order"/>
+  <rect x="565" y="187" width="71" height="23" rx="7" fill="#eef4f9"/>
+  <text x="600" y="203" text-anchor="middle" class="label">交易申报</text>
+  <path d="M641 270 L570 270" stroke="#315b7d" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+  <rect x="574" y="278" width="61" height="20" rx="6" fill="#eef4f9"/>
+  <text x="604" y="292" text-anchor="middle" class="small">结果信息</text>
+  <rect x="923" y="169" width="291" height="122" rx="14" fill="#fff9eb" stroke="#d9b66f" stroke-width="2"/>
+  <text x="1068" y="202" text-anchor="middle" class="cardtitle">发行人</text>
+  <text x="1068" y="231" text-anchor="middle" class="body">依法发行证券、按适用安排融资</text>
+  <text x="1068" y="254" text-anchor="middle" class="body">与二级市场买卖角色不同</text>
+  <text x="1068" y="276" text-anchor="middle" class="small">不自动等于每笔交易的卖方</text>
+  <text x="58" y="340" class="body">交易所组织的是交易活动；证券发行人曾经发行证券，并不表示它是二级市场每一笔买卖的卖方。</text>
+  <text x="58" y="366" class="small">实线与标签表示概念关系；本图不规定所有产品完全相同的撮合、账户或结算技术路径。</text>
+
+  <rect x="36" y="415" width="1208" height="280" rx="18" fill="#edf6f0" stroke="#bfd9c8" stroke-width="1.5"/>
+  <text x="58" y="447" class="section">B. 交易后的登记与结算相关职能</text>
+  <rect x="58" y="474" width="285" height="133" rx="14" fill="#ffffff" stroke="#87b99d" stroke-width="2"/>
+  <text x="200" y="506" text-anchor="middle" class="cardtitle">证券登记结算机构</text>
+  <text x="200" y="535" text-anchor="middle" class="body">证券账户与持有登记</text>
+  <text x="200" y="558" text-anchor="middle" class="body">存管、过户及相关结算服务</text>
+  <text x="200" y="582" text-anchor="middle" class="small">职责依据适用法律与规则</text>
+  <rect x="440" y="474" width="305" height="133" rx="14" fill="#ffffff" stroke="#87b99d" stroke-width="2"/>
+  <text x="592" y="506" text-anchor="middle" class="cardtitle">结算参与人</text>
+  <text x="592" y="535" text-anchor="middle" class="body">依规则和相应资格参与</text>
+  <text x="592" y="558" text-anchor="middle" class="body">相关集中清算交收业务</text>
+  <text x="592" y="582" text-anchor="middle" class="small">证券公司依资格直接参与，或按规则委托合资格机构</text>
+  <rect x="842" y="474" width="372" height="133" rx="14" fill="#ffffff" stroke="#87b99d" stroke-width="2"/>
+  <text x="1028" y="506" text-anchor="middle" class="cardtitle">三个不同概念</text>
+  <text x="867" y="535" class="body">登记：记录证券账户、持有情况及变动</text>
+  <text x="867" y="558" class="body">清算：计算相关应收应付的证券与资金</text>
+  <text x="867" y="581" class="body">交收：按适用规则完成证券与资金交付</text>
+  <path d="M760 291 C760 382 200 382 200 469" class="settlementForward"/>
+  <rect x="374" y="369" width="286" height="24" rx="7" fill="#edf6f0"/>
+  <text x="517" y="386" text-anchor="middle" class="label">交易结果依适用规则进入相关登记结算处理</text>
+  <path d="M343 541 L435 541" class="settlement"/>
+  <rect x="351" y="511" width="77" height="23" rx="6" fill="#edf6f0"/>
+  <text x="389" y="527" text-anchor="middle" class="label">按规则办理</text>
+  <path d="M745 541 L837 541" stroke="#39745b" stroke-width="2.5" fill="none" marker-end="url(#greenArrow)"/>
+  <text x="791" y="526" text-anchor="middle" class="small">职能说明</text>
+
+  <rect x="36" y="714" width="590" height="132" rx="18" fill="#f2f1fa" stroke="#c9c3e6" stroke-width="1.5"/>
+  <text x="58" y="746" class="section">C. 依法监督管理与自律管理</text>
+  <rect x="58" y="765" width="235" height="58" rx="10" fill="#ffffff" stroke="#9d93cf" stroke-width="1.7"/>
+  <text x="175" y="789" text-anchor="middle" class="cardtitle">中国证监会</text>
+  <text x="175" y="811" text-anchor="middle" class="small">依法监督管理全国证券市场</text>
+  <rect x="344" y="765" width="258" height="58" rx="10" fill="#ffffff" stroke="#9d93cf" stroke-width="1.7"/>
+  <text x="473" y="789" text-anchor="middle" class="cardtitle">证券交易所</text>
+  <text x="473" y="811" text-anchor="middle" class="small">依法组织、监督交易并实行自律管理</text>
+  <text x="58" y="837" class="small">两者职责不同、相互衔接，不能合并为同一机构或相互替代。</text>
+
+  <rect x="648" y="714" width="596" height="132" rx="18" fill="#fff7eb" stroke="#e5c89a" stroke-width="1.5"/>
+  <text x="670" y="746" class="section">D. 其他服务角色：只在适用安排中出现</text>
+  <rect x="670" y="765" width="200" height="58" rx="10" fill="#ffffff" stroke="#d8b16b" stroke-width="1.7"/>
+  <text x="770" y="789" text-anchor="middle" class="cardtitle">指定存管／结算银行</text>
+  <text x="770" y="811" text-anchor="middle" class="small">特定资金存管／结算服务</text>
+  <rect x="885" y="765" width="155" height="58" rx="10" fill="#ffffff" stroke="#d8b16b" stroke-width="1.7"/>
+  <text x="962" y="789" text-anchor="middle" class="cardtitle">基金管理人</text>
+  <text x="962" y="811" text-anchor="middle" class="small">依法管理基金财产</text>
+  <rect x="1055" y="765" width="166" height="58" rx="10" fill="#ffffff" stroke="#d8b16b" stroke-width="1.7"/>
+  <text x="1138" y="789" text-anchor="middle" class="cardtitle">基金托管人</text>
+  <text x="1138" y="811" text-anchor="middle" class="small">依法承担基金托管职责</text>
+
+  <rect x="36" y="865" width="1208" height="94" rx="16" fill="#ffffff" stroke="#cbd5df" stroke-width="1.4"/>
+  <text x="58" y="895" class="section">读图图例与边界</text>
+  <path d="M60 922 L128 922" class="order"/>
+  <text x="140" y="927" class="small">委托、交易申报及相关信息关系</text>
+  <path d="M424 922 L492 922" class="settlement"/>
+  <text x="505" y="927" class="small">登记结算相关服务／处理关系</text>
+  <text x="827" y="927" class="small">监管与自律关系见C区文字对照，不代表资金或证券流向</text>
+  <text x="58" y="948" class="small">图中未画出的具体资金流、证券流、结算模式和时点，须按证券品种、业务安排与现行规则判断。</text>
+</svg>
