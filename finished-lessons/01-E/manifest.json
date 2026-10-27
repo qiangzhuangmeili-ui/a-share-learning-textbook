@@ -54,7 +54,7 @@
     "graph_edges": 37,
     "all_graph_endpoints_valid": true,
     "pdf_built": true,
-    "pdf_pages": 14,
+    "pdf_pages": 13,
     "offline_zip_built": true,
     "external_link_urls": 8,
     "external_link_status": "7 official URLs fetched successfully; SSE intro returned cache miss, inconclusive",
@@ -69,9 +69,9 @@
     "The revised PDF restores the established 01-A cover/header/footer/spacing/table hierarchy and embeds a vector participant diagram.",
     "A final viewer-based visual spot-check and independent ZIP extraction test remain outstanding."
   ],
-  "pdf_sha": "a5ba223a7a12844e4a2dd65345dea2882ae26deb",
-  "zip_sha": "7df894679511cf0965ab9a96152ea32bdfe7ed52",
-  "pdf_pages": 14,
+  "pdf_sha": "c511919acaefb60821e88fe95389cab01ac0c0e4",
+  "zip_sha": "ce218974fae9f8171a4e84f1a857ec3e2f36fc66",
+  "pdf_pages": 13,
   "zip_entries": 13,
   "pdf_layout_baseline": "finished-lessons/01-A/01-A-完整学习材料.pdf"
 }

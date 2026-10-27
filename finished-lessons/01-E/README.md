@@ -8,7 +8,7 @@
 - [阅读教材 HTML](index.html)
 - [正式练习 HTML](assessment.html)
 - [学生自检卡 HTML](self-check.html)
-- [完整学习材料 PDF（14页）](01-E-完整学习材料.pdf)
+- [完整学习材料 PDF（13页）](01-E-完整学习材料.pdf)
 - [教材 Markdown](lessons/unit-01/01-E.md)
 - [正式练习 Markdown](assessment/unit-01/01-E.md)
 - [学生自检卡 JSON](cards/unit-01/01-E.json)
