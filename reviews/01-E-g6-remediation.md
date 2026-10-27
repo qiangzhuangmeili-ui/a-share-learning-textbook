@@ -10,7 +10,9 @@
 
 本地受控文件 `01-E-G5-teacher-key-private.md` 已存在，包含Q-01-E-01/02/03参考要点、100分评分合同、分项给分规则、关键错误门槛和反馈/重学策略。原审查上下文无法访问该文件，因此不能把“本地存在”视为“审稿人已核验”。
 
-- 文件SHA-256：`c7873a75e0968bc9b114e429d5bd8d28d67f15e870c8565a27f533c6dc569905`
+- 本地详细答案文件SHA-256：`45db9a77b445eb609d2b1fe5c6a29dfa0777f9d1a847f31975df2a725e574b9a`
+- 已建立受控私有审稿副本：[rubrics/01-E.md](https://github.com/qiangzhuangmeili-ui/a-share-learning-instructor-vault/blob/review/01-E-rubric-g6-2026-10-27/rubrics/01-E.md)，blob SHA `0265d4d66f36623a499fddf8cefaf2743e56327f`；[tests/01-E-rubric-regression.json](https://github.com/qiangzhuangmeili-ui/a-share-learning-instructor-vault/blob/review/01-E-rubric-g6-2026-10-27/tests/01-E-rubric-regression.json)，blob SHA `79538bd64eab93b6f5004922432f63e1cd717a5c`。
+- 私有审稿副本与本地详细答案文件分别维护；学生仓库没有存入答案。审稿人仍须确认其对私有教师库有访问权限并实际读取文件。
 - 文件必须存放于独立私有教师库或作为受控附件交给授权审稿人；不得复制到 `a-share-learning-textbook` 学生仓库、学生预览仓库、学生网页/PDF或PR评论正文。
 - 后续动作：授权审稿人读取该文件并对照冻结的学生题面/卡片blob SHA，定向核验权重合计、部分分规则、关键错误与掌握门槛、答案与题面的一致性；不需要无故重做全文审查。
 
@@ -25,7 +27,8 @@
 
 - [x] 学生教材/测评/SVG的四项Minor定向修订已写入候选分支。
 - [x] 教师评分合同保持在独立本地文件，不写入学生仓库。
-- [ ] 教师评分合同已向授权独立审稿人开放并被读取。
+- [x] 完整评分合同及五个虚构评分回归案例已存入独立私有教师库，且学生仓库未包含答案。
+- [ ] 授权独立审稿人已确认可访问并实际读取私有评分合同。
 - [ ] 独立审稿人已完成评分合同及受影响题目的定向复审。
 - [ ] Critical=0、Major=0且最终分数≥90；目前不得标记G6通过。
 - [ ] 项目负责人确认是否记录 `editor-approved`；G7仍未开始。
