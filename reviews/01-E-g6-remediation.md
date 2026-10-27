@@ -3,8 +3,13 @@
 - 日期：2026-10-27
 - 关联：Issue #68；PR #69；分支 lesson/01-E
 - 原审查：[G6独立内容审查](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/69#pullrequestreview-5655579827)
-- 受审候选版本：PR head `7d6fb4affd34a4fb22631b3d04b27560e5531d85`
+- 原始受审候选版本：PR head `7d6fb4affd34a4fb22631b3d04b27560e5531d85`
 - 原始结果：90/100；Critical=0；Major=1；Minor=4；不记录 `G6-content-pass`。
+- 四项Minor修订后的当前候选版本：PR head `c9ba1f24a20475b0b17c79f188cb37efab76aa41`。
+  - 教材：`f98aa13643f900dfed93d855352048b5af628745`
+  - SVG：`8c0e62efd954051e00fc07aa53df28aa5e04b22b`
+  - 正式题面：`6d0f00c285218518474fcffee0dbd3b070ceee4c`
+  - 自检卡：`bd2180c3ec42c03519b12da4bc40a9f68865e013`
 
 ## M1｜评分合同未能独立核验（仍为阻断项）
 
