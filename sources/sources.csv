@@ -2,12 +2,20 @@
 SRC-IMF-01,What Is Money?,IMF,https://www.imf.org/external/pubs/ft/fandd/2012/09/basics.htm,2012-09,2026-10-20,一般金融概念,货币三种功能,未确定,seed-verified-page,发表不代表可整篇转载；使用前逐项定位核验
 SRC-IMF-02,Banks: At the Heart of the Matter,IMF,https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/banks,2017-06-15,2026-10-20,一般金融概念,银行储蓄与贷款,未确定,seed-verified-page,发表不代表可整篇转载；使用前逐项定位核验
 SRC-IMF-03,Financial Services: Getting the Goods,IMF,https://www.imf.org/external/pubs/ft/fandd/basics/finserv.htm,,2026-10-20,一般金融概念,金融服务定义,未确定,seed-verified-page,发表不代表可整篇转载；使用前逐项定位核验
-SRC-SZSE-01,走进股票市场,深圳证券交易所,https://investor.szse.cn/warning/t20190410_566127.html,2019-04-10,2026-10-20,中国股票市场,发行与交易,未确定,seed-verified-page,发表不代表可整篇转载；使用前逐项定位核验
+SRC-SZSE-01,走进股票市场,深圳证券交易所,https://investor.szse.cn/warning/t20190410_566127.html,2019-04-10,2026-10-28,中国股票市场,第1问第4问第6问（仅概念性内容）,未确定,g1-search-index-readable-direct-timeout,官方搜索索引可读但本次网页直连超时；申购资格等操作内容可能过时；与SRC-SZSE-04重复
 SRC-SZSE-02,揭开股票的神秘面纱,深圳证券交易所,https://investor.szse.cn/warning/t20190326_565823.html,2019-03-26,2026-10-20,中国股票市场,股权基础,未确定,seed-verified-page,发表不代表可整篇转载；使用前逐项定位核验
 SRC-SZSE-03,走近债券市场,深圳证券交易所,https://investor.szse.cn/warning/activities/bondIntroduction/t20210513_585894.html,2021-05-13,2026-10-20,中国债券市场,发行流通及债市,未确定,seed-verified-page,发表不代表可整篇转载；使用前逐项定位核验
 SRC-SEC-01,Investment Products,SEC Investor.gov,https://www.investor.gov/introduction-investing/investing-basics/investment-products,,2026-10-20,美国投教/基本概念,金融产品概览,未确定,seed-verified-page,发表不代表可整篇转载；使用前逐项定位核验
 SRC-SEC-02,Learn About Investment Options,SEC Investor.gov,https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/learn-about-investment-options,,2026-10-20,美国投教/基本概念,产品风险流动性,未确定,seed-verified-page,发表不代表可整篇转载；使用前逐项定位核验
 SRC-SSE-01,交易所介绍,上海证券交易所,https://www.sse.com.cn/aboutus/sseintroduction/introduction/,,2026-10-20,中国证券市场,交易所职能,未确定,seed-verified-page,发表不代表可整篇转载；使用前逐项定位核验
-SRC-SZSE-04,走进股票市场,深圳证券交易所,https://investor.szse.cn/warning/t20190410_566127.html,2019-04-10,2026-10-20,中国股票市场,一二级市场,未确定,seed-verified-page,发表不代表可整篇转载；使用前逐项定位核验
+SRC-SZSE-04,走进股票市场,深圳证券交易所,https://investor.szse.cn/warning/t20190410_566127.html,2019-04-10,2026-10-28,中国股票市场,一二级市场（仅概念性内容）,未确定,g1-duplicate-index-entry,与SRC-SZSE-01指向同一标题和URL；暂保留历史ID，后续维护时再决定规范化
 SRC-CSDC-01,中国证券登记结算网站（待核对准确栏目）,中国证券登记结算,https://www.chinaclear.cn/,,2026-10-20,中国结算,具体机构职能条款待定位,未确定,needs-exact-url,发表不代表可整篇转载；使用前逐项定位核验
 SRC-SZSE-05,债券初印象（上）,深圳证券交易所,https://investor.szse.cn/warning/t20210422_585614.html,2021-04-22,2026-10-20,中国债券市场,债券定义及其特征,未确定,seed-verified-page,用于债券定义，尚待逐条观点定位与授权审查
+SRC-CSRC-01,中华人民共和国证券法法规数据库条目,中国证监会法规系统,https://neris.csrc.gov.cn/falvfagui/rdqsHeader/mainbody?body=&navbarId=3&secFutrsLawId=0fc431a2a10b47909beef058f6ac3335,2019-12-28,2026-10-28,中国内地证券发行与交易,第2条及第9-10条等,未确定,g1-metadata-confirmed-body-partially-accessible,法规库标注现行有效但网页正文未完整加载；需与官方全文交叉核对
+SRC-SAMR-01,中华人民共和国证券法全文转载页,国家市场监督管理总局官网,https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_725883cb6dda4fdf965a3d14358e279f.html,2019-12-28,2026-10-28,中国内地证券发行与交易,第2条第9-10条第31-38条第147-151条,未确定,g1-official-full-text-copy,网页发布于2021-06-10；全文副本用于交叉定位；须与法规库状态交叉核对
+SRC-CSRC-02,首次公开发行股票注册管理办法法规数据库条目,中国证监会法规系统,https://neris.csrc.gov.cn/falvfagui/rdqsHeader/mainbody?body=&navbarId=3&secFutrsLawId=a4e08c254e3e43058cd989948f6d6fb1,2023-02-17,2026-10-28,中国内地IPO,第1条第25-27条第71条,未确定,g1-metadata-current-status-listed,法规库标注现行有效；正文页面未完整加载；与SRC-CSRC-03交叉使用
+SRC-CSRC-03,首次公开发行股票注册管理办法正式公布页及PDF附件,中国证券监督管理委员会,https://www.csrc.gov.cn/csrc/c101953/c7121923/content.shtml,2023-02-17,2026-10-28,中国内地IPO,第1条及发行注册上市衔接条文,未确定,g1-official-page-and-pdf-accessed,官方公布页及22页规章PDF可访问；G2须逐条记录PDF页码
+SRC-CSRC-04,关于修改证券发行与承销管理办法的决定（第228号令）,中国证券监督管理委员会,https://www.csrc.gov.cn/csrc/c100028/c7547937/content.shtml,2025-03-28,2026-10-28,中国内地证券发行承销,修改条文及施行条款,未确定,g1-official-amendment-page-accessed,修改六个条文；需与基础文本及交易所现行规则并读
+SRC-SSE-02,上海证券交易所首次公开发行证券发行与承销业务实施细则（2025年修订）,上海证券交易所,https://www.sse.com.cn/lawandrules/sselawsrules2025/stocks/issue/c/c_20250515_10778980.shtml,2025-03-28,2026-10-28,沪市IPO发行承销,第1-3条及发行完成后上市条款,未确定,g1-official-current-status-listed,官方页面标注现行有效；不得泛化为深市规则
+SRC-SSE-03,企业上市一件事流程介绍,上海证券交易所,https://one.sse.com.cn/onething/qyss/,,2026-10-28,沪市发行上市流程,IPO申报准备发行审核注册发行上市章节,未确定,g1-page-accessed-date-not-shown,动态流程介绍页未显示发布日期；仅作流程辅助说明而非法规原文
+SRC-SZSE-06,深圳证券交易所首次公开发行证券发行与承销业务实施细则（2026年修订）,深圳证券交易所,https://investor.szse.cn/lawrules/rule/stock/t20260424_620191.html,2026-04-24,2026-10-28,深市IPO发行承销,通知及附件第1-3条,未确定,g1-official-current-revision-found,2026版废止2025版；网页直连本次超时但官方搜索索引可读
