@@ -46,7 +46,7 @@
   "scripts": {
     "web": {
       "path": "scripts/build_01f_g7_web.mjs",
-      "git_blob_sha": "86c39c06223ae5d450eaafcb7859efb48dd41c59"
+      "git_blob_sha": "f126017bf718b9f69ec6bee4e3568be9471026ec"
     },
     "pdf": {
       "path": "scripts/build_01f_g7_pdf.py",
