@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1400" height="980" viewBox="0 0 1400 980" role="img" aria-labelledby="title desc">
   <title id="title">新股发行与普通二级市场交易：资金关系与股票登记</title>
-  <desc id="desc">本图比较典型的新股发行与普通二级市场交易。绿色无方向线概括资金关系；蓝色箭头表示新股初始登记或已发行股票转让后的登记变化；灰色虚线表示登记申报或相关服务。图示用于说明基本关系，未展开具体账户路径、费用和交收时点。</desc>
+  <desc id="desc">本图比较典型的新股发行与普通二级市场交易。绿色无方向线概括资金关系；蓝色箭头表示新股初始登记或已发行股票转让后的登记变化；灰色虚线表示登记申报或相关服务。图中展示基本关系；账户路径、费用和交收时点按相关规则确定。</desc>
   <defs>
     <marker id="arrow-rights" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1,1 L11,6 L1,11 Z" fill="#275D9F"/></marker>
     <marker id="arrow-service" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1,1 L11,6 L1,11 Z" fill="#6B7280"/></marker>
@@ -67,7 +67,7 @@
 
   <rect x="50" y="588" width="600" height="86" rx="12" fill="#F3F6FA" stroke="#D0D7E0"/>
   <text x="72" y="617" class="body" font-weight="700">注意</text>
-  <text x="72" y="644" class="small">发行筹资和股票初始登记分别涉及资金募集与持有人记录。</text>
+  <text x="72" y="644" class="small">发行环节用于筹集资金；初始登记记录新发行股票的持有人信息。</text>
   <text x="72" y="665" class="small">募集资金到账情况需根据发行和结算安排确认。</text>
 
   <!-- Secondary market: non-directional economic relationship -->
