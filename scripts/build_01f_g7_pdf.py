@@ -7,10 +7,13 @@ from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
-from reportlab.pdfbase.cidfonts import UnicodeCIDFont
+from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen import canvas as pdfcanvas
 from reportlab.platypus import SimpleDocTemplate,Paragraph,Spacer,PageBreak,Table,TableStyle,Flowable,KeepTogether,HRFlowable
-FONT="STSong-Light";pdfmetrics.registerFont(UnicodeCIDFont(FONT));PAGE_W,PAGE_H=A4;LEFT=RIGHT=18*mm;TOP=17*mm;BOTTOM=17*mm;WIDTH=PAGE_W-LEFT-RIGHT
+FONT_PATH=Path("/usr/share/fonts/truetype/arphic-gbsn00lp/gbsn00lp.ttf")
+if not FONT_PATH.exists():
+ raise RuntimeError("Embedded Chinese font missing. Install fonts-arphic-gbsn00lp before building PDFs.")
+FONT="ARPLSungtiLGB";pdfmetrics.registerFont(TTFont(FONT,str(FONT_PATH)));PAGE_W,PAGE_H=A4;LEFT=RIGHT=18*mm;TOP=17*mm;BOTTOM=17*mm;WIDTH=PAGE_W-LEFT-RIGHT
 class DeterministicCanvas(pdfcanvas.Canvas):
  def __init__(self,*args,**kwargs):
   kwargs["invariant"]=1
@@ -89,13 +92,13 @@ def page(c,d):
 def build(path,story,title):
  d=SimpleDocTemplate(str(path),pagesize=A4,rightMargin=RIGHT,leftMargin=LEFT,topMargin=TOP+5*mm,bottomMargin=BOTTOM+3*mm,title=title,author="股票知识学习");d.build(story,onFirstPage=page,onLaterPages=page,canvasmaker=DeterministicCanvas);b=path.read_bytes();return {"file":path.name,"bytes":len(b),"sha256":hashlib.sha256(b).hexdigest(),"pages":len(re.findall(rb"/Type\s*/Page\b",b))}
 def main():
- a=argparse.ArgumentParser();a.add_argument("--root",required=True);a.add_argument("--out",required=True);x=a.parse_args();r=Path(x.root);o=Path(x.out);o.mkdir(parents=True,exist_ok=True);lesson=(r/"lessons/unit-01/01-F.md").read_text(encoding="utf-8");ex=(r/"assessment/unit-01/01-F.md").read_text(encoding="utf-8");cards=json.loads((r/"cards/unit-01/01-F.json").read_text(encoding="utf-8"));res=[build(o/"01-F-教材.pdf",parse_md(lesson,True),"01-F 教材"),build(o/"01-F-课后练习.pdf",parse_md(ex,False),"01-F 课后练习"),build(o/"01-F-自检卡.pdf",parse_cards(cards),"01-F 学生自检卡")];combined=[Paragraph("01-F 完整学习材料",styles()["h1"]),Paragraph("教材、独立练习与学生自检卡合订版。学生版不含教师答案或评分密钥。",styles()["body"]),PageBreak()]+parse_md(lesson,True)+[PageBreak(),Paragraph("课后练习",styles()["h1"])]+parse_md(ex,False)+[PageBreak()]+parse_cards(cards);res.append(build(o/"01-F-完整学习材料.pdf",combined,"01-F 完整学习材料"))
+ a=argparse.ArgumentParser();a.add_argument("--root",required=True);a.add_argument("--out",required=True);x=a.parse_args();r=Path(x.root);o=Path(x.out);o.mkdir(parents=True,exist_ok=True);lesson=(r/"lessons/unit-01/01-F.md").read_text(encoding="utf-8");ex=(r/"assessment/unit-01/01-F.md").read_text(encoding="utf-8");cards=json.loads((r/"cards/unit-01/01-F.json").read_text(encoding="utf-8"));res=[build(o/"01-F-教材.pdf",parse_md(lesson,True),"01-F 教材"),build(o/"01-F-课后练习.pdf",parse_md(ex,False),"01-F 课后练习"),build(o/"01-F-自检卡.pdf",parse_cards(cards),"01-F 学生自检卡")];combined=[Paragraph("01-F 完整学习材料",styles()["h1"]),Paragraph("教材、独立练习与学生自检卡合订版。学生版不含教师答案或评分密钥。",styles()["body"])]+parse_md(lesson,True)+[PageBreak(),Paragraph("课后练习",styles()["h1"])]+parse_md(ex,False)+[PageBreak()]+parse_cards(cards);res.append(build(o/"01-F-完整学习材料.pdf",combined,"01-F 完整学习材料"))
  source_paths={"lessons/unit-01/01-F.md":r/"lessons/unit-01/01-F.md","assessment/unit-01/01-F.md":r/"assessment/unit-01/01-F.md","cards/unit-01/01-F.json":r/"cards/unit-01/01-F.json"}
  fingerprints={}
  for name,path in source_paths.items():
   data=path.read_bytes()
   fingerprints[name]=hashlib.sha1(("blob %d\0"%len(data)).encode()+data).hexdigest()
- manifest={"lesson_id":"01-F","build_stage":"G7 candidate","builder":"scripts/build_01f_g7_pdf.py","renderer":"ReportLab Platypus","cjk_font":"STSong-Light (UnicodeCIDFont)","base_commit":"6984dbd011cf6796c3cb221844bea21254583dba","source_fingerprints":fingerprints,"outputs":res,"answer_isolation":"Student PDFs contain no teacher answer key or scoring rubric; disclaimer-only matches are not treated as leaks.","diagram_note":"PDF contains a simplified vector redraw; arrows show initial-registration result to holder and share transfer from seller to buyer.","release_status":"candidate-not-released"}
+ manifest={"lesson_id":"01-F","build_stage":"G7 candidate","builder":"scripts/build_01f_g7_pdf.py","renderer":"ReportLab Platypus","cjk_font":"AR PL SungtiL GB embedded TrueType subset","font_embedding":"embedded; does not depend on viewer-installed CJK fonts","base_commit":"6984dbd011cf6796c3cb221844bea21254583dba","source_fingerprints":fingerprints,"outputs":res,"answer_isolation":"Student PDFs contain no teacher answer key or scoring rubric; disclaimer-only matches are not treated as leaks.","diagram_note":"PDF contains a simplified vector redraw; arrows show initial-registration result to holder and share transfer from seller to buyer.","release_status":"candidate-not-released"}
  (o/"pdf-build-manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
  print(json.dumps(manifest,ensure_ascii=False,indent=2))
 if __name__=="__main__":main()
