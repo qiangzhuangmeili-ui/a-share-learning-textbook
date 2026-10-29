@@ -89,7 +89,7 @@
     "teacher_key_leak": false,
     "internal_ids_visible": false
   },
-  "github_actions": "CI-not-executed: Actions Job returned runner_id=0, runner_name empty, steps empty.",
+  "github_actions": "Latest run #40874299326 completed with failure; its structure job returned steps=null. Earlier run #40867763628 returned runner_id=0, runner_name empty, steps empty. CI-not-executed; no script pass claimed.",
   "release_status": "candidate-not-released",
   "answer_isolation": "No teacher answer key or scoring rubric included in student outputs."
 }
