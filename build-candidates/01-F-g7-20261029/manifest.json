@@ -74,12 +74,12 @@
     },
     {
       "file": "01-F-完整学习材料.pdf",
-      "bytes": 28547,
-      "sha256": "8a0178672e9dd82bbe44b69b2283b77071516796686a564576e86848637c89a6",
+      "bytes": 53508,
+      "sha256": "e447f9debbd9557ff349d455d9f39d01dea9193635aceb714f8ac352cf0cca23",
       "pages": 10
     }
   ],
-  "pdf_manifest_git_blob_sha": "f0ab2d721512ef8f7f4bfcfc48b6f70f1dbbbef4",
+  "pdf_manifest_git_blob_sha": "ef35fd135020977c393d04feec984a50578ec44d",
   "readme_git_blob_sha": "f3eea2e747ffffd522fdb01d9f9700ded7aa82c9",
   "html_checks": {
     "lesson_anchors": true,
