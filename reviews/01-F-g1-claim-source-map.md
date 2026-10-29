@@ -3,7 +3,7 @@
 - 日期：2026-10-28
 - 分支：`lesson/01-F`
 - 关联PR：[#72](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/72)
-- 状态：**G1候选映射工作稿；不是G2事实核证结论，也不是学生教材。**
+- 状态：**G1来源候选映射已冻结；G1已通过（G1-pass with explicit exclusions）。本文件仍不是G2最终事实核证结论，也不是学生教材；G2逐项核证见 reviews/01-F-g2-claim-verification.md。**
 - 目的：把G0确定的教学主张与已收集来源及可复核定位关联起来，暴露尚未被来源直接支持的部分，避免后续正文悄悄扩大结论。
 
 ## 1. 候选映射表
