@@ -16,7 +16,7 @@
 - 学生自检卡：2页
 - 完整学习材料：10页
 
-SHA-256及页数见 [PDF构建清单](pdf-build-manifest.json)，完整检查见 [G7构建报告](../../../../reviews/01-F-g7-build-report-20261029.md)。
+SHA-256及页数见 [PDF构建清单](pdf-build-manifest.json)，完整检查见 [G7构建报告](../../reviews/01-F-g7-build-report-20261029.md)。
 
 ## 状态边界
 - G3：主PR #72 已由仓库负责人合并至 main；未找到单独G3签收评论。本次根据负责人合并行为及其后明确要求开始G7构建，按“负责人已采纳G3蓝图”继续准备候选版，并保留证据边界。
