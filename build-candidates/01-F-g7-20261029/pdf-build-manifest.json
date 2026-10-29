@@ -1,9 +1,11 @@
 {
   "lesson_id": "01-F",
-  "build_stage": "G7 candidate",
+  "build_stage": "G7 candidate — delivery corrected",
   "builder": "scripts/build_01f_g7_pdf.py",
   "renderer": "ReportLab Platypus",
-  "cjk_font": "STSong-Light (UnicodeCIDFont)",
+  "cjk_font": "AR PL SungtiL GB embedded TrueType subset",
+  "font_embedding": "embedded; does not depend on viewer-installed CJK fonts",
+  "build_requirement": "Install system package fonts-arphic-gbsn00lp before running the builder.",
   "base_commit": "6984dbd011cf6796c3cb221844bea21254583dba",
   "source_fingerprints": {
     "lessons/unit-01/01-F.md": "b06f9e63aa4858e57bdd0756182b98b2b5308e55",
@@ -13,33 +15,37 @@
   "outputs": [
     {
       "file": "01-F-教材.pdf",
-      "bytes": 18568,
-      "sha256": "753cde1f1bb1fbe8f396de3a002139724dda7b31dcdd9c0d559ff07644476a7f",
+      "bytes": 174238,
+      "sha256": "ae3c368e32a8edde7a0492c3598c368ec4a6efb18763c56cc4cdc0d6535d84b1",
       "pages": 5
     },
     {
       "file": "01-F-课后练习.pdf",
-      "bytes": 6981,
-      "sha256": "cdeae5aec6e8ab4a4682acfe75b845cbc790c42ba64f4d57ab5958cda0d83003",
+      "bytes": 117074,
+      "sha256": "1d4e505bfbbc81e8a5142239a9f57c0b0cdbd1d054c5f498f495f7f9cd2b7d94",
       "pages": 2
     },
     {
       "file": "01-F-自检卡.pdf",
-      "bytes": 6743,
-      "sha256": "d6bbe9b4bc303295ca1b996e53a0e185517aeced52456de1ac539ab919f4e6b1",
+      "bytes": 117314,
+      "sha256": "d0e698fd78f579e821c5bbed7c0b5263618610d3bce1af5dc10d563de49058cf",
       "pages": 2
     },
     {
       "file": "01-F-完整学习材料.pdf",
-      "bytes": 29340,
-      "sha256": "977fcf59e4e325943ad16fb9d16eb6a5ff0d1ea3fe58a57875b0625c5a5823f9",
-      "pages": 10
+      "bytes": 211268,
+      "sha256": "f019f5b74ce05db9e1a3390fc97cc170bace50101189a1419a1290de43aedb5d",
+      "pages": 9
     }
   ],
-  "reproducibility": "ReportLab invariant mode enabled; two identical builds produced matching SHA-256 for all four PDFs.",
   "answer_isolation": "Student PDFs contain no teacher answer key or scoring rubric; disclaimer-only matches are not treated as leaks.",
-  "visual_qa": "Corrected unsupported bullet glyphs, preserved numbered reference labels, shortened long official URLs to clickable links, and corrected arrows to show initial-registration result to holder and share transfer from seller to buyer. Pages 1, 3, 4, and 5 visually reviewed.",
-  "pdf_link_annotations": 6,
-  "diagram_note": "PDF contains a simplified vector redraw; HTML package uses the source SVG.",
+  "diagram_note": "PDF contains a simplified vector redraw; arrows show initial-registration result to holder and share transfer from seller to buyer.",
+  "visual_qa": {
+    "all_pages_rendered": true,
+    "all_pages_nonblank": true,
+    "embedded_font_confirmed": true,
+    "renderer": "MuPDF",
+    "complete_material_cover_page_removed": true
+  },
   "release_status": "candidate-not-released"
 }
