@@ -80,7 +80,7 @@
     }
   ],
   "pdf_manifest_git_blob_sha": "f0ab2d721512ef8f7f4bfcfc48b6f70f1dbbbef4",
-  "readme_git_blob_sha": "eb8f5d6ffa63e680d83e387603a838aa5e33d8bb",
+  "readme_git_blob_sha": "f3eea2e747ffffd522fdb01d9f9700ded7aa82c9",
   "html_checks": {
     "lesson_anchors": true,
     "exercise_anchors": true,
