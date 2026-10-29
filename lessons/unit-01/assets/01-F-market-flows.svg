@@ -97,8 +97,8 @@
   <text x="1040" y="492" text-anchor="middle" class="small">按适用规则办理</text>
 
   <rect x="1160" y="430" width="180" height="92" rx="12" class="box"/>
-  <text x="1250" y="466" text-anchor="middle" class="body">买方的</text>
-  <text x="1250" y="492" text-anchor="middle" class="small">持有人登记</text>
+  <text x="1250" y="466" text-anchor="middle" class="body">买方名下的</text>
+  <text x="1250" y="492" text-anchor="middle" class="small">股票登记记录</text>
 
   <path d="M920 476 L944 476" class="rights"/>
   <path d="M1130 476 L1154 476" class="rights"/>
@@ -106,7 +106,7 @@
 
   <rect x="740" y="588" width="600" height="86" rx="12" fill="#F3F6FA" stroke="#D0D7E0"/>
   <text x="760" y="617" class="body" font-weight="700">注意</text>
-  <text x="760" y="644" class="small">投资者之间的交易价款由卖方取得，公司通常不会因此获得新股发行资金。</text>
+  <text x="760" y="644" class="small">公司的新股发行融资发生在发行环节。</text>
   <text x="760" y="665" class="small">具体账户路径、费用和交收时点按相关规则确定。</text>
 
   <text x="700" y="906" text-anchor="middle" class="body">图示展示典型股票发行与普通交易情形；具体流程以适用规则和结算安排为准。</text>
