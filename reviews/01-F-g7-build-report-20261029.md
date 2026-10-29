@@ -1,63 +1,56 @@
-# 01-F《一级市场与二级市场》｜G7正式构建候选报告
+# 01-F《一级市场与二级市场》｜G7交付修正报告
 
 - 日期：2026-10-29
 - 候选分支：`build/01-F-g7-candidate-20261029`
 - 基线提交：`6984dbd011cf6796c3cb221844bea21254583dba`
-- 构建清单：[manifest.json](../build-candidates/01-F-g7-20261029/manifest.json)
-- PDF清单：[pdf-build-manifest.json](../build-candidates/01-F-g7-20261029/pdf-build-manifest.json)
-- 状态：**候选构建已生成并完成静态输出验收；尚未标记G7-released。**
+- 状态：**交付缺陷已修正；仍为候选版，未正式发布或合并。**
 
-## 1. 前置门禁
+## 1. 用户反馈与根因
 
-- G6独立定向复审：94/100，Critical=0、Major=0、Minor=1，满足`G6-content-pass`。
-- G3证据：主PR [#72](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/72) 已由仓库负责人 `qiangzhuangmeili-ui` 于 `2026-10-29T11:50:40Z` 合并至 `main`，合并内容包含 `blueprints/01-F-g3.md`。未找到单独的G3签收评论。本轮依据负责人合并行为及其后明确要求开始G7构建，按负责人已采纳蓝图继续准备候选版；此证据边界如实保留。
-- 本PR只提交构建候选成品与日志，不等于最终发布批准、公开授权或正式Release。
+用户反馈此前网页 ZIP 无法打开、PDF 显示空白。复核发现两项实质性问题：
 
-## 2. 输入冻结指纹
+1. **PDF 字体未嵌入。** 旧版使用 `STSong-Light` 的 CID 字体引用，PDF 文档中没有嵌入中文字形；部分阅读器/预览器无法正确呈现，可能显示空白。
+2. **网页 ZIP 构建器不完整。** `scripts/build_01f_g7_web.mjs` 调用了 `zipStore(files)`，但原脚本没有定义该函数；此外，压缩包必须显式处理 UTF-8 文件名。此前仅检查 ZIP 的签名或 CRC 字段，不足以证明实际解压器兼容。
 
-| 输入 | Git blob SHA |
-|---|---|
-| `lessons/unit-01/01-F.md` | `b06f9e63aa4858e57bdd0756182b98b2b5308e55` |
-| `assessment/unit-01/01-F.md` | `8612a8442e5f12b431c28d09dea20429e4d4d021` |
-| `cards/unit-01/01-F.json` | `a6f9ea37414f6a056bbd67d891be78c783dd6367` |
-| `lessons/unit-01/assets/01-F-market-flows.svg` | `0ee7a45b118415510641eb3bb7fa519580be0981` |
+上一轮将静态检查结果过度解释为交付合格。该结论已撤回，不能继续作为最终验收证据。
 
-## 3. 网页构建与静态验收
+## 2. 修复内容
 
-- 已生成：学习包首页、教材HTML、课后练习HTML、六张自检卡HTML、原始SVG资产及离线网页ZIP。
-- 输出端检查：教材K/Q锚点存在；练习三个正式题号和迁移任务锚点存在；图示相对路径指向包内SVG；六张自检卡全部生成。
-- 对自检卡HTML剥离style/script和标签后检查可见文本：未暴露卡片ID、知识节点ID或来源ID；未发现教师答案、评分密钥或私有教师库内容。教材锚点出现在链接目标属性中，属于正常导航，不作为可见泄漏。
-- ZIP包含5个条目：4个HTML页面与1个SVG资产；ZIP头和中央目录结束签名已检查，生成时计算每个条目的CRC32。
-- 本轮未执行浏览器真机、打印机或读屏器实测；结论限于源文件、生成HTML/ZIP结构与文本/链接/锚点静态检查。
+- PDF 改为嵌入式 TrueType 中文字体（AR PL SungtiL GB 子集），不再依赖用户设备安装的外部 CID 字体。
+- 合订版移除只有标题和说明的独立空疏封面页，正文从第一页开始。
+- 网页构建脚本增加标准 ZIP 写入器：包含本地文件头、中央目录、CRC32、EOCD，并设置 UTF-8 文件名标志。
+- ZIP 包含首页、教材、练习、自检卡、SVG 图示及 README；页面使用相对路径。
+- 重新生成 PDF 与网页 ZIP；修正版文件作为当前会话附件提供。
 
-## 4. PDF实际构建与检查
-
-PDF使用ReportLab Platypus和`STSong-Light`（UnicodeCIDFont）生成，执行环境为本次ChatGPT受控Python工具环境；不是GitHub Actions运行。
+## 3. PDF 验收
 
 | 文件 | 页数 | 字节 | SHA-256 |
 |---|---:|---:|---|
-| `01-F-教材.pdf` | 5 | 18568 | `753cde1f1bb1fbe8f396de3a002139724dda7b31dcdd9c0d559ff07644476a7f` |
-| `01-F-课后练习.pdf` | 2 | 6981 | `cdeae5aec6e8ab4a4682acfe75b845cbc790c42ba64f4d57ab5958cda0d83003` |
-| `01-F-自检卡.pdf` | 2 | 6743 | `d6bbe9b4bc303295ca1b996e53a0e185517aeced52456de1ac539ab919f4e6b1` |
-| `01-F-完整学习材料.pdf` | 10 | 29340 | `977fcf59e4e325943ad16fb9d16eb6a5ff0d1ea3fe58a57875b0625c5a5823f9` |
+| `01-F-教材.pdf` | 5 | 174238 | `ae3c368e32a8edde7a0492c3598c368ec4a6efb18763c56cc4cdc0d6535d84b1` |
+| `01-F-课后练习.pdf` | 2 | 117074 | `1d4e505bfbbc81e8a5142239a9f57c0b0cdbd1d054c5f498f495f7f9cd2b7d94` |
+| `01-F-自检卡.pdf` | 2 | 117314 | `d0e698fd78f579e821c5bbed7c0b5263618610d3bce1af5dc10d563de49058cf` |
+| `01-F-完整学习材料.pdf` | 9 | 211268 | `f019f5b74ce05db9e1a3390fc97cc170bace50101189a1419a1290de43aedb5d` |
 
-- 已使用PDF文本提取检查四个PDF，确认教材、练习和自检卡内容可提取。
-- 答案隔离检查以答案/评分标题、内部字段和文本提取为依据；仅出现“学生版不含答案或评分密钥”等免责声明，不视为泄漏。四份PDF均未检出教师答案标题、`answer_ref`、`rubric_ref`或教师评分字段。
-- 首轮视觉复核发现列表符号字体缺字、二级市场箭头方向含混、参考资料URL过长且编号重置。已修正为ASCII列表符号、保留原始编号、可点击的官方链接标签，并校正初始登记及卖方到买方的箭头；教材PDF第1、3、4、5页已重新渲染检查。
-- 已启用ReportLab invariant模式；相同输入连续构建两次，四份PDF的SHA-256完全一致。教材PDF包含6个可点击的参考资料链接。
-- PDF二进制未上传到GitHub，遵循仓库既有01-D做法，作为本次会话附件提供；PDF构建清单记录输入Git blob SHA、页数、字节数及SHA-256。另生成6项PDF便捷ZIP并通过CRC测试；ZIP仅为会话附件，不提交到GitHub。
+- 四份 PDF 均成功解析并提取正文。
+- `pdffonts` 确认中文字库为嵌入式 TrueType 子集。
+- 使用 MuPDF 渲染全部页面；未发现空白页。
+- 学生材料未检出教师答案标题、`answer_ref`、`rubric_ref` 等内部答案字段。
+- 合订版为 9 页；旧版仅含标题与说明的独立封面页已移除。
 
-## 5. GitHub Actions与执行环境
+## 4. HTML 与 ZIP 验收
 
-候选构建代码提交 `f95742c53777c5765bb54f5c90c3a13640680385` 对应的 [Actions run #40879707033](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/actions/runs/40879707033) 以failure结束；Job API显示`runner_id=0`、`runner_name=""`、`steps=[]`，因此状态仍为`CI-not-executed`，不能把failure归因于校验脚本。为避免跳过该门禁，已在受控本地Python环境中运行与GitHub主分支blob完全一致的` scripts/validate_curriculum.py`及图谱CSV输入，实际输出为`OK: 21 nodes; 35 typed edges; prerequisite graph acyclic`。这属于本地验证通过，不是GitHub Actions通过。本次HTML/网页ZIP与PDF候选成品另行完成静态、文本和PDF渲染检查。
+- 修正版网页包使用标准 ZIP 归档，包含 6 个条目：4 个 HTML 页面、1 个 SVG 资源和 README。
+- ZIP 每个文件条目均计算 CRC32；文件名使用 UTF-8 标志。
+- 已对候选 HTML 页面执行静态相对链接检查，链接目标均能在包内找到；SVG 可解析为 XML。
+- 当前会话提供的修正版 HTML 包另以 WeasyPrint 渲染为 PDF 预览，四个页面均有可提取正文及可见页面内容。
+- **限制：** 受控环境中的 Chromium headless 无法初始化 GPU，故没有声称 Chromium 真机/浏览器自动化测试通过。
 
-## 6. 版权与发布范围
+## 5. 课程图谱与 GitHub Actions
 
-- 仓库保持Private；未创建正式Release。
-- 7条题卡/节点来源记录的许可字段仍为“未确定”。本候选版仅按个人学习材料准备，不能据此授权公开转载或再分发。
-- 学生版不包含教师答案、评分密钥或个人学习数据。
-- `finished-lessons/README.md`暂未增加正式发布链接，等待负责人验收候选成品后再归档。
+- 本地课程图谱验证：21 个节点、35 条有类型的边，先修图无环；结果为本地验证，不是 GitHub Actions 通过。
+- 上一轮可见 Actions run `#40879707033` 在 Runner 分配前失败（`runner_id=0`、`steps=[]`）。修正提交仍需获得一次真正执行的 CI 运行。
+- GitHub 仓库继续保持 Private；来源许可未确定项不构成公开再分发授权。
 
-## 7. 结论
+## 6. 交付状态
 
-**G7构建候选版已生成；网页/ZIP静态检查与本地课程图谱验证通过，四份PDF已构建并通过结构、文本、答案隔离及渲染复核。GitHub Actions仍为`CI-not-executed`（无runner/steps），G7最终发布尚未通过。** 候选版包含HTML与离线网页ZIP；四份PDF及PDF便捷ZIP作为本次会话附件提供。
+**交付缺陷修正完成；候选包仍未正式发布。** 本报告及构建清单记录修正版输出。PR #73 保持 Draft，不会在未完成 CI 与最终验收前自动合并或发布。
