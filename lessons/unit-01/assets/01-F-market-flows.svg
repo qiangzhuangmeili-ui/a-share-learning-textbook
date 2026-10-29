@@ -1,8 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1400" height="980" viewBox="0 0 1400 980" role="img" aria-labelledby="title desc">
-  <title id="title">新股发行与普通二级市场交易的资金关系和证券登记关系</title>
-  <desc id="desc">左右两栏比较典型新股发行和普通二级市场交易。左栏显示投资者认购资金进入发行承销相关环节、发行人通过发行活动筹资，以及发行人提交登记资料、中国结算办理初始登记、证券登记到相应持有人名下。右栏显示买方支付交易价款、卖方取得卖出所得，以及卖方转让已发行证券、交易交收后按适用规则办理过户登记。图示是概念示意，不是完整账户结算路径。</desc>
+  <title id="title">新股发行与普通二级市场交易：资金关系和股票登记变化</title>
+  <desc id="desc">左右两栏比较典型新股发行与普通二级市场交易。绿色无方向线只表示资金与筹资的经济关系，不表示逐笔账户划款路径。蓝色箭头表示新发行股票初始登记、已发行股票转让及过户登记的概念关系。灰色虚线表示登记申报或相关服务。图示不覆盖所有证券品种、交易方式、账户和交收时点。</desc>
   <defs>
-    <marker id="arrow-money" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1,1 L11,6 L1,11 Z" fill="#287A52"/></marker>
     <marker id="arrow-rights" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1,1 L11,6 L1,11 Z" fill="#275D9F"/></marker>
     <marker id="arrow-service" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1,1 L11,6 L1,11 Z" fill="#6B7280"/></marker>
     <style>
@@ -13,14 +12,14 @@
       .label{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:16px;font-weight:700}
       .box{fill:#FFFFFF;stroke:#AAB4C0;stroke-width:2}
       .soft{fill:#F5F7FA;stroke:#D0D7E0;stroke-width:1.5}
-      .money{stroke:#287A52;stroke-width:4;fill:none;marker-end:url(#arrow-money)}
+      .money{stroke:#287A52;stroke-width:3.5;fill:none}
       .rights{stroke:#275D9F;stroke-width:4;fill:none;marker-end:url(#arrow-rights)}
       .service{stroke:#6B7280;stroke-width:2.5;stroke-dasharray:8 6;fill:none;marker-end:url(#arrow-service)}
     </style>
   </defs>
   <rect width="1400" height="980" fill="#FFFFFF"/>
   <text x="700" y="48" text-anchor="middle" class="title">新股发行与普通二级市场交易：两种不同的关系</text>
-  <text x="700" y="80" text-anchor="middle" class="small">比较资金关系与证券／登记权利变化；箭头表示概念关系，不代表逐笔账户路径</text>
+  <text x="700" y="80" text-anchor="middle" class="small">先分清资金关系，再看股票持有和登记如何变化</text>
 
   <rect x="25" y="110" width="660" height="760" rx="18" fill="#FBFCFE" stroke="#C8D1DC" stroke-width="2"/>
   <rect x="715" y="110" width="660" height="760" rx="18" fill="#FBFCFE" stroke="#C8D1DC" stroke-width="2"/>
@@ -28,97 +27,93 @@
   <text x="355" y="151" text-anchor="middle" class="subtitle">A. 典型新股发行（以 IPO 为例）</text>
   <text x="1045" y="151" text-anchor="middle" class="subtitle">B. 普通二级市场交易</text>
 
-  <!-- Primary market: economic funding relationship -->
+  <!-- Primary market: non-directional economic relationship -->
   <rect x="50" y="180" width="180" height="84" rx="12" class="box"/>
   <text x="140" y="214" text-anchor="middle" class="body">认购投资者</text>
   <text x="140" y="240" text-anchor="middle" class="small">认购新发行股票</text>
-
-  <rect x="260" y="180" width="180" height="84" rx="12" class="soft"/>
-  <text x="350" y="212" text-anchor="middle" class="body">发行／承销</text>
-  <text x="350" y="239" text-anchor="middle" class="small">相关环节</text>
 
   <rect x="470" y="180" width="180" height="84" rx="12" class="box"/>
   <text x="560" y="214" text-anchor="middle" class="body">发行人（公司）</text>
   <text x="560" y="240" text-anchor="middle" class="small">通过发行筹资</text>
 
-  <path d="M230 208 L254 208" class="money"/>
-  <text x="242" y="190" text-anchor="middle" class="label" fill="#287A52">资金</text>
-  <path d="M440 208 L464 208" class="money"/>
-  <text x="452" y="190" text-anchor="middle" class="label" fill="#287A52">筹资关系</text>
+  <path d="M230 222 L470 222" class="money"/>
+  <rect x="266" y="186" width="168" height="27" rx="8" fill="#EAF4EE"/>
+  <text x="350" y="205" text-anchor="middle" class="label" fill="#287A52">经济关系示意</text>
 
-  <rect x="50" y="294" width="600" height="58" rx="10" fill="#EAF4EE" stroke="#B8D8C4"/>
-  <text x="350" y="319" text-anchor="middle" class="body">投资者认购新证券；发行人通过发行活动筹集资金</text>
-  <text x="350" y="340" text-anchor="middle" class="small">只表示经济关系，不表示资金经过哪些账户、何时逐笔划转</text>
+  <rect x="200" y="282" width="310" height="58" rx="10" class="soft"/>
+  <text x="355" y="306" text-anchor="middle" class="body">发行、承销等相关环节</text>
+  <text x="355" y="328" text-anchor="middle" class="small">按适用业务规则办理</text>
 
-  <text x="350" y="395" text-anchor="middle" class="subtitle">证券初始登记是相关但不同的制度节点</text>
-  <rect x="50" y="420" width="175" height="92" rx="12" class="box"/>
-  <text x="137" y="453" text-anchor="middle" class="body">发行人</text>
-  <text x="137" y="480" text-anchor="middle" class="small">提交登记资料</text>
+  <rect x="50" y="352" width="600" height="48" rx="10" fill="#EAF4EE" stroke="#B8D8C4"/>
+  <text x="350" y="382" text-anchor="middle" class="small">绿色线不表示资金按图中顺序经过特定账户逐笔划转</text>
 
-  <rect x="265" y="420" width="175" height="92" rx="12" class="soft"/>
-  <text x="352" y="453" text-anchor="middle" class="body">中国结算</text>
-  <text x="352" y="480" text-anchor="middle" class="small">办理初始登记</text>
+  <text x="350" y="438" text-anchor="middle" class="subtitle">新发行股票的初始登记</text>
+  <rect x="50" y="462" width="175" height="92" rx="12" class="box"/>
+  <text x="137" y="496" text-anchor="middle" class="body">发行相关方</text>
+  <text x="137" y="523" text-anchor="middle" class="small">提交登记资料</text>
 
-  <rect x="480" y="420" width="170" height="92" rx="12" class="box"/>
-  <text x="565" y="453" text-anchor="middle" class="body">相应持有人</text>
-  <text x="565" y="480" text-anchor="middle" class="small">登记新发行证券</text>
+  <rect x="265" y="462" width="175" height="92" rx="12" class="soft"/>
+  <text x="352" y="496" text-anchor="middle" class="body">中国结算</text>
+  <text x="352" y="523" text-anchor="middle" class="small">办理初始登记</text>
 
-  <path d="M225 465 L259 465" class="service"/>
-  <text x="242" y="448" text-anchor="middle" class="label" fill="#6B7280">申报</text>
-  <path d="M440 465 L474 465" class="rights"/>
-  <text x="457" y="448" text-anchor="middle" class="label" fill="#275D9F">登记结果</text>
+  <rect x="480" y="462" width="170" height="92" rx="12" class="box"/>
+  <text x="565" y="496" text-anchor="middle" class="body">相应持有人</text>
+  <text x="565" y="523" text-anchor="middle" class="small">登记新发行股票</text>
 
-  <rect x="50" y="552" width="600" height="112" rx="12" fill="#F3F6FA" stroke="#D0D7E0"/>
-  <text x="72" y="581" class="body" font-weight="700">阅读这张图时要注意</text>
-  <text x="72" y="610" class="small">• IPO 是发行市场的重要情形，不是一级市场的全部。</text>
-  <text x="72" y="636" class="small">• 发行筹资与证券初始登记有关联，但不是同一件事。</text>
-  <text x="350" y="713" text-anchor="middle" class="small">不表示无中介、无费用的直接账户划款</text>
+  <path d="M225 507 L259 507" class="service"/>
+  <text x="242" y="490" text-anchor="middle" class="label" fill="#6B7280">申报</text>
+  <path d="M440 507 L474 507" class="rights"/>
+  <text x="457" y="490" text-anchor="middle" class="label" fill="#275D9F">登记结果</text>
 
-  <!-- Secondary market: ordinary trade -->
+  <rect x="50" y="588" width="600" height="86" rx="12" fill="#F3F6FA" stroke="#D0D7E0"/>
+  <text x="72" y="617" class="body" font-weight="700">注意</text>
+  <text x="72" y="644" class="small">发行筹资与股票初始登记相互关联，但不是同一个环节。</text>
+  <text x="72" y="665" class="small">初始登记本身不能证明募集资金已经到账。</text>
+
+  <!-- Secondary market: non-directional economic relationship -->
   <rect x="740" y="180" width="180" height="84" rx="12" class="box"/>
   <text x="830" y="214" text-anchor="middle" class="body">买方</text>
   <text x="830" y="240" text-anchor="middle" class="small">投资者丙</text>
-
-  <rect x="950" y="180" width="180" height="84" rx="12" class="soft"/>
-  <text x="1040" y="212" text-anchor="middle" class="body">交易／结算</text>
-  <text x="1040" y="239" text-anchor="middle" class="small">适用安排</text>
 
   <rect x="1160" y="180" width="180" height="84" rx="12" class="box"/>
   <text x="1250" y="214" text-anchor="middle" class="body">卖方</text>
   <text x="1250" y="240" text-anchor="middle" class="small">投资者乙</text>
 
-  <path d="M920 208 L944 208" class="money"/>
-  <path d="M1130 208 L1154 208" class="money"/>
-  <text x="1040" y="289" text-anchor="middle" class="label" fill="#287A52">资金关系：买方支付交易价款，卖方取得卖出所得</text>
-  <text x="1040" y="317" text-anchor="middle" class="small">买卖双方通过各自适用的证券公司及交易／结算安排履行义务</text>
+  <path d="M920 222 L1160 222" class="money"/>
+  <rect x="955" y="186" width="170" height="27" rx="8" fill="#EAF4EE"/>
+  <text x="1040" y="205" text-anchor="middle" class="label" fill="#287A52">资金关系示意</text>
 
-  <text x="1040" y="383" text-anchor="middle" class="subtitle">已发行证券的转让与过户登记</text>
-  <rect x="740" y="408" width="180" height="92" rx="12" class="box"/>
-  <text x="830" y="444" text-anchor="middle" class="body">卖方持有的</text>
-  <text x="830" y="470" text-anchor="middle" class="small">已发行证券</text>
+  <rect x="740" y="282" width="600" height="64" rx="10" fill="#EAF4EE" stroke="#B8D8C4"/>
+  <text x="1040" y="308" text-anchor="middle" class="body">买方支付价款；卖方取得卖出所得</text>
+  <text x="1040" y="331" text-anchor="middle" class="small">不表示买方个人账户直接向卖方个人账户逐笔划款</text>
 
-  <rect x="950" y="408" width="180" height="92" rx="12" class="soft"/>
-  <text x="1040" y="444" text-anchor="middle" class="body">交易及交收</text>
-  <text x="1040" y="470" text-anchor="middle" class="small">概念层级</text>
+  <text x="1040" y="405" text-anchor="middle" class="subtitle">已发行股票的转让与过户登记</text>
+  <rect x="740" y="430" width="180" height="92" rx="12" class="box"/>
+  <text x="830" y="466" text-anchor="middle" class="body">卖方持有的</text>
+  <text x="830" y="492" text-anchor="middle" class="small">已发行股票</text>
 
-  <rect x="1160" y="408" width="180" height="92" rx="12" class="box"/>
-  <text x="1250" y="444" text-anchor="middle" class="body">买方对应的</text>
-  <text x="1250" y="470" text-anchor="middle" class="small">持有人登记</text>
+  <rect x="950" y="430" width="180" height="92" rx="12" class="soft"/>
+  <text x="1040" y="466" text-anchor="middle" class="body">交易及交收</text>
+  <text x="1040" y="492" text-anchor="middle" class="small">按适用规则办理</text>
 
-  <path d="M920 456 L944 456" class="rights"/>
-  <path d="M1130 456 L1154 456" class="rights"/>
-  <text x="1040" y="530" text-anchor="middle" class="label" fill="#275D9F">证券／登记权利关系：由卖方转让给买方</text>
-  <text x="1040" y="555" text-anchor="middle" class="small">集中交易的过户登记依据适用的交易交收结果办理</text>
+  <rect x="1160" y="430" width="180" height="92" rx="12" class="box"/>
+  <text x="1250" y="466" text-anchor="middle" class="body">买方对应的</text>
+  <text x="1250" y="492" text-anchor="middle" class="small">持有人登记</text>
 
-  <rect x="740" y="592" width="600" height="72" rx="12" fill="#F3F6FA" stroke="#D0D7E0"/>
-  <text x="760" y="620" class="body" font-weight="700">普通二级市场交易通常不是发行人的新增融资</text>
-  <text x="760" y="646" class="small">买方支付价款、卖方取得卖出所得；公司通常不是这笔交易的收款卖方</text>
+  <path d="M920 476 L944 476" class="rights"/>
+  <path d="M1130 476 L1154 476" class="rights"/>
+  <text x="1040" y="550" text-anchor="middle" class="label" fill="#275D9F">集中交易后的过户登记与交收结果相衔接</text>
 
-  <text x="700" y="906" text-anchor="middle" class="body">图示为典型情形的概念示意；不覆盖所有证券品种、交易方式、账户路径或交收时点。</text>
-  <rect x="365" y="928" width="24" height="8" rx="4" fill="#287A52"/>
-  <text x="398" y="938" class="small">资金关系</text>
-  <rect x="525" y="928" width="24" height="8" rx="4" fill="#275D9F"/>
-  <text x="558" y="938" class="small">证券／登记权利关系</text>
-  <line x1="770" y1="932" x2="798" y2="932" stroke="#6B7280" stroke-width="3" stroke-dasharray="6 4"/>
-  <text x="808" y="938" class="small">申报／服务关系</text>
+  <rect x="740" y="588" width="600" height="86" rx="12" fill="#F3F6FA" stroke="#D0D7E0"/>
+  <text x="760" y="617" class="body" font-weight="700">注意</text>
+  <text x="760" y="644" class="small">普通投资者之间的交易，通常不是发行人的新增发行融资。</text>
+  <text x="760" y="665" class="small">图示不展开账户路径、费用或具体交收时点。</text>
+
+  <text x="700" y="906" text-anchor="middle" class="body">典型情形的概念示意，不覆盖所有证券品种、交易方式和结算安排。</text>
+  <line x1="340" y1="934" x2="370" y2="934" stroke="#287A52" stroke-width="4"/>
+  <text x="380" y="940" class="small">资金关系（经济关系示意）</text>
+  <line x1="630" y1="934" x2="660" y2="934" stroke="#275D9F" stroke-width="4"/>
+  <text x="670" y="940" class="small">股票持有／登记变化</text>
+  <line x1="900" y1="934" x2="930" y2="934" stroke="#6B7280" stroke-width="3" stroke-dasharray="6 4"/>
+  <text x="940" y="940" class="small">申报／服务关系</text>
 </svg>
