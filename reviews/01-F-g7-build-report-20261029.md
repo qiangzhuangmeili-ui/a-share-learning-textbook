@@ -36,19 +36,20 @@ PDF使用ReportLab Platypus和`STSong-Light`（UnicodeCIDFont）生成，执行�
 
 | 文件 | 页数 | 字节 | SHA-256 |
 |---|---:|---:|---|
-| `01-F-教材.pdf` | 5 | 17644 | `65e3c4a41cdb8737ac794bc661e4ebebb788b3b11b10a6bb7189dc0fe76a503f` |
-| `01-F-课后练习.pdf` | 2 | 7014 | `6fa732f43871886ec3679a5e12994dbbc7e6590c762ac415f551c97eaeab4aba` |
-| `01-F-自检卡.pdf` | 2 | 6809 | `6df8a3bb46d080aebc55b5b3e21e40fab5271fac3c42c634bba28c391fc7f59f` |
-| `01-F-完整学习材料.pdf` | 10 | 53508 | `e447f9debbd9557ff349d455d9f39d01dea9193635aceb714f8ac352cf0cca23` |
+| `01-F-教材.pdf` | 5 | 18568 | `753cde1f1bb1fbe8f396de3a002139724dda7b31dcdd9c0d559ff07644476a7f` |
+| `01-F-课后练习.pdf` | 2 | 6981 | `cdeae5aec6e8ab4a4682acfe75b845cbc790c42ba64f4d57ab5958cda0d83003` |
+| `01-F-自检卡.pdf` | 2 | 6743 | `d6bbe9b4bc303295ca1b996e53a0e185517aeced52456de1ac539ab919f4e6b1` |
+| `01-F-完整学习材料.pdf` | 10 | 29340 | `977fcf59e4e325943ad16fb9d16eb6a5ff0d1ea3fe58a57875b0625c5a5823f9` |
 
 - 已使用PDF文本提取检查四个PDF，确认教材、练习和自检卡内容可提取。
-- 答案隔离关键词扫描命中仅来自“本PDF不含答案或评分密钥”等明确免责声明；逐项检查命中上下文，没有发现答案、标准作答或评分rubric内容。
-- PDF中使用与原SVG语义一致的简化矢量重绘；HTML网页包使用原始SVG。
-- PDF二进制未上传到GitHub，遵循仓库既有01-D做法，作为本次会话附件提供；GitHub内的`pdf-build-manifest.json`记录页数、大小和SHA-256。
+- 答案隔离检查以答案/评分标题、内部字段和文本提取为依据；仅出现“学生版不含答案或评分密钥”等免责声明，不视为泄漏。四份PDF均未检出教师答案标题、`answer_ref`、`rubric_ref`或教师评分字段。
+- 首轮视觉复核发现列表符号字体缺字、二级市场箭头方向含混、参考资料URL过长且编号重置。已修正为ASCII列表符号、保留原始编号、可点击的官方链接标签，并校正初始登记及卖方到买方的箭头；教材PDF第1、3、4、5页已重新渲染检查。
+- 已启用ReportLab invariant模式；相同输入连续构建两次，四份PDF的SHA-256完全一致。教材PDF包含6个可点击的参考资料链接。
+- PDF二进制未上传到GitHub，遵循仓库既有01-D做法，作为本次会话附件提供；PDF构建清单记录输入Git blob SHA、页数、字节数及SHA-256。另生成6项PDF便捷ZIP并通过CRC测试；ZIP仅为会话附件，不提交到GitHub。
 
 ## 5. GitHub Actions与执行环境
 
-最新Actions运行 [#40874299326](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/actions/runs/40874299326) 以failure结束，当前Job返回`steps=null`；此前运行 [#40867763628](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/actions/runs/40867763628) 的Job显示`runner_id=0`、`runner_name=""`、`steps=[]`。这些记录不足以证明校验脚本实际执行，因此CI仍记为`CI-not-executed`，不宣称GitHub Actions通过。本次HTML/ZIP与PDF候选成品在受控工具环境中独立生成并进行静态/文本检查，构建脚本和哈希清单已提交。
+本轮构建前最近可核验的Actions运行 [#40874475210](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/actions/runs/40874475210) 以failure结束；此前运行 [#40867763628](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/actions/runs/40867763628) 的Job显示`runner_id=0`、`runner_name=""`、`steps=[]`。这些记录不足以证明校验脚本实际执行，因此CI仍记为`CI-not-executed`，不宣称GitHub Actions通过。本次HTML/网页ZIP与PDF候选成品在受控工具环境中独立生成并进行静态、文本和PDF渲染检查；PDF构建脚本与更新后的哈希清单一并提交。
 
 ## 6. 版权与发布范围
 

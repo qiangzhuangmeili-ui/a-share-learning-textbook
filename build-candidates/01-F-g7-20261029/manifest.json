@@ -50,36 +50,36 @@
     },
     "pdf": {
       "path": "scripts/build_01f_g7_pdf.py",
-      "git_blob_sha": "82685742ee22b06ad8e85d0c7b1247ef49c2613b"
+      "git_blob_sha": "2d218c581c275dfbc8e217561fe33d4bae0a2304"
     }
   },
   "pdf_outputs": [
     {
       "file": "01-F-教材.pdf",
-      "bytes": 17644,
-      "sha256": "65e3c4a41cdb8737ac794bc661e4ebebb788b3b11b10a6bb7189dc0fe76a503f",
+      "bytes": 18568,
+      "sha256": "753cde1f1bb1fbe8f396de3a002139724dda7b31dcdd9c0d559ff07644476a7f",
       "pages": 5
     },
     {
       "file": "01-F-课后练习.pdf",
-      "bytes": 7014,
-      "sha256": "6fa732f43871886ec3679a5e12994dbbc7e6590c762ac415f551c97eaeab4aba",
+      "bytes": 6981,
+      "sha256": "cdeae5aec6e8ab4a4682acfe75b845cbc790c42ba64f4d57ab5958cda0d83003",
       "pages": 2
     },
     {
       "file": "01-F-自检卡.pdf",
-      "bytes": 6809,
-      "sha256": "6df8a3bb46d080aebc55b5b3e21e40fab5271fac3c42c634bba28c391fc7f59f",
+      "bytes": 6743,
+      "sha256": "d6bbe9b4bc303295ca1b996e53a0e185517aeced52456de1ac539ab919f4e6b1",
       "pages": 2
     },
     {
       "file": "01-F-完整学习材料.pdf",
-      "bytes": 53508,
-      "sha256": "e447f9debbd9557ff349d455d9f39d01dea9193635aceb714f8ac352cf0cca23",
+      "bytes": 29340,
+      "sha256": "977fcf59e4e325943ad16fb9d16eb6a5ff0d1ea3fe58a57875b0625c5a5823f9",
       "pages": 10
     }
   ],
-  "pdf_manifest_git_blob_sha": "ef35fd135020977c393d04feec984a50578ec44d",
+  "pdf_manifest_git_blob_sha": "346c782e486a875bc79ee2eb4f94f4f83c6a9070",
   "readme_git_blob_sha": "f3eea2e747ffffd522fdb01d9f9700ded7aa82c9",
   "html_checks": {
     "lesson_anchors": true,
@@ -91,5 +91,20 @@
   },
   "github_actions": "Latest run #40874299326 completed with failure; its structure job returned steps=null. Earlier run #40867763628 returned runner_id=0, runner_name empty, steps empty. CI-not-executed; no script pass claimed.",
   "release_status": "candidate-not-released",
-  "answer_isolation": "No teacher answer key or scoring rubric included in student outputs."
+  "answer_isolation": "No teacher answer key or scoring rubric included in student outputs.",
+  "pdf_visual_qa": {
+    "unsupported_bullet_glyph_fixed": true,
+    "numbered_reference_labels_preserved": true,
+    "official_source_links_clickable": true,
+    "diagram_arrow_directions_corrected": true,
+    "rendered_pages_reviewed": [
+      1,
+      3,
+      4,
+      5
+    ],
+    "repeated_build_sha256_match": true,
+    "teacher_answer_key_detected": false,
+    "internal_answer_fields_detected": false
+  }
 }
