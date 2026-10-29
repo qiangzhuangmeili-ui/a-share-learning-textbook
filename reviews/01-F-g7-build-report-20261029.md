@@ -26,7 +26,7 @@
 
 - 已生成：学习包首页、教材HTML、课后练习HTML、六张自检卡HTML、原始SVG资产及离线网页ZIP。
 - 输出端检查：教材K/Q锚点存在；练习三个正式题号和迁移任务锚点存在；图示相对路径指向包内SVG；六张自检卡全部生成。
-- 学生显示层未暴露卡片ID、知识节点ID或来源ID；未发现教师答案、评分密钥或私有教师库内容。
+- 对自检卡HTML剥离style/script和标签后检查可见文本：未暴露卡片ID、知识节点ID或来源ID；未发现教师答案、评分密钥或私有教师库内容。教材锚点出现在链接目标属性中，属于正常导航，不作为可见泄漏。
 - ZIP包含5个条目：4个HTML页面与1个SVG资产；ZIP头和中央目录结束签名已检查，生成时计算每个条目的CRC32。
 - 本轮未执行浏览器真机、打印机或读屏器实测；结论限于源文件、生成HTML/ZIP结构与文本/链接/锚点静态检查。
 
@@ -49,7 +49,7 @@ PDF使用ReportLab Platypus和`STSong-Light`（UnicodeCIDFont）生成，执行�
 
 ## 5. GitHub Actions与执行环境
 
-本轮构建前最近可核验的Actions运行 [#40874475210](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/actions/runs/40874475210) 以failure结束；此前运行 [#40867763628](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/actions/runs/40867763628) 的Job显示`runner_id=0`、`runner_name=""`、`steps=[]`。这些记录不足以证明校验脚本实际执行，因此CI仍记为`CI-not-executed`，不宣称GitHub Actions通过。本次HTML/网页ZIP与PDF候选成品在受控工具环境中独立生成并进行静态、文本和PDF渲染检查；PDF构建脚本与更新后的哈希清单一并提交。
+候选构建代码提交 `f95742c53777c5765bb54f5c90c3a13640680385` 对应的 [Actions run #40879707033](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/actions/runs/40879707033) 以failure结束；Job API显示`runner_id=0`、`runner_name=""`、`steps=[]`，因此状态仍为`CI-not-executed`，不能把failure归因于校验脚本。为避免跳过该门禁，已在受控本地Python环境中运行与GitHub主分支blob完全一致的` scripts/validate_curriculum.py`及图谱CSV输入，实际输出为`OK: 21 nodes; 35 typed edges; prerequisite graph acyclic`。这属于本地验证通过，不是GitHub Actions通过。本次HTML/网页ZIP与PDF候选成品另行完成静态、文本和PDF渲染检查。
 
 ## 6. 版权与发布范围
 
@@ -60,4 +60,4 @@ PDF使用ReportLab Platypus和`STSong-Light`（UnicodeCIDFont）生成，执行�
 
 ## 7. 结论
 
-**G7构建候选版已生成，静态构建验收通过；G7最终发布尚未通过。** 候选版包含HTML与离线网页ZIP；四份PDF已生成并检查，PDF二进制作为本次会话附件提供。
+**G7构建候选版已生成；网页/ZIP静态检查与本地课程图谱验证通过，四份PDF已构建并通过结构、文本、答案隔离及渲染复核。GitHub Actions仍为`CI-not-executed`（无runner/steps），G7最终发布尚未通过。** 候选版包含HTML与离线网页ZIP；四份PDF及PDF便捷ZIP作为本次会话附件提供。

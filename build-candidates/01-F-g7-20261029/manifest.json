@@ -87,9 +87,15 @@
     "svg_asset_path": true,
     "self_check_cards": 6,
     "teacher_key_leak": false,
-    "internal_ids_visible": false
+    "internal_ids_visible": false,
+    "visible_text_scan": {
+      "method": "Strip style/script blocks and HTML tags; check rendered text, not href attributes or anchor targets.",
+      "internal_ids_visible": false,
+      "teacher_key_leak": false,
+      "disclaimer_present": true
+    }
   },
-  "github_actions": "Latest run #40874299326 completed with failure; its structure job returned steps=null. Earlier run #40867763628 returned runner_id=0, runner_name empty, steps empty. CI-not-executed; no script pass claimed.",
+  "github_actions": "Run #40879707033 for candidate commit f95742c53777c5765bb54f5c90c3a13640680385 completed with failure; job runner_id=0, runner_name empty, steps=[]; CI-not-executed, no validator-script result inferred from Actions.",
   "release_status": "candidate-not-released",
   "answer_isolation": "No teacher answer key or scoring rubric included in student outputs.",
   "pdf_visual_qa": {
@@ -106,5 +112,14 @@
     "repeated_build_sha256_match": true,
     "teacher_answer_key_detected": false,
     "internal_answer_fields_detected": false
+  },
+  "local_validation": {
+    "script": "scripts/validate_curriculum.py",
+    "script_git_blob_sha": "f2ee9f11a7fe4f6c5222b346b2eaad8a8f4252bd",
+    "nodes_git_blob_sha": "ef484b9e63c20ba872b70686226ec64d7a78cdb2",
+    "edges_git_blob_sha": "6fdaab5bf4bffa77b0e42ed8049464a8a75f5832",
+    "execution_environment": "controlled local Python 3.13 environment",
+    "stdout": "OK: 21 nodes; 35 typed edges; prerequisite graph acyclic",
+    "status": "passed-locally; GitHub Actions remains not executed"
   }
 }
