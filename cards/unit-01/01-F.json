@@ -20,8 +20,7 @@
       "feedback_strategy": "按角色识别、证券来源和筹资关系分别检查；若有遗漏，返回教材“一级市场：发行新证券”段落后重答。",
       "retry_link": "lessons/unit-01/01-F.md#K-01-F-01",
       "source_ids": [
-        "SRC-SZSE-04",
-        "SRC-SZSE-03"
+        "SRC-CSRC-06"
       ],
       "rubric_ref": null
     },
@@ -39,8 +38,9 @@
       "feedback_strategy": "检查是否分别解释两个概念、是否使用了具体例子；若范围关系表述含糊，返回教材定义段落后重答。",
       "retry_link": "lessons/unit-01/01-F.md#K-01-F-01",
       "source_ids": [
-        "SRC-SZSE-04",
-        "SRC-SZSE-03"
+        "SRC-CSRC-06",
+        "SRC-SZSE-07",
+        "SRC-SSE-02"
       ],
       "rubric_ref": null
     },
@@ -58,8 +58,10 @@
       "feedback_strategy": "分别检查买方、卖方、交易对象和价款关系；若把卖方与发行人混为一谈，返回教材“二级市场：交易已发行证券”段落。",
       "retry_link": "lessons/unit-01/01-F.md#K-01-F-02",
       "source_ids": [
-        "SRC-SZSE-04",
-        "SRC-SZSE-03"
+        "SRC-CSRC-06",
+        "SRC-CSRC-08",
+        "SRC-SZSE-08",
+        "SRC-SSE-05"
       ],
       "rubric_ref": null
     },
@@ -77,8 +79,9 @@
       "feedback_strategy": "分别检查报价判断、后续成交因素、成交价定义和估值定义；返回教材“二级市场的成交价怎样形成？”段落补足遗漏。",
       "retry_link": "lessons/unit-01/01-F.md#K-01-F-02",
       "source_ids": [
-        "SRC-SZSE-04",
-        "SRC-SZSE-03"
+        "SRC-CSRC-06",
+        "SRC-SZSE-08",
+        "SRC-SSE-05"
       ],
       "rubric_ref": null
     },
@@ -96,8 +99,13 @@
       "feedback_strategy": "逐项检查线条类型、关系对象、标签和范围说明；如出现未经核实的账户级划款路径，先删除该路径再复画。",
       "retry_link": "lessons/unit-01/01-F.md#K-01-F-03",
       "source_ids": [
-        "SRC-SZSE-04",
-        "SRC-SZSE-03"
+        "SRC-CSRC-06",
+        "SRC-SZSE-07",
+        "SRC-SSE-02",
+        "SRC-CSDC-02",
+        "SRC-CSRC-08",
+        "SRC-SZSE-08",
+        "SRC-SSE-05"
       ],
       "rubric_ref": null
     },
@@ -119,8 +127,13 @@
       "feedback_strategy": "完成后按三个知识节点逐项自查；如果只复述定义、未能在新人物情境中画出并解释关系，应回到对应节点重做。",
       "retry_link": "lessons/unit-01/01-F.md#K-01-F-03",
       "source_ids": [
-        "SRC-SZSE-04",
-        "SRC-SZSE-03"
+        "SRC-CSRC-06",
+        "SRC-SZSE-07",
+        "SRC-SSE-02",
+        "SRC-CSDC-02",
+        "SRC-CSRC-08",
+        "SRC-SZSE-08",
+        "SRC-SSE-05"
       ],
       "rubric_ref": null
     }
