@@ -39,7 +39,7 @@ PDF使用ReportLab Platypus和`STSong-Light`（UnicodeCIDFont）生成，执行�
 | `01-F-教材.pdf` | 5 | 17644 | `65e3c4a41cdb8737ac794bc661e4ebebb788b3b11b10a6bb7189dc0fe76a503f` |
 | `01-F-课后练习.pdf` | 2 | 7014 | `6fa732f43871886ec3679a5e12994dbbc7e6590c762ac415f551c97eaeab4aba` |
 | `01-F-自检卡.pdf` | 2 | 6809 | `6df8a3bb46d080aebc55b5b3e21e40fab5271fac3c42c634bba28c391fc7f59f` |
-| `01-F-完整学习材料.pdf` | 10 | 28547 | `8a0178672e9dd82bbe44b69b2283b77071516796686a564576e86848637c89a6` |
+| `01-F-完整学习材料.pdf` | 10 | 53508 | `e447f9debbd9557ff349d455d9f39d01dea9193635aceb714f8ac352cf0cca23` |
 
 - 已使用PDF文本提取检查四个PDF，确认教材、练习和自检卡内容可提取。
 - 答案隔离关键词扫描命中仅来自“本PDF不含答案或评分密钥”等明确免责声明；逐项检查命中上下文，没有发现答案、标准作答或评分rubric内容。
