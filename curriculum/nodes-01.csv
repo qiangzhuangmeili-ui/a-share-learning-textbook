@@ -14,9 +14,9 @@ K-01-D-03,01-D,风险收益与流动性,concept,对给定资产比较风险来�
 K-01-E-01,01-E,发行人、投资者与中介,concept,识别发行人、投资者、券商、银行等基本市场主体,15,金融机构关系图,lessons/unit-01/01-E.md#node-K-01-E-01,Q-01-E-01,SRC-SSE-01;SRC-SZSE-01;SRC-CSDC-01,planned
 K-01-E-02,01-E,交易所与监管机构,concept,区分交易所组织交易与监管机构行政监管的职责,15,金融机构关系图,lessons/unit-01/01-E.md#node-K-01-E-02,Q-01-E-02,SRC-SSE-01;SRC-SZSE-01;SRC-CSDC-01,planned
 K-01-E-03,01-E,登记清算及交收,concept,区分证券交易撮合、登记、清算与交收,15,金融机构关系图,lessons/unit-01/01-E.md#node-K-01-E-03,Q-01-E-03,SRC-SSE-01;SRC-SZSE-01;SRC-CSDC-01,planned
-K-01-F-01,01-F,证券发行及IPO,concept,描述公司首次公开发行证券的筹资过程,15,IPO和二级市场资金流图,lessons/unit-01/01-F.md#node-K-01-F-01,Q-01-F-01,SRC-SZSE-04;SRC-SZSE-03,planned
-K-01-F-02,01-F,证券流通与投资者交易,concept,描述已发行证券在投资者之间交易及价格形成,15,IPO和二级市场资金流图,lessons/unit-01/01-F.md#node-K-01-F-02,Q-01-F-02,SRC-SZSE-04;SRC-SZSE-03,planned
-K-01-F-03,01-F,两类市场的资金及权利流,concept,标注一级和二级市场中资金流与证券权利流,15,IPO和二级市场资金流图,lessons/unit-01/01-F.md#node-K-01-F-03,Q-01-F-03,SRC-SZSE-04;SRC-SZSE-03,planned
+K-01-F-01,01-F,证券发行及IPO,concept,描述公司首次公开发行证券的筹资过程,15,IPO和二级市场资金流图,lessons/unit-01/01-F.md#K-01-F-01,Q-01-F-01,SRC-CSRC-06;SRC-SZSE-07;SRC-SSE-02,planned
+K-01-F-02,01-F,证券流通与投资者交易,concept,描述已发行证券在投资者之间交易及价格形成,15,IPO和二级市场资金流图,lessons/unit-01/01-F.md#K-01-F-02,Q-01-F-02,SRC-CSRC-06;SRC-CSRC-08;SRC-SZSE-08;SRC-SSE-05,planned
+K-01-F-03,01-F,两类市场的资金及权利流,concept,标注一级和二级市场中资金流与证券权利流,15,IPO和二级市场资金流图,lessons/unit-01/01-F.md#K-01-F-03,Q-01-F-03,SRC-CSRC-06;SRC-SZSE-07;SRC-SSE-02;SRC-CSDC-02;SRC-CSRC-08;SRC-SZSE-08;SRC-SSE-05,planned
 K-01-G-01,01-G,资金、证券、参与者的综合图示,integration,综合绘制资金、证券与机构职责网络并说明连接类型,15,金融市场结构图及答卷,lessons/unit-01/01-G.md#node-K-01-G-01,Q-01-G-01,SRC-IMF-02;SRC-SZSE-02;SRC-SZSE-04,planned
 K-01-G-02,01-G,股票债券与融资情景分析,integration,在新情境中比较股债与融资路径并阐明风险,15,金融市场结构图及答卷,lessons/unit-01/01-G.md#node-K-01-G-02,Q-01-G-02,SRC-IMF-02;SRC-SZSE-02;SRC-SZSE-04,planned
 K-01-G-03,01-G,独立作业与100分验收,checkpoint,独立提交结构图和综合案例并达到单元验收标准,30,金融市场结构图及答卷,lessons/unit-01/01-G.md#node-K-01-G-03,Q-01-G-03,SRC-IMF-02;SRC-SZSE-02;SRC-SZSE-04,planned

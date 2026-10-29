@@ -1,0 +1,141 @@
+{
+  "status": "draft",
+  "lesson_id": "01-F",
+  "title": "一级市场与二级市场：学生自检卡",
+  "audience": "student",
+  "version": "0.1.0",
+  "answer_key_status": "not_embedded",
+  "cards": [
+    {
+      "card_id": "CARD-01-F-01",
+      "node_id": "K-01-F-01",
+      "kind": "recall",
+      "difficulty": 1,
+      "front": "不看教材，用自己的话说明一级市场的基本含义。再读下面的情境：华远机械股份有限公司按适用程序发行新股，陈女士认购其中一部分。请指出情境中的发行人、认购投资者和新发行证券，并说明发行活动与公司筹资的关系。",
+      "hint": "先写出市场活动的基本定义，再逐一识别情境中的公司、投资者和证券。",
+      "answer_ref": null,
+      "response_format": "short_text",
+      "estimated_minutes": 4,
+      "scoring_method": "teacher_assessed",
+      "feedback_strategy": "按角色识别、证券来源和筹资关系分别检查；若有遗漏，返回教材“一级市场：发行新证券”段落后重答。",
+      "retry_link": "lessons/unit-01/01-F.md#K-01-F-01",
+      "source_ids": [
+        "SRC-CSRC-06"
+      ],
+      "rubric_ref": null
+    },
+    {
+      "card_id": "CARD-01-F-02",
+      "node_id": "K-01-F-01",
+      "kind": "compare",
+      "difficulty": 2,
+      "front": "IPO 与一级市场分别指什么？请比较两者的范围，并举出一种上市公司在上市后发行新股的情形。",
+      "hint": "先分别写出两个概念的含义，再判断它们覆盖的活动范围是否完全相同。",
+      "answer_ref": null,
+      "response_format": "short_text",
+      "estimated_minutes": 3,
+      "scoring_method": "teacher_assessed",
+      "feedback_strategy": "检查是否分别解释两个概念、是否使用了具体例子；若范围关系表述含糊，返回教材定义段落后重答。",
+      "retry_link": "lessons/unit-01/01-F.md#K-01-F-01",
+      "source_ids": [
+        "SRC-CSRC-06",
+        "SRC-SZSE-07",
+        "SRC-SSE-02"
+      ],
+      "rubric_ref": null
+    },
+    {
+      "card_id": "CARD-01-F-03",
+      "node_id": "K-01-F-02",
+      "kind": "apply",
+      "difficulty": 1,
+      "front": "投资者林女士把自己持有的一部分已发行股票卖给赵先生。请识别买方、卖方和交易对象，并说明这笔交易中谁支付交易价款、谁取得卖出所得。",
+      "hint": "先确认交易发生前股票由谁持有，再分别梳理买卖双方的行为。",
+      "answer_ref": null,
+      "response_format": "short_text",
+      "estimated_minutes": 3,
+      "scoring_method": "teacher_assessed",
+      "feedback_strategy": "分别检查买方、卖方、交易对象和价款关系；若把卖方与发行人混为一谈，返回教材“二级市场：交易已发行证券”段落。",
+      "retry_link": "lessons/unit-01/01-F.md#K-01-F-02",
+      "source_ids": [
+        "SRC-CSRC-06",
+        "SRC-CSRC-08",
+        "SRC-SZSE-08",
+        "SRC-SSE-05"
+      ],
+      "rubric_ref": null
+    },
+    {
+      "card_id": "CARD-01-F-04",
+      "node_id": "K-01-F-02",
+      "kind": "apply",
+      "difficulty": 2,
+      "front": "某只股票的买方最高出价为10.00元，卖方最低要价为10.20元。仅凭这两项报价，能否判断交易已经成交？请说明理由，并解释后续成交情况与哪些因素有关。最后，用自己的话说明成交价和估值有什么区别。",
+      "hint": "先比较两项报价，再考虑新的交易申报和适用的撮合规则；回答估值问题时，说明它是如何形成的判断。",
+      "answer_ref": null,
+      "response_format": "short_text",
+      "estimated_minutes": 5,
+      "scoring_method": "teacher_assessed",
+      "feedback_strategy": "分别检查报价判断、后续成交因素、成交价定义和估值定义；返回教材“二级市场的成交价怎样形成？”段落补足遗漏。",
+      "retry_link": "lessons/unit-01/01-F.md#K-01-F-02",
+      "source_ids": [
+        "SRC-CSRC-06",
+        "SRC-SZSE-08",
+        "SRC-SSE-05"
+      ],
+      "rubric_ref": null
+    },
+    {
+      "card_id": "CARD-01-F-05",
+      "node_id": "K-01-F-03",
+      "kind": "connect",
+      "difficulty": 2,
+      "front": "画出“典型新股发行”和“普通二级市场交易”的双栏示意图。分别标出资金关系、股票持有或登记变化，以及申报/服务关系。每条线都要注明方向（如适用）、关系对象和含义，并在图下写明图示的适用范围。",
+      "hint": "先分栏列出参与者与交易对象，再分别处理资金、股票登记和服务/申报信息；不要只靠颜色区分线条。",
+      "answer_ref": null,
+      "response_format": "diagram_and_short_explanation",
+      "estimated_minutes": 7,
+      "scoring_method": "teacher_assessed",
+      "feedback_strategy": "逐项检查线条类型、关系对象、标签和范围说明；如出现未经核实的账户级划款路径，先删除该路径再复画。",
+      "retry_link": "lessons/unit-01/01-F.md#K-01-F-03",
+      "source_ids": [
+        "SRC-CSRC-06",
+        "SRC-SZSE-07",
+        "SRC-SSE-02",
+        "SRC-CSDC-02",
+        "SRC-CSRC-08",
+        "SRC-SZSE-08",
+        "SRC-SSE-05"
+      ],
+      "rubric_ref": null
+    },
+    {
+      "card_id": "CARD-01-F-06",
+      "node_id": "K-01-F-03",
+      "related_node_ids": [
+        "K-01-F-01",
+        "K-01-F-02"
+      ],
+      "kind": "connect",
+      "difficulty": 3,
+      "front": "独立迁移：远峰材料股份有限公司按适用程序发行新股，林女士认购其中一部分。此后，公司股票上市交易，周先生将自己已持有的一部分股票卖给吴先生，交易按适用的普通竞价安排进行。请分别判断两项活动所属的市场环节，说明各自的资金关系和股票登记变化，并画出标注清楚的双栏图。最后说明成交价与买卖申报及适用交易安排的关系，以及图示未覆盖的操作细节。",
+      "hint": "先把两项活动拆开处理，再逐一检查参与者、证券来源、资金关系、登记变化和适用范围。",
+      "answer_ref": null,
+      "response_format": "scenario_analysis_and_diagram",
+      "estimated_minutes": 10,
+      "scoring_method": "teacher_assessed",
+      "feedback_strategy": "完成后按三个知识节点逐项自查；如果只复述定义、未能在新人物情境中画出并解释关系，应回到对应节点重做。",
+      "retry_link": "lessons/unit-01/01-F.md#K-01-F-03",
+      "source_ids": [
+        "SRC-CSRC-06",
+        "SRC-SZSE-07",
+        "SRC-SSE-02",
+        "SRC-CSDC-02",
+        "SRC-CSRC-08",
+        "SRC-SZSE-08",
+        "SRC-SSE-05"
+      ],
+      "rubric_ref": null
+    }
+  ]
+}
