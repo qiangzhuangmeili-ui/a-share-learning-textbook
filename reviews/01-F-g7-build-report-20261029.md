@@ -48,7 +48,7 @@ PDF使用ReportLab Platypus和`STSong-Light`（UnicodeCIDFont）生成，执行�
 
 ## 5. GitHub Actions与执行环境
 
-最近Actions运行 [#40868512964](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/actions/runs/40868512964) 的Job返回`runner_id=0`、`runner_name=""`、`steps=[]`，仍不能宣称CI通过。本次使用受控工具环境执行可复核的构建流程，并提交构建脚本、输出清单和日志摘要；CI状态仍记录为`CI-not-executed`。
+最新Actions运行 [#40874299326](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/actions/runs/40874299326) 以failure结束，当前Job返回`steps=null`；此前运行 [#40867763628](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/actions/runs/40867763628) 的Job显示`runner_id=0`、`runner_name=""`、`steps=[]`。这些记录不足以证明校验脚本实际执行，因此CI仍记为`CI-not-executed`，不宣称GitHub Actions通过。本次HTML/ZIP与PDF候选成品在受控工具环境中独立生成并进行静态/文本检查，构建脚本和哈希清单已提交。
 
 ## 6. 版权与发布范围
 
