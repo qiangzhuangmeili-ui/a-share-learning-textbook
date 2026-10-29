@@ -4,7 +4,7 @@
 - 分支：`lesson/01-F`
 - 关联PR：[#72](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/72)
 - 审计范围：`sources/01-F-g1.md`、`sources/sources.csv`、`reviews/01-F-g1-claim-source-map.md`
-- **状态：本工作稿是当前编辑上下文完成的二轮质量自查，不是独立外部审查，也不代表G1-pass或G2核证通过。**
+- **说明：本工作稿是当前编辑上下文完成的二轮质量自查，不是独立外部审查；G1门禁已由独立审查评论另行判为G1-pass with explicit exclusions；本文件不代表G2核证通过。**
 
 ## 1. 来源索引结构检查
 
