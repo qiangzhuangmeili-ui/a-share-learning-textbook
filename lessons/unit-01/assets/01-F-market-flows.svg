@@ -41,8 +41,8 @@
   <text x="350" y="205" text-anchor="middle" class="label" fill="#287A52">经济关系示意</text>
 
   <rect x="200" y="282" width="310" height="58" rx="10" class="soft"/>
-  <text x="355" y="306" text-anchor="middle" class="body">发行、承销等相关环节</text>
-  <text x="355" y="328" text-anchor="middle" class="small">按适用业务规则办理</text>
+  <text x="355" y="306" text-anchor="middle" class="body">发行与承销环节</text>
+  <text x="355" y="328" text-anchor="middle" class="small">依照业务规则办理</text>
 
   <rect x="50" y="352" width="600" height="48" rx="10" fill="#EAF4EE" stroke="#B8D8C4"/>
   <text x="350" y="382" text-anchor="middle" class="small">绿色线概括认购资金与公司筹资的关系；具体划转按发行和结算安排办理</text>
@@ -58,7 +58,7 @@
 
   <rect x="480" y="462" width="170" height="92" rx="12" class="box"/>
   <text x="565" y="496" text-anchor="middle" class="body">相应持有人</text>
-  <text x="565" y="523" text-anchor="middle" class="small">登记新发行股票</text>
+  <text x="565" y="523" text-anchor="middle" class="small">登记至持有人名下</text>
 
   <path d="M225 507 L259 507" class="service"/>
   <text x="242" y="490" text-anchor="middle" class="label" fill="#6B7280">申报</text>
@@ -67,8 +67,8 @@
 
   <rect x="50" y="588" width="600" height="86" rx="12" fill="#F3F6FA" stroke="#D0D7E0"/>
   <text x="72" y="617" class="body" font-weight="700">注意</text>
-  <text x="72" y="644" class="small">发行筹资与股票初始登记相互关联，但不是同一个环节。</text>
-  <text x="72" y="665" class="small">初始登记本身不能证明募集资金已经到账。</text>
+  <text x="72" y="644" class="small">发行筹资和股票初始登记分别涉及资金募集与持有人记录。</text>
+  <text x="72" y="665" class="small">募集资金到账情况需根据发行和结算安排确认。</text>
 
   <!-- Secondary market: non-directional economic relationship -->
   <rect x="740" y="180" width="180" height="84" rx="12" class="box"/>
@@ -85,7 +85,7 @@
 
   <rect x="740" y="282" width="600" height="64" rx="10" fill="#EAF4EE" stroke="#B8D8C4"/>
   <text x="1040" y="308" text-anchor="middle" class="body">买方支付价款；卖方取得卖出所得</text>
-  <text x="1040" y="331" text-anchor="middle" class="small">不表示买方个人账户直接向卖方个人账户逐笔划款</text>
+  <text x="1040" y="331" text-anchor="middle" class="small">资金交收按适用的交易与结算规则办理</text>
 
   <text x="1040" y="405" text-anchor="middle" class="subtitle">已发行股票的转让与过户登记</text>
   <rect x="740" y="430" width="180" height="92" rx="12" class="box"/>
@@ -97,23 +97,23 @@
   <text x="1040" y="492" text-anchor="middle" class="small">按适用规则办理</text>
 
   <rect x="1160" y="430" width="180" height="92" rx="12" class="box"/>
-  <text x="1250" y="466" text-anchor="middle" class="body">买方对应的</text>
+  <text x="1250" y="466" text-anchor="middle" class="body">买方的</text>
   <text x="1250" y="492" text-anchor="middle" class="small">持有人登记</text>
 
   <path d="M920 476 L944 476" class="rights"/>
   <path d="M1130 476 L1154 476" class="rights"/>
-  <text x="1040" y="550" text-anchor="middle" class="label" fill="#275D9F">集中交易后的过户登记与交收结果相衔接</text>
+  <text x="1040" y="550" text-anchor="middle" class="label" fill="#275D9F">集中交易后的过户登记按规则与交收结果衔接</text>
 
   <rect x="740" y="588" width="600" height="86" rx="12" fill="#F3F6FA" stroke="#D0D7E0"/>
   <text x="760" y="617" class="body" font-weight="700">注意</text>
-  <text x="760" y="644" class="small">普通投资者之间的交易，通常不是发行人的新增发行融资。</text>
-  <text x="760" y="665" class="small">图示不展开账户路径、费用或具体交收时点。</text>
+  <text x="760" y="644" class="small">投资者之间的交易价款由卖方取得，公司通常不会因此获得新股发行资金。</text>
+  <text x="760" y="665" class="small">具体账户路径、费用和交收时点按相关规则确定。</text>
 
-  <text x="700" y="906" text-anchor="middle" class="body">典型情形的概念示意，不覆盖所有证券品种、交易方式和结算安排。</text>
+  <text x="700" y="906" text-anchor="middle" class="body">图示展示典型股票发行与普通交易情形；具体流程以适用规则和结算安排为准。</text>
   <line x1="340" y1="934" x2="370" y2="934" stroke="#287A52" stroke-width="4"/>
   <text x="380" y="940" class="small">资金关系（经济关系示意）</text>
   <line x1="630" y1="934" x2="660" y2="934" stroke="#275D9F" stroke-width="4"/>
-  <text x="670" y="940" class="small">股票持有／登记变化</text>
+  <text x="670" y="940" class="small">股票持有人登记变化</text>
   <line x1="900" y1="934" x2="930" y2="934" stroke="#6B7280" stroke-width="3" stroke-dasharray="6 4"/>
-  <text x="940" y="940" class="small">申报／服务关系</text>
+  <text x="940" y="940" class="small">登记申报或服务关系</text>
 </svg>
