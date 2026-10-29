@@ -1,6 +1,6 @@
 # 01-F G1独立来源审查任务单（供另一个独立上下文使用）
 
-> **状态更新（2026-10-29）：** 本任务单已完成其组织独立审查的用途。独立AI审查意见已提交至[PR #72评论](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/72#issuecomment-6488379796)，原提交判定为G1-not-pass，阻断为M1/M2。当前下一步不是重复整篇审查，而是由审查者仅复核修正diff。请以最新的`reviews/01-F-g1-source-audit.md`和`reviews/01-F-g1-check.md`为当前状态记录；本任务单保留为历史审查范围与方法说明。
+> **状态更新（2026-10-29）：** 本任务单已完成组织G1独立审查的用途。初审意见见[PR #72评论](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/72#issuecomment-6488379796)，修正diff复审结论为`G1-pass with explicit exclusions`，见[PR #72评论](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/72#issuecomment-6489070684)。当前阶段已进入G2，逐项核证见`reviews/01-F-g2-claim-verification.md`。本任务单保留为历史审查范围与方法说明，不再是当前待办。
 
 - 建立日期：2026-10-29
 - 仓库：`qiangzhuangmeili-ui/a-share-learning-textbook`
