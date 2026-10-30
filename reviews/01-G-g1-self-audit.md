@@ -135,3 +135,9 @@
 - **PR文件数量**：PR #75为Open/Draft、未合并；GitHub文件列表为10个文件（4个G0文件、6个G1文件）。本轮只修改既有文件，没有新增PR文件。
 - **Actions状态**：run `41066935502`对应上述HEAD，workflow为`Validate curriculum graph`，状态`completed / failure`；`structure` job ID为`124100686753`，steps接口返回空数组。没有证据表明图谱校验步骤实际执行；状态继续记为`CI-not-executed / validation inconclusive`，不能写成图谱校验失败，也不能宣称CI通过。
 - **门禁状态**：本轮只完成作者侧小范围清理与记录更新。G1-Pass仍须独立审查者/项目负责人明确签署后才生效；G2尚未启动。
+### 审计元数据更新（2026-10-30）
+
+- **最新分支HEAD（本次自检记录更新前）**：`ef6561d575862e32e1fc456ba86314be764fa594`。该提交仅刷新本自检记录和G1交接记录；最后一次节点/课程映射内容变更仍为`045bbb78be9b7f7faf5d1e4e9f8c43b84cccba64`。
+- **PR #75文件数量**：GitHub changed-files接口返回10个文件；PR保持Open/Draft、未合并，base为`main@918bb884e7c9cb8fc3e60e05df87f7945018f0e0`。
+- **最新HEAD对应Actions**：run `41067220902`对应HEAD `ef6561d575862e32e1fc456ba86314be764fa594`，状态`completed / failure`；`structure` job ID `124101680479`的steps接口返回空数组。没有证据表明验证步骤实际执行，故仍为`CI-not-executed / validation inconclusive`；不把workflow failure解释为图谱校验失败。
+- **门禁**：作者侧三节点来源清理和记录同步已完成；G1-Pass仍待独立签署，G2尚未启动。
