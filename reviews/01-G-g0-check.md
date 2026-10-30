@@ -110,3 +110,11 @@ G0已签收，G1资料研究员已启动。G1首批交付包括：
 3. G1交接记录：列明哪些资料仅作一般金融概念参考，哪些适用于中国A股，哪些仍未验证。
 
 G1不等于G2；没有精确claim→source映射的主张不得进入学生教材。
+
+
+## 8. 2026-10-30 main同步与自动化检查复核
+
+- G0原始审查时的main基线为`6984dbd011cf6796c3cb221844bea21254583dba`。main后续更新至`918bb884e7c9cb8fc3e60e05df87f7945018f0e0`；已通过两父合并提交`5412e0082c97d81818d050b67f781a59079e310b`同步进`lesson/01-G`。
+- GitHub compare确认当前`main`是`lesson/01-G`的祖先，分支behind=0；本次同步未发现双方修改同一路径文件的冲突，未使用force push。PR #75仍为Open/Draft，尚未合并到main。
+- 同步前后课程图谱文件SHA保持不变：`curriculum/nodes-01.csv@ef484b9e63c20ba872b70686226ec64d7a78cdb2`、`curriculum/edges-01.csv@6fdaab5bf4bffa77b0e42ed8049464a8a75f5832`。因此原结构预检结果仍适用：21个节点、35条关系、30条requires；本次main同步未改变01-G稳定节点或先修关系。
+- Actions run `41042581261`（同步前HEAD）失败；其`structure` job显示`runner_id=0`且steps为空。同步后run `41046398762`也以failure结束；`structure` job steps为空，日志接口返回BlobNotFound。当前没有证据表明图谱验证步骤实际执行，故状态应记为`CI-not-executed / validation inconclusive`；不能将其写成课程图谱校验失败，也不能宣称CI通过。
