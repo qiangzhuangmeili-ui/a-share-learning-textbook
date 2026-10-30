@@ -35,3 +35,8 @@
 - 项目负责人确认G1-Pass with explicit exclusions；签收记录：reviews/01-G-g1-signoff.md。
 - G2第一批文件：sources/claim-ledgers/01-G.csv、reviews/01-G-g2-claim-verification.md、reviews/01-G-g2-self-audit.md、reviews/01-G-g2-handoff.md。
 - 第一批仅核证既有G1来源；不增加sources/sources.csv记录。当前G2为进行中，不得宣称G2-pass；G3不得提前启动。
+
+
+## 当前状态补充（2026-10-30）
+
+项目负责人已签署G1-Pass with explicit exclusions，签收记录见reviews/01-G-g1-signoff.md。G2第一批已启动，当前为G2-in-progress，尚未G2-pass；具体交付见sources/claim-ledgers/01-G.csv和reviews/01-G-g2-claim-verification.md。早期段落中的“等待G1复审”是历史状态快照，以签收记录和本补充为准。
