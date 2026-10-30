@@ -14,9 +14,9 @@
 
 | 优先级 | 课程/项目 | 远端核查状态（2026-10-30） | 后续动作 |
 |---|---|---|---|
-| P0 | 01-E | 主PR [#69](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/69) Open/Draft/未合并；G7记录仍有PDF视觉抽查、ZIP独立解压、官方外链核验待办；学生正文不在当前main | 核对PR最新G6独立审稿记录及冻结内容SHA；完成G7剩余检查；负责人另行确认采纳和发行范围 |
-| P0 | 01-F | 主PR [#72](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/72) 已合并main；G6定向复审94/100、Critical=0、Major=0、Minor=1；G3正式签收仍待确认；G7候选PR [#73](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/73) Open/Draft | 负责人核对G3签收及Minor取舍；审查候选HTML/PDF/ZIP；CI当前记为CI-not-executed；来源许可未确定项在任何再分发前处理 |
-| P1 | 01-D | G7候选主PR [#67](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/67) Open/Draft | 核实PDF实际文件、阅读器逐页检查、链接、来源授权和发布清单；不因G6通过而自动发行 |
+| P0 | 01-E | 原始编纂PR [#69](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/69) 仍为Open/Draft；但Private学生学习版v1.0.0已于2026-10-30批准并归档至`finished-lessons/01-E/`。G6为90/100、Critical=0、Major=0；8/8官方链接已核验，ZIP 13项CRC32检查通过；13页PDF结构检查通过，但最终阅读器视觉抽查待完成，HTML为主要阅读版 | 保留原始编纂PR状态与学生版发行状态的区分；补做PDF视觉抽查和真实设备测试；任何公开再分发前另行处理来源许可，不把未完成的可选PDF视觉检查误写成学生版未发行 |
+| P0 | 01-F | 主PR [#72](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/72) 与归档PR [#73](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/73) 均已合并main；Private学生学习版v1.0.0已归档至`finished-lessons/01-F/`。G6为94/100、Critical=0、Major=0、Minor=1；manifest记录负责人已批准Private发行，但未找到单独G3签收评论 | 保留“PR合并、G3单独签收、Private发行批准”三个状态的区别；核对Minor取舍与G3签收记录是否需要补档；来源许可未确定项在任何公开再分发前处理；CI仍为CI-not-executed |
+| P1 | 01-D | 原始编纂PR [#67](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/67) 仍为Open/Draft；Private学生学习版v1.0.0已批准并归档至`finished-lessons/01-D/`。G6为95/100、Critical=0、Major=0；HTML及离线ZIP已归档，17页PDF未上传GitHub，保留在原始构建会话 | 保持仓库Private；如需再次分发PDF，从原始构建会话取件并核对SHA；真实设备测试和来源授权仍需单独记录；不把原始PR Draft误写成学生版未发行 |
 | P1 | 01-B | G7候选PR [#61](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/61) Open/Draft；PR描述明确PDF尚未实际生成 | 在授权环境执行可复现构建与安全检查，记录实际SHA和日志；不宣称CI通过 |
 | P1 | 01-C | 原源码PR [#65](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/65) Open/Draft；PR记录称获批准的Private学生版已单独发行并归档 | 保持编纂库Private；不得把历史PR或原Git历史直接公开；如需处理历史PR，先核对依赖与答案安全 |
 | P1 | 第一阶段课程架构 | 架构PR [#71](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/71) Open/Draft | 独立审阅01—10课程边界、课时口径、前置关系及09单元REITs范围；不得把架构提案当成各课已核验教材 |
@@ -29,7 +29,7 @@
 
 | 顺序 | 课程 | 当前状态 | 下一步 |
 |---|---|---|---|
-| 1 | 01-G《知识整合与综合验收》 | Issue [#74](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/74) 已建立；分支`lesson/01-G`；主PR [#75](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/75) Open/Draft；G0-pass已于2026-10-30签收；G1来源研究候选稿已提交，等待独立审查 | G1来源研究候选稿已提交，先完成独立审查；G1通过后进入G2，围绕综合图示、融资路径、股债风险和参与者关系建立原子主张台账；明确引用01-E Draft与01-F main的版本边界 |
+| 1 | 01-G《知识整合与综合验收》 | Issue [#74](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/74) 已建立；分支`lesson/01-G`；主PR [#75](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/75) Open/Draft；G0-pass已于2026-10-30签收；G1来源研究候选稿已提交，等待独立审查 | G1来源研究候选稿已提交，先完成独立审查；G1通过后进入G2，围绕综合图示、融资路径、股债风险和参与者关系建立原子主张台账；明确引用01-D/01-E/01-F已归档Private学生版的manifest与冻结文件SHA；区分01-D/01-E原始编纂PR仍为Draft、01-F主PR及归档PR已合并的不同状态 |
 | 2 | 02《股票所有权与投资回报》 | 尚未启动 | 01-G按G0—G7完成后，按课程计划创建02的G0 Issue和主分支 |
 | 3 | 03—39 | 尚未启动或按各自Issue记录 | 逐课启动，不提前虚构整套图谱、来源核证或审稿通过状态 |
 
