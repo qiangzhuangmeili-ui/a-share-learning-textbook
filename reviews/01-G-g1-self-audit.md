@@ -76,4 +76,4 @@
 
 ## 6. 结论
 
-作者侧已完成第一轮G1资料研究与来源卡编制。当前结论是`G1-research-draft`，不是`G1-pass`。CSV结构已完成本地解析预检；远端文件SHA和PR文件列表仍须最终复核；独立审查者尚未签收。只有G1独立审查通过后，才可进入G2原子主张核证。
+作者侧已完成第一轮G1资料研究与来源卡编制。当前结论是`G1-research-draft`，不是`G1-pass`。CSV结构已完成解析预检；sources/01-G-g1.md、sources/sources.csv、自检记录和交接记录的远端SHA已读取核对；PR #75文件清单已核对为8个文件，PR保持Open/Draft/未合并。未运行GitHub Actions/CI，不宣称CI通过。独立审查者尚未签收；只有G1独立审查通过后，才可进入G2原子主张核证。
