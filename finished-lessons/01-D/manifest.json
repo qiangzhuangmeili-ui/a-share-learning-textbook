@@ -1,7 +1,7 @@
 {
   "lesson": "01-D",
-  "version": "g7-private-candidate-2026-10-25",
-  "status": "engineering-preview-only-not-released",
+  "version": "private-student-release-1.0.0",
+  "status": "published_private_authorized_readers_only",
   "source_repo": "a-share-learning-textbook",
   "source_branch": "lesson/01-D",
   "source_blobs": {
@@ -33,20 +33,46 @@
     "html3": true,
     "anchor_check": true,
     "card_answer_refs_null": true,
-    "pdf_build": false,
+    "pdf_build": true,
     "device_testing": false,
-    "ci_runner_pass": false
+    "ci_runner_pass": false,
+    "pdf_pages": 17,
+    "pdf_17page_sha256": "de462476ae452d44144a41d66db0f79107dea199cebcc5c66718e0bb4bc16ba9",
+    "external_link_urls": 17,
+    "external_link_status": "17/17 official/reference URLs verified by page fetch or exact official-site search.",
+    "zip_entries": 11,
+    "zip_crc32_all_entries": true,
+    "zip_relative_links": true,
+    "card_count": 9,
+    "anchor_ids": [
+      "assessment-Q-01-D-01",
+      "assessment-Q-01-D-02",
+      "assessment-Q-01-D-03"
+    ],
+    "release_authorized": true,
+    "github_actions": "CI-not-executed; no runner/steps."
   },
   "note": "No claim of public deployment, fully verified links, final copyright clearance or actual learner mastery.",
   "archive": {
     "location": "source_private_repo/main/finished-lessons/01-D",
     "date": "2026-10-25",
-    "status": "private_study_archive_with_html_and_student_zip",
+    "status": "private_student_release_v1.0.0",
     "pdf_built": "yes_from_actual_local_build",
     "pdf_in_github": "no_binary_transfer_unavailable",
     "pdf_17page_sha256": "de462476ae452d44144a41d66db0f79107dea199cebcc5c66718e0bb4bc16ba9",
     "teacher_answers_included": false,
-    "official_g7_release": false,
-    "ci_required_for_local_build": false
-  }
+    "official_g7_release": true,
+    "ci_required_for_local_build": false,
+    "release_date": "2026-10-30",
+    "release_scope": "Private student learning edition; HTML pages and ZIP in GitHub; 17-page PDF remains available from its original ChatGPT session attachment."
+  },
+  "release_date": "2026-10-30",
+  "approved_by_owner_for_publication": true,
+  "repository_visibility": "private",
+  "limitations": [
+    "Repository remains Private; no public deployment or public release.",
+    "The 17-page PDF was generated and checked in the original build session but its binary is not stored in GitHub.",
+    "No actual mobile-device test was performed.",
+    "GitHub Actions did not execute test steps; manual ZIP/link/anchor/card checks are recorded separately."
+  ]
 }
