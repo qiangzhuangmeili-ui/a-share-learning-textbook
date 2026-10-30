@@ -1,0 +1,125 @@
+{
+  "lesson_id": "01-F",
+  "build_stage": "G7 candidate",
+  "base_commit": "6984dbd011cf6796c3cb221844bea21254583dba",
+  "source_fingerprints": {
+    "lessons/unit-01/01-F.md": "b06f9e63aa4858e57bdd0756182b98b2b5308e55",
+    "assessment/unit-01/01-F.md": "8612a8442e5f12b431c28d09dea20429e4d4d021",
+    "cards/unit-01/01-F.json": "a6f9ea37414f6a056bbd67d891be78c783dd6367",
+    "lessons/unit-01/assets/01-F-market-flows.svg": "0ee7a45b118415510641eb3bb7fa519580be0981"
+  },
+  "g3_acceptance": {
+    "evidence": "PR #72 merged by repository owner qiangzhuangmeili-ui at 2026-10-29T11:50:40Z; no separate G3 sign-off comment found; current user explicitly requested formal G7 build.",
+    "status": "owner-merge-treated-as-adoption-for-candidate-build",
+    "not_release_approval": true
+  },
+  "html_outputs": [
+    {
+      "path": "build-candidates/01-F-g7-20261029/index.html",
+      "git_blob_sha": "ba713c58e023bf19199b0a8c36d76affdfbd292e"
+    },
+    {
+      "path": "build-candidates/01-F-g7-20261029/教材.html",
+      "git_blob_sha": "693a3bb95d7498eecba6f3e8e65733bb5ae00ec3"
+    },
+    {
+      "path": "build-candidates/01-F-g7-20261029/课后练习.html",
+      "git_blob_sha": "029c3d9cf8e85a28aef905a42ff6737d129fcd0f"
+    },
+    {
+      "path": "build-candidates/01-F-g7-20261029/self-check.html",
+      "git_blob_sha": "ac3cedbece87bae996118d0a3c91b3ae42561f55"
+    },
+    {
+      "path": "build-candidates/01-F-g7-20261029/assets/01-F-market-flows.svg",
+      "git_blob_sha": "0ee7a45b118415510641eb3bb7fa519580be0981"
+    }
+  ],
+  "zip_output": {
+    "path": "build-candidates/01-F-g7-20261029/01-F-网页学习包.zip",
+    "git_blob_sha": "d346b2f94ac8b8c5149e7d9cbc20d7369df76970",
+    "bytes": 41715,
+    "entries": 5,
+    "zip_signatures_checked": true,
+    "crc32_fields_computed": true
+  },
+  "scripts": {
+    "web": {
+      "path": "scripts/build_01f_g7_web.mjs",
+      "git_blob_sha": "f126017bf718b9f69ec6bee4e3568be9471026ec"
+    },
+    "pdf": {
+      "path": "scripts/build_01f_g7_pdf.py",
+      "git_blob_sha": "2d218c581c275dfbc8e217561fe33d4bae0a2304"
+    }
+  },
+  "pdf_outputs": [
+    {
+      "file": "01-F-教材.pdf",
+      "bytes": 18568,
+      "sha256": "753cde1f1bb1fbe8f396de3a002139724dda7b31dcdd9c0d559ff07644476a7f",
+      "pages": 5
+    },
+    {
+      "file": "01-F-课后练习.pdf",
+      "bytes": 6981,
+      "sha256": "cdeae5aec6e8ab4a4682acfe75b845cbc790c42ba64f4d57ab5958cda0d83003",
+      "pages": 2
+    },
+    {
+      "file": "01-F-自检卡.pdf",
+      "bytes": 6743,
+      "sha256": "d6bbe9b4bc303295ca1b996e53a0e185517aeced52456de1ac539ab919f4e6b1",
+      "pages": 2
+    },
+    {
+      "file": "01-F-完整学习材料.pdf",
+      "bytes": 29340,
+      "sha256": "977fcf59e4e325943ad16fb9d16eb6a5ff0d1ea3fe58a57875b0625c5a5823f9",
+      "pages": 10
+    }
+  ],
+  "pdf_manifest_git_blob_sha": "346c782e486a875bc79ee2eb4f94f4f83c6a9070",
+  "readme_git_blob_sha": "f3eea2e747ffffd522fdb01d9f9700ded7aa82c9",
+  "html_checks": {
+    "lesson_anchors": true,
+    "exercise_anchors": true,
+    "svg_asset_path": true,
+    "self_check_cards": 6,
+    "teacher_key_leak": false,
+    "internal_ids_visible": false,
+    "visible_text_scan": {
+      "method": "Strip style/script blocks and HTML tags; check rendered text, not href attributes or anchor targets.",
+      "internal_ids_visible": false,
+      "teacher_key_leak": false,
+      "disclaimer_present": true
+    }
+  },
+  "github_actions": "Run #40879707033 for candidate commit f95742c53777c5765bb54f5c90c3a13640680385 completed with failure; job runner_id=0, runner_name empty, steps=[]; CI-not-executed, no validator-script result inferred from Actions.",
+  "release_status": "candidate-not-released",
+  "answer_isolation": "No teacher answer key or scoring rubric included in student outputs.",
+  "pdf_visual_qa": {
+    "unsupported_bullet_glyph_fixed": true,
+    "numbered_reference_labels_preserved": true,
+    "official_source_links_clickable": true,
+    "diagram_arrow_directions_corrected": true,
+    "rendered_pages_reviewed": [
+      1,
+      3,
+      4,
+      5
+    ],
+    "repeated_build_sha256_match": true,
+    "teacher_answer_key_detected": false,
+    "internal_answer_fields_detected": false
+  },
+  "local_validation": {
+    "script": "scripts/validate_curriculum.py",
+    "script_git_blob_sha": "f2ee9f11a7fe4f6c5222b346b2eaad8a8f4252bd",
+    "nodes_git_blob_sha": "ef484b9e63c20ba872b70686226ec64d7a78cdb2",
+    "edges_git_blob_sha": "6fdaab5bf4bffa77b0e42ed8049464a8a75f5832",
+    "execution_environment": "controlled local Python 3.13 environment",
+    "stdout": "OK: 21 nodes; 35 typed edges; prerequisite graph acyclic",
+    "status": "passed-locally; GitHub Actions remains not executed"
+  }
+}
