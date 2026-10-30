@@ -2,6 +2,7 @@
 
 - 日期：2026-10-30
 - Issue：[#74](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/74)
+- 主PR：[#75](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/75)（Open / Draft / 未合并）
 - 分支：`lesson/01-G`
 - 基线：`main@6984dbd011cf6796c3cb221844bea21254583dba`
 - 关卡：G0课程范围与立项
