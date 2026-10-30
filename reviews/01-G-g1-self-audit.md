@@ -19,7 +19,7 @@
 | `sources/01-F-g1.md` | `0ece569642d47baa9c53552e1aa92187ac650752` | 01-F已通过G1来源卡与限定项 |
 | `reviews/01-F-g1-claim-source-map.md` | main远端读取 | 01-F发行/流通、资金与证券权利流候选映射 |
 | `reviews/01-F-g2-claim-verification.md` | main远端读取 | 01-F G2-pass with explicit exclusions |
-| 01-E主PR #69 | `lesson/01-E@f5701e6288582ee8123b36a171e79b3acc680634` | 01-E未合并分支来源卡、claim ledger和版本依赖 |
+| 01-E原始编纂PR #69 | `lesson/01-E@f5701e6288582ee8123b36a171e79b3acc680634`；另核对`main/finished-lessons/01-E/manifest.json` | 原始编纂PR仍为Draft；Private学生学习版v1.0.0已归档，manifest源文件SHA与该分支教材/练习/SVG/卡片/图谱文件匹配 |
 
 ## 2. 来源访问与定位自检
 
@@ -61,7 +61,7 @@
 5. 债券约定还本付息不等于实际偿付得到保证；证监会令第222号第8条（PDF第2页）规定，注册、交易所审核意见或协会报备不表明相关机构对发行人经营、偿债、诉讼风险及公司债券投资风险/收益作出判断或保证，投资风险由投资者自行承担；第9条另行规定监督管理与自律管理。股票风险类型仅有2015年历史投教材料可作一般概念辅助；不据此作股债风险排名。
 6. 公司股东依法享有股东权利，不等于对公司具体资产拥有直接物权。
 7. ETF持有人持有基金份额；不得把基金份额等同于直接持有底层证券。
-8. 01-E PR #69仍为Draft；其分支文件只作发现和交叉核对，不称为main已采纳教材。
+8. 01-E原始编纂PR #69仍为Draft，但Private学生学习版v1.0.0已归档至main；引用学生版时以`finished-lessons/01-E/manifest.json`及其中冻结文件SHA为准，不能把PR Draft等同于学生版未发行。
 9. 01-F G1/G2记录可复用，但保留该课的显式排除项；不把其简化图当成01-G完整资金/权利流证据。
 
 ## 5. G1候选门禁清单
@@ -80,4 +80,11 @@
 
 ## 6. 结论
 
-作者侧已完成第一轮G1资料研究与来源卡编制。当前结论是`G1-research-draft`，不是`G1-pass`。CSV结构已完成解析预检；sources/01-G-g1.md、sources/sources.csv、自检记录和交接记录的远端SHA已读取核对；PR #75文件清单已核对为8个文件，PR保持Open/Draft/未合并。未运行GitHub Actions/CI，不宣称CI通过。独立审查者尚未签收；只有G1独立审查通过后，才可进入G2原子主张核证。
+作者侧已完成第一轮G1资料研究与来源卡编制。当前结论仍为`G1-research-draft`，不是`G1-pass`。CSV结构已完成解析预检；PR #75仍为Open/Draft/未合并。分支已同步最新main：初始G0基线为`6984dbd`，最新main为`918bb884`，同步合并提交为`5412e008`，当前ahead 53 / behind 0。GitHub Actions已触发但未执行验证步骤：原HEAD run `41042581261`失败，job无runner（runner_id=0）且steps为空；同步后run `41046398762`失败，`structure` job steps为空且日志不可读取。故CI状态为`CI-not-executed / validation inconclusive`，不能描述为课程图谱校验失败，也不能宣称CI通过。独立审查者尚未签收；只有G1独立审查通过后，才可进入G2原子主张核证。
+
+
+## 7. 2026-10-30 main同步与Actions状态补充
+
+- 原始G0审查基线为`main@6984dbd011cf6796c3cb221844bea21254583dba`；最新main为`918bb884e7c9cb8fc3e60e05df87f7945018f0e0`，已通过两父合并提交`5412e0082c97d81818d050b67f781a59079e310b`同步进`lesson/01-G`。当前分支相对main为ahead 53 / behind 0；没有覆盖main或强制改写历史。
+- 同步前后`curriculum/nodes-01.csv`与`curriculum/edges-01.csv`的blob SHA保持不变（分别为`ef484b9e63c20ba872b70686226ec64d7a78cdb2`和`6fdaab5bf4bffa77b0e42ed8049464a8a75f5832`）；原结构预检结果仍适用：21个节点、35条关系、30条requires。
+- Actions run `41042581261`的`structure` job显示`runner_id=0`、steps为空；同步后run `41046398762`的`structure` job为failure，steps为空，日志接口返回BlobNotFound。当前没有证据表明图谱验证步骤实际执行；结论为CI未执行/验证结果不确定，而不是图谱校验失败。
