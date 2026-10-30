@@ -29,7 +29,7 @@
 
 | 顺序 | 课程 | 当前状态 | 下一步 |
 |---|---|---|---|
-| 1 | 01-G《知识整合与综合验收》 | Issue [#74](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/74) 已建立；分支`lesson/01-G`；主PR [#75](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/75) Open/Draft；G0-pass与G1-Pass with explicit exclusions已签收；**G2-pass with explicit exclusions于2026-10-30完成，G3准入** | G2台账已完成49条claim-source映射、40个原子主张；已核证主要风险承担主体与有来源支持的损失路径，并复核01-A/01-B/01-E冻结术语。流动性折价/等待时间、已实现/未实现损益、过度合并的因果链、股债绝对排序及风险量化明确排除。下一步进入G3，处理目标—证据—活动—评价映射及G03时间/作品边界；保持G0范围、60分钟预算和稳定节点ID不变 |
+| 1 | 01-G《知识整合与综合验收》 | Issue [#74](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/74) 已建立；分支`lesson/01-G`；主PR [#75](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/75) Open/Draft；G0/G1/G2均已按门禁签收；**G3教学蓝图初稿已提交并完成内部自查，待项目负责人采纳** | G2台账49条claim-source映射、40个原子主张；风险承担主体与有来源支持的损失路径已核证，01-A/01-B/01-E冻结术语已复核。G3蓝图明确三节点目标、先修阅读、示范—引导—独立应用、60分钟安排及G03不重复制作作品的处理；图谱候选边仅建议、未改图。下一步请负责人审阅G3；采纳后进入G4。保持G0范围、60分钟预算和稳定节点ID不变 |
 | 2 | 02《股票所有权与投资回报》 | 尚未启动 | 01-G按G0—G7完成后，按课程计划创建02的G0 Issue和主分支 |
 | 3 | 03—39 | 尚未启动或按各自Issue记录 | 逐课启动，不提前虚构整套图谱、来源核证或审稿通过状态 |
 
@@ -40,7 +40,7 @@
 | G0 课程范围 | `blueprints/01-G-g0.md`、`reviews/01-G-g0-check.md`、双队列台账、交接记录 | **G0-pass：负责人2026-10-30已签收** |
 | G1 资料采集 | 来源卡、来源索引增量、G1研究报告、自检与交接记录 | **G1-Pass with explicit exclusions：项目负责人2026-10-30已签收** |
 | G2 证据核查 | `sources/claim-ledgers/01-G.csv`、逐条定位、来源审查、自检/交接与签收记录 | **G2-pass with explicit exclusions：49条映射、40个原子主张；2026-10-30完成** |
-| G3 教学与图谱 | 教学蓝图、目标—证据—题号映射、图谱审查 | **下一阶段：G2已通过，尚未启动** |
+| G3 教学与图谱 | `blueprints/01-G-g3.md`、目标—证据—题号映射、图谱建议、自查与交接 | **初稿已提交；内部自查通过，待项目负责人采纳** |
 | G4 学生教材 | 独立阅读中文正文、原创图示、术语与来源 | 未启动 |
 | G5 测评资源 | 学生练习、自检卡；教师评分密钥在独立受控位置 | 未启动 |
 | G6 独立审稿 | 冻结候选SHA、独立内容评分、问题分级和修复复核 | 未启动 |
@@ -49,6 +49,6 @@
 ### 01-G工作边界
 
 - G0—G5在同一`lesson/01-G`分支和单课主PR中按阶段提交；每阶段都必须有对应文件和审查/交接记录。
-- G0已签收；G1必须先经独立审查通过，再进入G2；G2/G3未完成前不得写正式学生正文。
+- G0、G1、G2均已按相应门禁签收；G3蓝图初稿已提交，须经项目负责人采纳后方可进入G4。G4/G5未完成前不得宣称学生教材或测评资源通过；G6独立内容审查及负责人采纳前不得发布。
 - G6必须独立于作者上下文；总分达到项目门槛且Critical/Major为0，才记录内容关卡通过。
 - G7只在负责人采纳后开展；不自动合并main、改变仓库可见性、创建Release或公开学生资料。
