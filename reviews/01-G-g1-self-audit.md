@@ -126,3 +126,12 @@
 ### 当前复审请求
 
 请原独立审查者定向复核以上第78条版本区分、第11条发行主体释义、第54/65/80条定位及K-01-G-01/02来源映射。作者侧修订不等于独立审查通过；G1-Pass仍待明确签署，G2未启动。
+## 10. 2026-10-30 最后一次小范围清理与状态快照
+
+本节状态以最后一次课程/来源映射内容变更提交 `045bbb78be9b7f7faf5d1e4e9f8c43b84cccba64` 为核验基线；后续若仅更新本自检记录/交接记录，视为审计元数据提交，不改变该代码核验基线。
+
+- **三节点来源映射清理**：`K-01-G-01`为`SRC-IMF-02;SRC-SSE-06`；`K-01-G-02`为`SRC-IMF-02;SRC-CSRC-07`；`K-01-G-03`为`SRC-IMF-02`。已从三个节点的`curriculum/nodes-01.csv`及对应`curriculum/lesson-map-01.csv`中移除`SRC-SZSE-02`、`SRC-SZSE-04`；稳定节点ID、G0范围与课时未改变。
+- **最新核验HEAD**：课程/映射内容提交 `045bbb78be9b7f7faf5d1e4e9f8c43b84cccba64`；PR #75 head与该SHA一致，base为`main@918bb884e7c9cb8fc3e60e05df87f7945018f0e0`。
+- **PR文件数量**：PR #75为Open/Draft、未合并；GitHub文件列表为10个文件（4个G0文件、6个G1文件）。本轮只修改既有文件，没有新增PR文件。
+- **Actions状态**：run `41066935502`对应上述HEAD，workflow为`Validate curriculum graph`，状态`completed / failure`；`structure` job ID为`124100686753`，steps接口返回空数组。没有证据表明图谱校验步骤实际执行；状态继续记为`CI-not-executed / validation inconclusive`，不能写成图谱校验失败，也不能宣称CI通过。
+- **门禁状态**：本轮只完成作者侧小范围清理与记录更新。G1-Pass仍须独立审查者/项目负责人明确签署后才生效；G2尚未启动。
