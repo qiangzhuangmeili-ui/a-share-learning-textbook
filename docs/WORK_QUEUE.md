@@ -29,7 +29,7 @@
 
 | 顺序 | 课程 | 当前状态 | 下一步 |
 |---|---|---|---|
-| 1 | 01-G《知识整合与综合验收》 | Issue [#74](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/74) 已建立；分支`lesson/01-G`；主PR [#75](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/75) Open/Draft；G0-pass已于2026-10-30签收；G1来源研究候选稿已提交，等待独立审查 | G1来源研究候选稿已提交，先完成独立审查；G1通过后进入G2，围绕综合图示、融资路径、股债风险和参与者关系建立原子主张台账；明确引用01-D/01-E/01-F已归档Private学生版的manifest与冻结文件SHA；区分01-D/01-E原始编纂PR仍为Draft、01-F主PR及归档PR已合并的不同状态 |
+| 1 | 01-G《知识整合与综合验收》 | Issue [#74](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/74) 已建立；分支`lesson/01-G`；主PR [#75](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/75) Open/Draft；G0-pass已于2026-10-30签收；G1独立内容审查已返回，P0及三项P1已完成作者侧修订，**等待原审查者复审签收；尚非G1-Pass** | 原审查指出第222号令适用范围错误、K-01-G-02二级市场映射不足；作者侧已补第11/78条、二级市场逐类来源映射、01-A/B/E冻结版本依赖及ETF验收边界。下一步先请原审查者复核P0/P1修订，G1-Pass签收后才进入G2；G2完成前须补风险承担主体与损失机制，G3前须明确G03 30分钟考核与作品交付边界。保持G0稳定节点和60分钟预算，除非负责人另行批准 |
 | 2 | 02《股票所有权与投资回报》 | 尚未启动 | 01-G按G0—G7完成后，按课程计划创建02的G0 Issue和主分支 |
 | 3 | 03—39 | 尚未启动或按各自Issue记录 | 逐课启动，不提前虚构整套图谱、来源核证或审稿通过状态 |
 
