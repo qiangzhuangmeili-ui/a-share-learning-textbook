@@ -29,7 +29,7 @@
 
 | 顺序 | 课程 | 当前状态 | 下一步 |
 |---|---|---|---|
-| 1 | 01-G《知识整合与综合验收》 | Issue [#74](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/74) 已建立；分支`lesson/01-G`；主PR [#75](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/75) Open/Draft；G0-pass已于2026-10-30签收；G1第二轮定向修订已完成作者侧提交，**等待原审查者定向复审；尚非G1-Pass** | 第78条现行第222号令与旧第180号令的用语差异已核对并在来源卡/CSV注明；第11条可交换债发行主体释义已澄清；补第54/65/80条精确页码；K-01-G-01增加SRC-SSE-06、K-01-G-02增加SRC-CSRC-07，并同步节点/课程映射。风险表仍为待G2核证候选框架；G03时间与作品边界留待G3处理。完成定向复审并签署G1-Pass后才进入G2；保持G0稳定节点和60分钟预算 |
+| 1 | 01-G《知识整合与综合验收》 | Issue [#74](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/74) 已建立；分支`lesson/01-G`；主PR [#75](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/75) Open/Draft；G0-pass已于2026-10-30签收；G1-Pass with explicit exclusions已由项目负责人于2026-10-30签署；G2第一批核证已启动，尚未G2-pass | 第78条现行第222号令与旧第180号令的用语差异已核对并在来源卡/CSV注明；第11条可交换债发行主体释义已澄清；补第54/65/80条精确页码；K-01-G-01增加SRC-SSE-06、K-01-G-02增加SRC-CSRC-07，并同步节点/课程映射。风险表仍为待G2核证候选框架；G03时间与作品边界留待G3处理。完成定向复审并签署G1-Pass后才进入G2；保持G0稳定节点和60分钟预算 |
 | 2 | 02《股票所有权与投资回报》 | 尚未启动 | 01-G按G0—G7完成后，按课程计划创建02的G0 Issue和主分支 |
 | 3 | 03—39 | 尚未启动或按各自Issue记录 | 逐课启动，不提前虚构整套图谱、来源核证或审稿通过状态 |
 
@@ -38,8 +38,8 @@
 | 阶段 | 必须交付 | 当前状态 |
 |---|---|---|
 | G0 课程范围 | `blueprints/01-G-g0.md`、`reviews/01-G-g0-check.md`、双队列台账、交接记录 | **G0-pass：负责人2026-10-30已签收** |
-| G1 资料采集 | 来源卡、来源索引增量、G1研究报告、自检与交接记录 | **研究候选稿已提交；等待独立审查，不是G1-pass** |
-| G2 证据核查 | claim ledger、逐条定位、来源审查 | 未启动 |
+| G1 资料采集 | 来源卡、来源索引增量、G1研究报告、自检与交接记录 | **G1-Pass with explicit exclusions：项目负责人2026-10-30已签收** |
+| G2 证据核查 | claim ledger、逐条定位、来源审查与自检/交接记录 | **进行中：第一批claim ledger与原文核证已提交；尚未G2-pass** |
 | G3 教学与图谱 | 教学蓝图、目标—证据—题号映射、图谱审查 | 未启动 |
 | G4 学生教材 | 独立阅读中文正文、原创图示、术语与来源 | 未启动 |
 | G5 测评资源 | 学生练习、自检卡；教师评分密钥在独立受控位置 | 未启动 |
