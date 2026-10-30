@@ -4,7 +4,7 @@
 - Issue：[#74](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/74)
 - 主PR：[#75](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/75)（Open / Draft / 未合并）
 - 分支：`lesson/01-G`
-- 基线：`main@6984dbd011cf6796c3cb221844bea21254583dba`
+- G0原始审查基线：`main@6984dbd011cf6796c3cb221844bea21254583dba`；2026-10-30同步复核：最新main `918bb884e7c9cb8fc3e60e05df87f7945018f0e0`，合并提交 `5412e0082c97d81818d050b67f781a59079e310b`
 - 关卡：G0课程范围与立项
 - 审查性质：总编辑作者侧预检；不是独立审稿人、持证金融/法律专家或真实学员验证。
 - 当前结论：**G0-pass已由项目负责人于2026-10-30明确签收；G1资料研究已启动。**
@@ -64,17 +64,17 @@
 
 ### 01-E
 
-PR [#69](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/69) 当前为Open/Draft/未合并。01-E学生正文不在本次核查的main基线中。PR描述包含多次阶段更新，历史段落对G6状态的描述并不完全一致，后续应以最新独立审稿记录和实际文件SHA为准。01-G G1/G2不能把PR描述摘要直接当作已核证证据。
+PR [#69](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/69)（原始编纂PR）当前仍为Open/Draft/未合并；但Private学生学习版v1.0.0已于2026-10-30批准并归档至`finished-lessons/01-E/`。manifest记录G6为90/100、Critical=0、Major=0，13页PDF视觉抽查仍待完成、HTML为主要阅读版。归档manifest中的教材、练习、SVG、自检卡及图谱源文件SHA与`lesson/01-E@f5701e6288582ee8123b36a171e79b3acc680634`对应文件一致。01-G引用时应固定学生版manifest和文件SHA；不能把原始PR仍为Draft误写为学生版未发行。
 
 ### 01-F
 
-PR [#72](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/72) 已于2026-10-29合并至main，合并提交为本轮基线 `6984dbd011cf6796c3cb221844bea21254583dba`。但PR正文仍保留“Open/Draft/未合并”等过期文字，和GitHub实际状态冲突；实际状态以GitHub PR元数据为准。
+PR [#72](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/72) 已于2026-10-29合并；归档PR [#73](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/73) 已于2026-10-30合并。当前main已包含`finished-lessons/01-F/` Private学生学习版v1.0.0。
 
-01-F的G3自查记录仍说明负责人正式签收待确认；G6定向复审记录为94/100、Critical=0、Major=0、Minor=1；G7候选PR #73仍为Open/Draft，且CI标记为`CI-not-executed`，来源许可未确定。上述状态必须分开记录。
+01-F manifest记录G6为94/100、Critical=0、Major=0、Minor=1，负责人已批准Private学生版发行；manifest的G3字段同时注明未找到单独签收评论。因此不能把PR #72/#73合并、G3单独签收和Private发行批准混为一谈。来源许可未确定项仍限制公开再分发。
 
 ### 01-A至01-D
 
-学生资料已归档至`finished-lessons/`，但历史PR、答案安全、来源许可及G7收尾任务不能因归档而自动视为关闭。详见`docs/WORK_QUEUE.md`。
+01-D Private学生学习版v1.0.0已归档至`finished-lessons/01-D/`；原始编纂PR #67仍为Open/Draft。其G6为95/100、Critical=0、Major=0；17页PDF未存入GitHub，仍在原始构建会话。历史PR、答案安全、来源许可和设备测试不能因学生版归档而自动视为全部结案。详见`docs/WORK_QUEUE.md`。
 
 ## 5. 现有01-G来源种子检查
 
@@ -94,7 +94,7 @@ PR [#72](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/7
 | 稳定节点与正式题号 | 通过 | 三节点、三题均已存在 |
 | 可观察产出 | 通过 | 结构图、情景分析和正式验收均可检查 |
 | 课时口径 | 通过 | 节点15+15+30分钟，共60分钟 |
-| 前课边界 | 有条件通过 | 01-E仍在Draft；01-F G3签收待确认，须在G1/G2引用版本时明确记录 |
+| 前课边界 | 有条件通过 | 01-D/01-E Private学生版已归档，01-F Private学生版已归档且相关PR已合并；仍须固定manifest/文件SHA，并区分G3签收、G6内容审查和发行批准 |
 | 图谱结构 | 通过 | 21节点、35边、30 requires，无重复ID、悬空端点或先修环 |
 | 来源与版权 | 待G1/G2 | 种子来源尚未完成本课主张核验，license未确定 |
 | 独立审稿与发行 | 未启动 | G6/G7不是G0范围 |
