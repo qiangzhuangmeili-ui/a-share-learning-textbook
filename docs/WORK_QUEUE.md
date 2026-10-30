@@ -29,7 +29,7 @@
 
 | 顺序 | 课程 | 当前状态 | 下一步 |
 |---|---|---|---|
-| 1 | 01-G《知识整合与综合验收》 | Issue [#74](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/74) 已建立；分支`lesson/01-G`；主PR [#75](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/75) Open/Draft；G0-pass已于2026-10-30签收；G1来源研究候选稿已提交，等待独立审查 | G0签收后进入G1，围绕综合图示、融资路径、股债风险和参与者关系采集原始资料；明确引用01-E Draft与01-F main的版本边界 |
+| 1 | 01-G《知识整合与综合验收》 | Issue [#74](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/74) 已建立；分支`lesson/01-G`；主PR [#75](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/75) Open/Draft；G0-pass已于2026-10-30签收；G1来源研究候选稿已提交，等待独立审查 | G1来源研究候选稿已提交，先完成独立审查；G1通过后进入G2，围绕综合图示、融资路径、股债风险和参与者关系建立原子主张台账；明确引用01-E Draft与01-F main的版本边界 |
 | 2 | 02《股票所有权与投资回报》 | 尚未启动 | 01-G按G0—G7完成后，按课程计划创建02的G0 Issue和主分支 |
 | 3 | 03—39 | 尚未启动或按各自Issue记录 | 逐课启动，不提前虚构整套图谱、来源核证或审稿通过状态 |
 
