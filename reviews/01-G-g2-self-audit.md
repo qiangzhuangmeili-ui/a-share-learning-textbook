@@ -35,3 +35,11 @@
 7. 风险概率、回收率、损失上限及产品风险等级排除。
 
 **自检结论：第一批结构和定位记录可继续迭代；G2尚未通过。**
+
+
+## GitHub状态快照（2026-10-30）
+
+- 最新分支HEAD：d7d9a6f4d2365d6e2d3fba8af39046df9b183394；PR #75 head与分支HEAD一致。
+- PR #75：Open/Draft、未合并；GitHub changed-files接口返回15个文件；base为main@918bb884e7c9cb8fc3e60e05df87f7945018f0e0。
+- 最新Actions run：41077540731，对应上述HEAD；workflow completed/failure，structure job steps为空。没有证据表明验证步骤实际执行，状态记为CI-not-executed / validation inconclusive，不宣称CI通过或图谱校验失败。
+- 来源索引：45条数据、11列；本批未新增source记录。claim ledger：43条映射、34个原子主张ID、9列；所有source_id均可在sources.csv中找到。
