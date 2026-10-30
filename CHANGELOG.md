@@ -1,3 +1,9 @@
+## 2026-10-30 — 01-D与01-E Private学生学习版正式发布
+
+- 01-D：G6 95/100；更新学生版manifest与README，补充G7验收报告。HTML、11项ZIP、9张无答案卡、17个外部来源链接完成检查。17页PDF在原构建会话生成，未上传GitHub。
+- 01-E：G6 90/100；归档13项离线ZIP、13页PDF、manifest、README与G7报告；补齐三个正式练习题锚点。8个官方链接已核实。PDF最终阅读器视觉抽查仍待完成，HTML为主阅读版。
+- 仓库保持Private；GitHub Actions未执行测试步骤（CI-not-executed）；不创建公开Release。
+
 # ChangeLog
 
 ## V0.2 · 2026-10-20 · 规划文件
