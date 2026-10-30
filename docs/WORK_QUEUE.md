@@ -29,7 +29,7 @@
 
 | 顺序 | 课程 | 当前状态 | 下一步 |
 |---|---|---|---|
-| 1 | 01-G《知识整合与综合验收》 | Issue [#74](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/74) 已建立；分支`lesson/01-G`；主PR [#75](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/75) Open/Draft；G0-pass已于2026-10-30签收；G1-Pass with explicit exclusions已由项目负责人于2026-10-30签署；G2第一批核证已启动，尚未G2-pass | 第78条现行第222号令与旧第180号令的用语差异已核对并在来源卡/CSV注明；第11条可交换债发行主体释义已澄清；补第54/65/80条精确页码；K-01-G-01增加SRC-SSE-06、K-01-G-02增加SRC-CSRC-07，并同步节点/课程映射。风险表仍为待G2核证候选框架；G03时间与作品边界留待G3处理。完成定向复审并签署G1-Pass后才进入G2；保持G0稳定节点和60分钟预算 |
+| 1 | 01-G《知识整合与综合验收》 | Issue [#74](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/74) 已建立；分支`lesson/01-G`；主PR [#75](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/75) Open/Draft；G0-pass与G1-Pass with explicit exclusions已签收；**G2-pass with explicit exclusions于2026-10-30完成，G3准入** | G2台账已完成49条claim-source映射、40个原子主张；已核证主要风险承担主体与有来源支持的损失路径，并复核01-A/01-B/01-E冻结术语。流动性折价/等待时间、已实现/未实现损益、过度合并的因果链、股债绝对排序及风险量化明确排除。下一步进入G3，处理目标—证据—活动—评价映射及G03时间/作品边界；保持G0范围、60分钟预算和稳定节点ID不变 |
 | 2 | 02《股票所有权与投资回报》 | 尚未启动 | 01-G按G0—G7完成后，按课程计划创建02的G0 Issue和主分支 |
 | 3 | 03—39 | 尚未启动或按各自Issue记录 | 逐课启动，不提前虚构整套图谱、来源核证或审稿通过状态 |
 
@@ -39,8 +39,8 @@
 |---|---|---|
 | G0 课程范围 | `blueprints/01-G-g0.md`、`reviews/01-G-g0-check.md`、双队列台账、交接记录 | **G0-pass：负责人2026-10-30已签收** |
 | G1 资料采集 | 来源卡、来源索引增量、G1研究报告、自检与交接记录 | **G1-Pass with explicit exclusions：项目负责人2026-10-30已签收** |
-| G2 证据核查 | claim ledger、逐条定位、来源审查与自检/交接记录 | **进行中：第一批claim ledger与原文核证已提交；尚未G2-pass** |
-| G3 教学与图谱 | 教学蓝图、目标—证据—题号映射、图谱审查 | 未启动 |
+| G2 证据核查 | `sources/claim-ledgers/01-G.csv`、逐条定位、来源审查、自检/交接与签收记录 | **G2-pass with explicit exclusions：49条映射、40个原子主张；2026-10-30完成** |
+| G3 教学与图谱 | 教学蓝图、目标—证据—题号映射、图谱审查 | **下一阶段：G2已通过，尚未启动** |
 | G4 学生教材 | 独立阅读中文正文、原创图示、术语与来源 | 未启动 |
 | G5 测评资源 | 学生练习、自检卡；教师评分密钥在独立受控位置 | 未启动 |
 | G6 独立审稿 | 冻结候选SHA、独立内容评分、问题分级和修复复核 | 未启动 |
