@@ -43,3 +43,17 @@
 - PR #75：Open/Draft、未合并；GitHub changed-files接口返回15个文件；base为main@918bb884e7c9cb8fc3e60e05df87f7945018f0e0。
 - 最新Actions run：41077540731，对应上述HEAD；workflow completed/failure，structure job steps为空。没有证据表明验证步骤实际执行，状态记为CI-not-executed / validation inconclusive，不宣称CI通过或图谱校验失败。
 - 来源索引：45条数据、11列；本批未新增source记录。claim ledger：43条映射、34个原子主张ID、9列；所有source_id均可在sources.csv中找到。
+
+
+## 6. 第二批风险机制与跨课冻结核验自检
+
+- **G2原文复核**：已重新打开SRC-CSRC-14官方投教页，直接核对2015-02-26页面第46—49、56—58、62—67、69—72、74—76行；不是依赖搜索摘要。
+- **公司法**：已直接打开SRC-SAMR-02官方全文，核对第4、194、210—212条（全文第65—70、1115—1119、1200—1211行）。
+- **商业银行法**：已直接打开SRC-SAMR-03官方全文，核对第2、4、7、36—42条（全文第56、91—103、260—293行）。
+- **公司债券规则**：已打开SRC-CSRC-10官方PDF，核对第63条第（四）项和第65条（PDF印刷页21—22）；没有把违约责任约定等同于保证实际回收。
+- **跨课冻结**：01-A教材blob SHA `15bd21468eba2d37bd0571d878f42052db1e6a5e`；01-B教材blob SHA `d26adc34440d83474cae2fe747e87b35b2e646b1`；01-E教材源blob SHA `f98aa13643f900dfed93d855352048b5af628745`，与Private学生版manifest及`lesson/01-E`文件SHA一致。
+- **Claim ledger**：49条claim-source映射、40个唯一claim_id、9列；CSV重新解析后每行9列，唯一claim_id无冲突。状态计数：`{"verified-limited":16,"verified":20,"inference-only":8,"excluded":5}`。
+- **来源范围**：只复用G1登记的来源，不新增sources.csv来源记录，不扩大来源搜集范围。
+- **G0范围**：不修改课程范围、60分钟预算、K-01-G-01/02/03或Q-01-G-01/02/03；不修改curriculum图谱。
+- **内容隔离**：未创建学生教材、学生正式题面、教师答案或评分密钥。
+- **G2结论**：**G2-pass with explicit exclusions**。这是当前事实核证员基于登记原文的定向核证/自检，不是持证法律意见、外部真人独立审稿或最终学生正文审校。
