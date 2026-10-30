@@ -1,0 +1,54 @@
+# 教材项目工作队列
+
+> 更新日期：2026-10-30。此文件是管理快照，不代替GitHub Issue、PR和实际文件。PR状态以GitHub元数据为准；本文件不授权合并、公开或发行。
+
+## 管理原则
+
+- **A线：既有教材审稿、工程、安全与发行收尾。** 这些工作不会因为启动新课而自动关闭，也不应被新课生产任务覆盖。
+- **B线：后续课程生产。** 按既定课程顺序推进，每课先完成G0，再按G1—G7逐关交付。
+- 从01-C开始，原则上每课一个Issue、一条`lesson/<课号>`分支和一个主PR；G0—G5以阶段文件、审查记录和commit在同一主PR中迭代。G6审稿记录归档到`reviews/`或主PR审查，不另开堆叠PR；G7候选可以在主PR中更新，只有确有隔离构建候选的理由时才另设独立PR。
+- `G6-content-pass`、`editor-approved`、G7候选构建、正式发行和公开发布是不同状态。不得混用。
+- 任何来源可访问不代表获准全文翻译、复制或再分发。原编纂仓库继续Private；教师答案与个人学习记录不得进入学生资料。
+
+## A线：既有审稿、工程、安全与发行任务
+
+| 优先级 | 课程/项目 | 远端核查状态（2026-10-30） | 后续动作 |
+|---|---|---|---|
+| P0 | 01-E | 主PR [#69](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/69) Open/Draft/未合并；G7记录仍有PDF视觉抽查、ZIP独立解压、官方外链核验待办；学生正文不在当前main | 核对PR最新G6独立审稿记录及冻结内容SHA；完成G7剩余检查；负责人另行确认采纳和发行范围 |
+| P0 | 01-F | 主PR [#72](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/72) 已合并main；G6定向复审94/100、Critical=0、Major=0、Minor=1；G3正式签收仍待确认；G7候选PR [#73](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/73) Open/Draft | 负责人核对G3签收及Minor取舍；审查候选HTML/PDF/ZIP；CI当前记为CI-not-executed；来源许可未确定项在任何再分发前处理 |
+| P1 | 01-D | G7候选主PR [#67](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/67) Open/Draft | 核实PDF实际文件、阅读器逐页检查、链接、来源授权和发布清单；不因G6通过而自动发行 |
+| P1 | 01-B | G7候选PR [#61](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/61) Open/Draft；PR描述明确PDF尚未实际生成 | 在授权环境执行可复现构建与安全检查，记录实际SHA和日志；不宣称CI通过 |
+| P1 | 01-C | 原源码PR [#65](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/65) Open/Draft；PR记录称获批准的Private学生版已单独发行并归档 | 保持编纂库Private；不得把历史PR或原Git历史直接公开；如需处理历史PR，先核对依赖与答案安全 |
+| P1 | 第一阶段课程架构 | 架构PR [#71](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/71) Open/Draft | 独立审阅01—10课程边界、课时口径、前置关系及09单元REITs范围；不得把架构提案当成各课已核验教材 |
+| P2 | 01-A历史审稿与安全 | 01-A学生版已归档；旧PR链仍有Open/Draft历史项 | 单独核对历史审稿、教师答案历史、安全白名单与PR依赖；归档不等于历史PR已合并或仓库可公开 |
+| P2 | 真人试学与设备可用性 | 当前无可证实的真实学员计时或普遍学习效果数据 | 在真实试运行发生后另行记录；不得把60分钟计划写成实测 |
+
+**A线纪律：** 不因B线启动而自动关闭、合并或修改上述Issue/PR。对旧PR的状态冲突，以GitHub实时元数据和最新文件为准，保留历史记录，不覆盖旧审查结论。
+
+## B线：后续教材生产队列
+
+| 顺序 | 课程 | 当前状态 | 下一步 |
+|---|---|---|---|
+| 1 | 01-G《知识整合与综合验收》 | Issue [#74](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/74) 已建立；分支`lesson/01-G`；G0范围预检已提交，等待负责人签收 | G0签收后进入G1，围绕综合图示、融资路径、股债风险和参与者关系采集原始资料；明确引用01-E Draft与01-F main的版本边界 |
+| 2 | 02《股票所有权与投资回报》 | 尚未启动 | 01-G按G0—G7完成后，按课程计划创建02的G0 Issue和主分支 |
+| 3 | 03—39 | 尚未启动或按各自Issue记录 | 逐课启动，不提前虚构整套图谱、来源核证或审稿通过状态 |
+
+### 01-G阶段门禁跟踪
+
+| 阶段 | 必须交付 | 当前状态 |
+|---|---|---|
+| G0 课程范围 | `blueprints/01-G-g0.md`、`reviews/01-G-g0-check.md`、双队列台账、交接记录 | 范围预检通过，负责人签收待办 |
+| G1 资料采集 | 来源卡、来源索引增量、G1研究报告 | 等待G0签收 |
+| G2 证据核查 | claim ledger、逐条定位、来源审查 | 未启动 |
+| G3 教学与图谱 | 教学蓝图、目标—证据—题号映射、图谱审查 | 未启动 |
+| G4 学生教材 | 独立阅读中文正文、原创图示、术语与来源 | 未启动 |
+| G5 测评资源 | 学生练习、自检卡；教师评分密钥在独立受控位置 | 未启动 |
+| G6 独立审稿 | 冻结候选SHA、独立内容评分、问题分级和修复复核 | 未启动 |
+| G7 构建与发行检查 | HTML/PDF/离线包、manifest、链接/锚点/答案隔离/版权核验 | 未启动 |
+
+### 01-G工作边界
+
+- G0—G5在同一`lesson/01-G`分支和单课主PR中按阶段提交；每阶段都必须有对应文件和审查/交接记录。
+- 负责人未签收G0前不进入G1；G1未完成前不进入G2；未完成G2/G3不得写正式学生正文。
+- G6必须独立于作者上下文；总分达到项目门槛且Critical/Major为0，才记录内容关卡通过。
+- G7只在负责人采纳后开展；不自动合并main、改变仓库可见性、创建Release或公开学生资料。
