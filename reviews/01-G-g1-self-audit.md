@@ -80,11 +80,11 @@
 
 ## 6. 结论
 
-作者侧已完成第一轮G1资料研究与来源卡编制。当前结论仍为`G1-research-draft`，不是`G1-pass`。CSV结构已完成解析预检；PR #75仍为Open/Draft/未合并。分支已同步最新main：初始G0基线为`6984dbd`，最新main为`918bb884`，同步合并提交为`5412e008`，首次同步完成时ahead 53 / behind 0；随后追加G1/G0审查记录和PR说明后，截至本次复核当前ahead 68 / behind 0（该ahead数量随新提交变化，关键状态为behind=0）。GitHub Actions已触发但未执行验证步骤：原HEAD run `41042581261`失败，job无runner（runner_id=0）且steps为空；同步后run `41046398762`失败，`structure` job steps为空且日志不可读取。故CI状态为`CI-not-executed / validation inconclusive`，不能描述为课程图谱校验失败，也不能宣称CI通过。独立审查者尚未签收；只有G1独立审查通过后，才可进入G2原子主张核证。
+作者侧已完成第一轮G1资料研究与来源卡编制。当前结论仍为`G1-research-draft`，不是`G1-pass`。CSV结构已完成解析预检；PR #75仍为Open/Draft/未合并。分支已同步最新main：初始G0基线为`6984dbd`，最新main为`918bb884`，同步合并提交为`5412e008`，首次同步完成时ahead 53 / behind 0；随后追加G1/G0审查记录和PR说明后，截至本次复核当前ahead 70 / behind 0（该ahead数量随新提交变化，关键状态为behind=0）。GitHub Actions已触发但未执行验证步骤：原HEAD run `41042581261`失败，job无runner（runner_id=0）且steps为空；同步后run `41046398762`失败，`structure` job steps为空且日志不可读取；最新HEAD run `41047787307`同样失败，`structure` job steps为空，日志接口返回BlobNotFound。故CI状态为`CI-not-executed / validation inconclusive`，不能描述为课程图谱校验失败，也不能宣称CI通过。独立审查者尚未签收；只有G1独立审查通过后，才可进入G2原子主张核证。
 
 
 ## 7. 2026-10-30 main同步与Actions状态补充
 
-- 原始G0审查基线为`main@6984dbd011cf6796c3cb221844bea21254583dba`；最新main为`918bb884e7c9cb8fc3e60e05df87f7945018f0e0`，已通过两父合并提交`5412e0082c97d81818d050b67f781a59079e310b`同步进`lesson/01-G`。首次同步时分支相对main为ahead 53 / behind 0；截至本次复核，后续提交后为ahead 68 / behind 0；没有覆盖main或强制改写历史。
+- 原始G0审查基线为`main@6984dbd011cf6796c3cb221844bea21254583dba`；最新main为`918bb884e7c9cb8fc3e60e05df87f7945018f0e0`，已通过两父合并提交`5412e0082c97d81818d050b67f781a59079e310b`同步进`lesson/01-G`。首次同步时分支相对main为ahead 53 / behind 0；截至本次复核，PR base已刷新至最新main后，当前比较为ahead 70 / behind 0；没有覆盖main或强制改写历史。
 - 同步前后`curriculum/nodes-01.csv`与`curriculum/edges-01.csv`的blob SHA保持不变（分别为`ef484b9e63c20ba872b70686226ec64d7a78cdb2`和`6fdaab5bf4bffa77b0e42ed8049464a8a75f5832`）；原结构预检结果仍适用：21个节点、35条关系、30条requires。
-- Actions run `41042581261`的`structure` job显示`runner_id=0`、steps为空；同步后run `41046398762`的`structure` job为failure，steps为空，日志接口返回BlobNotFound。当前没有证据表明图谱验证步骤实际执行；结论为CI未执行/验证结果不确定，而不是图谱校验失败。
+- Actions run `41042581261`的`structure` job显示`runner_id=0`、steps为空；同步后run `41046398762`的`structure` job为failure，steps为空，日志接口返回BlobNotFound；最新HEAD run `41047787307`的`structure` job也为failure，steps为空，日志接口返回BlobNotFound。当前没有证据表明图谱验证步骤实际执行；结论为CI未执行/验证结果不确定，而不是图谱校验失败。
