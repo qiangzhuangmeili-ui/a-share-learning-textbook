@@ -1,14 +1,14 @@
 {
   "lesson_id": "01-E",
   "title": "金融市场参与者及职能",
-  "version": "v0.1.2-html-layout-2026-10-27",
+  "version": "private-student-release-1.0.0",
   "build_date": "2026-10-27",
-  "status": "engineering-preview-only-not-released",
+  "status": "published_private_authorized_readers_only",
   "repository_visibility": "private",
   "source_branch": "lesson/01-E",
   "student_only": true,
   "approved_by_owner_for_g7": true,
-  "approved_by_owner_for_publication": false,
+  "approved_by_owner_for_publication": true,
   "g6": {
     "status": "G6-content-pass",
     "score": 90,
@@ -57,20 +57,27 @@
     "pdf_pages": 13,
     "offline_zip_built": true,
     "external_link_urls": 8,
-    "external_link_status": "7 official URLs fetched successfully; SSE intro returned cache miss, inconclusive",
-    "pdf_visual_review": "Rebuilt using the established 01-A layout baseline; structural page geometry, xref, page count and footer checks pass. Final PDF viewer visual spot-check remains pending.",
-    "github_actions": "not passed; current run failed with no recorded steps; manual structural checks are separate",
-    "release_authorized": false
+    "external_link_status": "8/8 official URLs confirmed accessible; SSE introduction and ETF FAQ pages verified.",
+    "pdf_visual_review": "Structural checks, A4 geometry, xref, font mapping, page count and footer checks pass. Final viewer-based visual spot-check remains pending; HTML is the primary reading format and PDF is optional.",
+    "github_actions": "CI-not-executed; no runner/steps; manual structural checks are separate.",
+    "release_authorized": true,
+    "assessment_question_anchors": true,
+    "assessment_question_anchor_ids": [
+      "Q-01-E-01",
+      "Q-01-E-02",
+      "Q-01-E-03"
+    ],
+    "zip_entries": 13,
+    "zip_crc32_all_entries": true,
+    "zip_entry_extraction": "All 13 STORE entries decoded and CRC32-verified from archive central directory."
   },
   "limitations": [
-    "No public deployment or release was performed.",
-    "The source repository remains Private and PR #69 remains Open/Draft/unmerged.",
-    "Shanghai Stock Exchange intro page returned cache miss; not confirmed broken.",
-    "The revised PDF restores the established 01-A cover/header/footer/spacing/table hierarchy and embeds a vector participant diagram.",
-    "A final viewer-based visual spot-check and independent ZIP extraction test remain outstanding."
+    "Repository remains Private; this is not a public deployment.",
+    "Optional 13-page PDF passed structural checks, but final viewer-based visual spot-check remains pending.",
+    "No actual mobile-device test was performed.",
+    "GitHub Actions did not execute test steps; local ZIP, link, anchor and graph checks are recorded separately."
   ],
   "pdf_sha": "c511919acaefb60821e88fe95389cab01ac0c0e4",
-  "zip_sha": "dd9bc4f0f07872f634018dd861150f134de5845f",
   "pdf_pages": 13,
   "zip_entries": 13,
   "pdf_layout_baseline": "finished-lessons/01-A/01-A-完整学习材料.pdf",
@@ -88,5 +95,7 @@
     "mobile_layout": true,
     "zip_offline_entry": "index.html"
   },
-  "zip_path": "finished-lessons/01-E/01-E-网页学习包.zip"
+  "zip_path": "finished-lessons/01-E/01-E-网页学习包.zip",
+  "release_date": "2026-10-30",
+  "release_scope": "HTML-first private student learning edition; PDF is optional convenience file."
 }

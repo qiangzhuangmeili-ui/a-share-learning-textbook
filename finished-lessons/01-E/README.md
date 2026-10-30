@@ -1,23 +1,24 @@
-# 01-E《金融市场参与者及职能》｜学习包
+# 01-E《金融市场参与者及职能》｜正式学生学习版
 
-**版本：v0.1.2-html-layout-2026-10-27** · 私有学习预览 · 尚未正式发行。
-
-本版重点是 HTML 网页阅读体验：采用与 01-A《金融体系为什么存在？》一致的视觉规范，包括深蓝色固定课程导航、居中白色阅读页面、标题层级、正文行距、蓝色重点文字、浅色引用区、统一表格边框和响应式布局。教材、正式练习和学生自检卡共用同一套样式。
+**Private学生学习版 v1.0.0｜2026-10-30 已批准发布。** 本版以HTML为主要阅读格式，沿用01-A页面视觉规范；仓库保持Private，不进行公开部署。
 
 ## 推荐使用顺序
-1. [打开教材 HTML](index.html)
-2. [完成正式练习 HTML](assessment.html)
-3. [使用学生自检卡 HTML](self-check.html)
-4. [完整学习材料 PDF（13页）](01-E-完整学习材料.pdf)（可选）
+1. [打开教材HTML](index.html)
+2. [完成正式练习HTML](assessment.html)
+3. [使用三张学生自检卡](self-check.html)
+4. [下载离线学习包ZIP](01-E-网页学习包.zip)，解压后从 index.html 开始
 
-## 源文件与配套材料
-- [教材 Markdown](lessons/unit-01/01-E.md)
-- [正式练习 Markdown](assessment/unit-01/01-E.md)
-- [学生自检卡 JSON](cards/unit-01/01-E.json)
-- [课程关系图 SVG](figures/01-E-market-participants.svg)
-- [课程图谱快照](curriculum/01-E-graph.json)
-- [变更记录](CHANGELOG.md)
+## PDF说明
+提供13页完整学习材料PDF作为可选便利版本。PDF已通过页数、A4页面、对象/xref、字体映射及页眉页脚结构检查；最终阅读器逐页视觉抽查仍待完成，因此HTML是本次正式发布的主阅读版本。
 
-**离线阅读：** 下载本学习包 ZIP 并解压，在浏览器中打开 `index.html`。通过页面顶部导航可以在教材、正式练习和自检卡之间切换。
+## 内容与质量记录
+- G6独立定向复审90/100，Critical=0、Major=0；负责人已批准进入G7并明确批准本次Private学生版发布。
+- 教材含三个知识节点锚点；正式练习已补齐Q-01-E-01/02/03三个题目锚点。
+- 三张学生自检卡的答案引用保持为空；不包含教师答案或评分密钥。
+- 课程图谱快照21个节点、37条关系，边端点均有效。
+- 离线ZIP含13个条目，已逐项解码并校验CRC32；HTML内部资源均可在包内定位。
+- 8个官方来源链接已确认可访问，包括上交所交易所介绍及ETF常见问题页面。
+- GitHub Actions为CI-not-executed（无Runner/无可见步骤）；本地检查不冒称CI成功。
 
-**内容原则：** 本次改动只统一 HTML 的视觉呈现和导航，不改写教材正文、正式练习题目或自检卡的教学内容。HTML 保留私有预览的 `noindex,nofollow` 设置，尚未正式发布。
+## 源文件
+教材Markdown：lessons/unit-01/01-E.md；正式练习：assessment/unit-01/01-E.md；自检卡：cards/unit-01/01-E.json；图示：figures/01-E-market-participants.svg；图谱：curriculum/01-E-graph.json；发布清单：manifest.json；G7验收记录：G7-验收报告.md。
