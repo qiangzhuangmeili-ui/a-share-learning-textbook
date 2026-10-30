@@ -6,7 +6,7 @@
 - 分支：`lesson/01-G`
 - 关卡：G1资料采集与来源卡
 - 审查性质：总编辑/资料研究员作者侧自检，不是独立审稿、持证法律意见或真实学员验证。
-- 当前状态：**G1研究候选稿已形成，等待独立审查；未宣告G1-pass。**
+- 当前状态：**G1-Pass with explicit exclusions，项目负责人于2026-10-30签收；G2第一批原子主张核证进行中。** 早期章节中的“等待复审/未签收”是签收前历史快照，以本记录第11节为准。
 
 ## 1. 本轮实际读取的仓库材料
 
@@ -141,3 +141,12 @@
 - **PR #75文件数量**：GitHub changed-files接口返回10个文件；PR保持Open/Draft、未合并，base为`main@918bb884e7c9cb8fc3e60e05df87f7945018f0e0`。
 - **最新HEAD对应Actions**：run `41067220902`对应HEAD `ef6561d575862e32e1fc456ba86314be764fa594`，状态`completed / failure`；`structure` job ID `124101680479`的steps接口返回空数组。没有证据表明验证步骤实际执行，故仍为`CI-not-executed / validation inconclusive`；不把workflow failure解释为图谱校验失败。
 - **门禁**：作者侧三节点来源清理和记录同步已完成；G1-Pass仍待独立签署，G2尚未启动。
+
+## 11. 2026-10-30 G1-Pass签收与G2启动状态
+
+- 项目负责人已明确确认G1-Pass with explicit exclusions；签收记录见reviews/01-G-g1-signoff.md。本签收不等于G2通过。
+- G2事实核证员Prompt prompts/roles/02_FACT_CHECKER.md、docs/SOURCE_POLICY.md、docs/SOURCE_STANDARD.md及sources/claim-ledgers/README.md已实际读取；01-F G2记录已作为格式与边界参考。
+- G2第一批交付：sources/claim-ledgers/01-G.csv、reviews/01-G-g2-claim-verification.md、reviews/01-G-g2-self-audit.md、reviews/01-G-g2-handoff.md。逐条支持类型区分为直接支持、限定支持、综合推论、待补证/排除；G2状态仍为进行中。
+- 第一批核证直接复核既有G1来源，不新增sources/sources.csv来源记录，不扩大搜集范围。公司法、商业银行法、民法典、基金法、证券法、证监会令第222号、交易所管理办法、中国结算、上交所ETF投教页、证监会历史投教页及IMF一般概念页均按具体主张定位记录。
+- 重要限定：IMF材料仅作一般银行中介概念；中国银行法律关系以《商业银行法》《民法典》为准。2012/2015年证监会投教材料仅作历史一般概念；流动性页面只支持“证券变现难易程度”，不支持价差/等待时间等完整损失机制。普通二级市场交易与发行人新增融资的区分继续继承01-F CL-01-F-02-A2的“限定支持＋综合推论”，保留“普通交易/通常”。
+- G2未通过前不得进入G3；不写学生正文、学生题面或教师答案；不改G0范围/课时/稳定节点ID，不合并PR #75，不修改main，不公开仓库。
