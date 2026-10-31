@@ -29,7 +29,7 @@
 <text x="990" y="262" text-anchor="middle" class="nt">融资企业</text><text x="990" y="291" text-anchor="middle" class="sm">借款人 / 发行人</text>
 <path d="M330 270 H458" class="money"/><text x="394" y="247" text-anchor="middle" class="lab">存款关系</text>
 <path d="M710 270 H843" class="money"/><text x="777" y="247" text-anchor="middle" class="lab">贷款资金</text>
-<path d="M843 307 H718" class="right"/><text x="780" y="338" text-anchor="middle" class="lab">按合同偿还本息</text>
+<path d="M843 307 H718" class="money"/><text x="780" y="338" text-anchor="middle" class="lab">按合同偿还本息</text>
 <rect x="1200" y="220" width="290" height="104" rx="12" class="nodeo"/>
 <text x="1345" y="257" text-anchor="middle" class="nt">重要边界</text><text x="1345" y="285" text-anchor="middle" class="sm">储户—银行、银行—企业</text><text x="1345" y="309" text-anchor="middle" class="sm">是两组不同合同关系</text>
 <rect x="465" y="365" width="245" height="72" rx="12" class="node"/>
@@ -60,8 +60,8 @@
 <text x="940" y="915" text-anchor="middle" class="nt">中国证监会</text><text x="940" y="946" text-anchor="middle" class="sm">依法监督管理证券市场</text>
 <rect x="1180" y="875" width="300" height="105" rx="12" class="nodeg"/>
 <text x="1330" y="915" text-anchor="middle" class="nt">中国结算</text><text x="1330" y="946" text-anchor="middle" class="sm">登记 / 存管 / 过户 / 清算交收</text>
-<path d="M335 927 H442" class="service"/><path d="M700 927 H807" class="reg"/><path d="M1065 927 H1172" class="service"/>
-<text x="800" y="1010" text-anchor="middle" class="foot">箭头为职责衔接示意，不代表资金流向，也不是完整业务流程</text>
+
+<text x="800" y="1010" text-anchor="middle" class="foot">机构职责并非依次流转；各机构按法律法规和业务规则分别履职</text>
 
 <text x="55" y="1070" class="foot">图例：蓝色实线＝资金或合同关系；绿色实线＝证券或权利关系；紫色虚线＝服务/业务衔接；橙色点划线＝监管或自律关系。</text>
 </svg>
