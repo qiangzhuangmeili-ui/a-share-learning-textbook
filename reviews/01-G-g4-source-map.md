@@ -2,7 +2,7 @@
 
 - 日期：2026-10-31
 - 学生正文：lessons/unit-01/01-G.md
-- 当前正文blob SHA：待本轮提交后回填
+- 当前正文blob SHA：c4901c201f1327d14f32583278ee8970054f6b95
 - G4状态：结构重写版，待项目负责人审阅；尚未进入G5。
 - 证据基线：sources/claim-ledgers/01-G.csv 与 reviews/01-G-g2-claim-verification.md。
 - 原则：学生正文只使用G2已核证的直接/限定支持或明确标注的有限综合推论；历史投教材料仅作一般概念辅助；不扩展G2排除项。
