@@ -24,8 +24,8 @@
 
 <rect x="555" y="230" width="390" height="105" rx="14" class="service"/>
 <text x="750" y="270" text-anchor="middle" class="h">证券公司</text><text x="750" y="302" text-anchor="middle" class="b">在获准业务范围内提供承销、经纪等服务</text>
-<path d="M395 282 H548" class="dash"/><text x="470" y="258" text-anchor="middle" class="s">承销等服务</text>
-<path d="M1100 282 H952" class="dash"/><text x="1025" y="258" text-anchor="middle" class="s">经纪等服务</text>
+<path d="M548 282 H402" class="dash"/><text x="470" y="258" text-anchor="middle" class="s">承销等服务</text>
+<path d="M952 282 H1098" class="dash"/><text x="1025" y="258" text-anchor="middle" class="s">经纪等服务</text>
 
 <rect x="105" y="425" width="370" height="125" rx="14" class="node"/>
 <text x="290" y="465" text-anchor="middle" class="h">证券交易所</text><text x="290" y="497" text-anchor="middle" class="b">提供场所和设施，依法组织、监督交易</text><text x="290" y="525" text-anchor="middle" class="b">并实行自律管理</text>
@@ -38,7 +38,7 @@
 <path d="M475 487 H557" class="dash"/><text x="516" y="465" text-anchor="middle" class="s">交易与登记结算衔接</text>
 <path d="M1020 550 V580 H290 V558" class="dash"/>
 <path d="M1020 580 H750 V558" class="dash"/>
-<path d="M1020 580 H1210 V558" class="dash"/>
+
 <text x="750" y="615" text-anchor="middle" class="s">依法监管关系示意；不是资金或证券权利转移箭头</text>
 <text x="750" y="650" text-anchor="middle" class="s">各机构具体业务范围、资格和处理方式，以现行法律法规及适用业务规则为准</text>
 
