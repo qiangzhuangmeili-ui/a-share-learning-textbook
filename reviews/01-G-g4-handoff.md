@@ -17,11 +17,11 @@
 
 ## 本次实际创建/修改文件
 
-1. lessons/unit-01/01-G.md：bfaecfecb9e2415e9d30923c61651dcd7d53b937。
+1. lessons/unit-01/01-G.md：e3d94b5529aefa4e81cfb5856e3433dc58e938a6。
 2. lessons/unit-01/assets/01-G-financing-relations.svg：7121633c9a5e6bd3b6941489c5e706e8e189bd9f。
 3. lessons/unit-01/assets/01-G-market-roles.svg：d6844ffdbbfd9071487afdedf151ec0b86411eda。
 4. reviews/01-G-g4-source-map.md：e843440387c9edff08ee0d0a7e93a5d6cab2a576；包含学生正文、两张图的blob SHA及G2 claim-source映射。
-5. reviews/01-G-g4-self-audit.md：cc94fc923157f4af2d8a42d576f07ce194eea7e3；作者自检报告。
+5. reviews/01-G-g4-self-audit.md：d77b4afbdd2e516fa7615e5a29b80f990ea2c6ce；作者自检报告。
 6. reviews/01-G-g4-handoff.md：本交接单。
 7. docs/WORK_QUEUE.md：更新01-G当前门禁状态。
 8. lessons/unit-01/README.md：更新01-G状态。
@@ -82,3 +82,9 @@
 - 按用户补充的六项标准复核正文叙事、澄岳/临江案例分工、G2证据边界、两张图、G3时间/节点和G5隔离。未发现新的G4范围阻断项。
 - 原始`01_g.md`未在当前项目文件/Library检索中找到；不能声称已逐句与Gemini底稿作差异比较。独立G6审稿、法律专业意见、真实学员试学/计时仍未开展。
 - 当前自检报告blob SHA：`cc94fc923157f4af2d8a42d576f07ce194eea7e3`；当前主张—证据映射blob SHA：`e843440387c9edff08ee0d0a7e93a5d6cab2a576`；当前学生正文blob SHA：`bfaecfecb9e2415e9d30923c61651dcd7d53b937`。
+
+
+## G2排除边界定向修订
+
+- 风险表中原“不能把价格变化直接说成已经卖出后的损失”虽是否定句，仍涉及G2明确排除的已实现/未实现损益区分；现已删除，只保留G2支持的持仓市场价值变化及概率/损失上限边界。
+- 当前学生正文blob SHA：`e3d94b5529aefa4e81cfb5856e3433dc58e938a6`；当前作者自检报告blob SHA：`d77b4afbdd2e516fa7615e5a29b80f990ea2c6ce`。
