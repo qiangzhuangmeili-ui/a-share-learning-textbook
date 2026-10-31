@@ -20,8 +20,8 @@
 1. lessons/unit-01/01-G.md：e3d94b5529aefa4e81cfb5856e3433dc58e938a6。
 2. lessons/unit-01/assets/01-G-financing-relations.svg：7121633c9a5e6bd3b6941489c5e706e8e189bd9f。
 3. lessons/unit-01/assets/01-G-market-roles.svg：d6844ffdbbfd9071487afdedf151ec0b86411eda。
-4. reviews/01-G-g4-source-map.md：e843440387c9edff08ee0d0a7e93a5d6cab2a576；包含学生正文、两张图的blob SHA及G2 claim-source映射。
-5. reviews/01-G-g4-self-audit.md：d77b4afbdd2e516fa7615e5a29b80f990ea2c6ce；作者自检报告。
+4. reviews/01-G-g4-source-map.md：772cf6f8da3e5a26948e723418d06ea43894f37a；包含学生正文、两张图的blob SHA及G2 claim-source映射。
+5. reviews/01-G-g4-self-audit.md：b5f5a167507f7cb8fbb4c80c693025bd78f85ede；作者自检报告。
 6. reviews/01-G-g4-handoff.md：本交接单。
 7. docs/WORK_QUEUE.md：更新01-G当前门禁状态。
 8. lessons/unit-01/README.md：更新01-G状态。
@@ -88,3 +88,5 @@
 
 - 风险表中原“不能把价格变化直接说成已经卖出后的损失”虽是否定句，仍涉及G2明确排除的已实现/未实现损益区分；现已删除，只保留G2支持的持仓市场价值变化及概率/损失上限边界。
 - 当前学生正文blob SHA：`e3d94b5529aefa4e81cfb5856e3433dc58e938a6`；当前作者自检报告blob SHA：`d77b4afbdd2e516fa7615e5a29b80f990ea2c6ce`。
+
+- 最终主张—证据映射blob SHA：`772cf6f8da3e5a26948e723418d06ea43894f37a`。
