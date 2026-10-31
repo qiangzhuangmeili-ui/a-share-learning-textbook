@@ -79,13 +79,13 @@
 <text x="595" y="1125" text-anchor="middle" class="nt">市场交易活动</text><text x="595" y="1153" text-anchor="middle" class="sm">交易参与者</text>
 
 <path d="M955 957 V1082" class="reg"/>
-<text x="955" y="1024" text-anchor="middle" class="lab">依法行政监管</text>
+<text x="1020" y="1024" text-anchor="middle" class="lab">依法行政监管</text>
 <rect x="805" y="1090" width="300" height="86" rx="12" class="node"/>
 <text x="955" y="1125" text-anchor="middle" class="nt">证券市场</text><text x="955" y="1153" text-anchor="middle" class="sm">市场参与者</text>
 
-<path d="M1345 957 V1082" class="service"/>
-<text x="1345" y="1010" text-anchor="middle" class="lab">登记、存管、过户</text>
-<text x="1345" y="1033" text-anchor="middle" class="lab">及相关清算交收</text>
+<path d="M1305 957 V1082" class="service"/>
+<text x="1420" y="1010" text-anchor="middle" class="lab">登记、存管、过户</text>
+<text x="1420" y="1033" text-anchor="middle" class="lab">及相关清算交收</text>
 <rect x="1165" y="1090" width="360" height="86" rx="12" class="node"/>
 <text x="1345" y="1125" text-anchor="middle" class="nt">证券账户持有人</text><text x="1345" y="1153" text-anchor="middle" class="sm">相关证券登记结算业务</text>
 
