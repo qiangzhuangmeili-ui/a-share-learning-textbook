@@ -4,7 +4,7 @@
 - 仓库/分支：qiangzhuangmeili-ui/a-share-learning-textbook / lesson/01-G
 - Issue/PR：[#74](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/74) / [#75](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/75)
 - G0/G1/G2：均已按相应门禁签收；G2为Pass with explicit exclusions。
-- 当前阶段：**G3蓝图初稿已提交；内部自查通过；待项目负责人采纳。**
+- 当前阶段：**G3-pass；项目负责人2026-10-31已采纳；已准入G4。**
 
 ## 本轮交付
 
@@ -22,14 +22,11 @@
 
 ## 当前未解决事项
 
-项目负责人需确认：
-1. 是否采纳Q01/Q02先形成、Q03 30分钟独立测评的安排。
-2. 是否将E02→G01、D02→G01、F02→G02三条related_to候选交由图谱角色审核。
-3. 是否认可Q03评分维度及关键错误候选，供G5细化。
+项目负责人已于2026-10-31采纳G3蓝图，Q01/Q02先形成、Q03 30分钟独立测评的安排及评分维度建议获准作为G4/G5基础。三条related_to候选边仍未被采纳为正式图谱关系，保持待图谱角色审核。
 
 ## 下一步与限制
 
-- **下一步角色：项目负责人审阅G3蓝图。** 负责人采纳后，才进入G4撰写学生版正文与原创图示。
+- **下一步角色：中文教材作者（G4）。** 按已采纳蓝图撰写可脱离AI阅读的学生正文与原创图示。
 - G4撰稿角色Prompt的实际路径应在`prompts/roles/README.md`中确认后再读取，不预设文件名。
 - 本轮未撰写学生正文、正式题面、标准答案或教师评分密钥。
 - PR #75保持Open/Draft；不合并main、不公开仓库、不创建Release。
