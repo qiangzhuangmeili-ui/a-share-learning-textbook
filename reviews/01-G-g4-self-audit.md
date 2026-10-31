@@ -10,9 +10,9 @@
 
 |文件|本轮blob SHA|用途|
 |---|---|---|
-|lessons/unit-01/01-G.md|7d4115909bb246480e3ef08786023f64e831bb96|学生正文；Gemini表达风格整合与G2/G3修订版|
+|lessons/unit-01/01-G.md|8c3e190432d5762c7642c5b8e79ed88d934f0558|学生正文；Gemini表达风格整合与G2/G3修订版|
 |lessons/unit-01/assets/01-G-financing-relations.svg|7121633c9a5e6bd3b6941489c5e706e8e189bd9f|企业融资—证券发行—二级市场—机构分工图|
-|lessons/unit-01/assets/01-G-market-roles.svg|7939be809540ee8823fd77d92f8adab3d00fe037|存款、普通股、公司债券、ETF份额权利层级图|
+|lessons/unit-01/assets/01-G-market-roles.svg|d6844ffdbbfd9071487afdedf151ec0b86411eda|存款、普通股、公司债券、ETF份额权利层级图|
 |reviews/01-G-g4-source-map.md|a99f7b3895a294d370df014e65d8df083d7851ef|学生正文主张—证据映射|
 
 ## 2. 结构与教学蓝图自检
@@ -50,7 +50,7 @@
 - 三个锚点在正文中各出现1次，并与curriculum/nodes-01.csv中的anchor路径匹配。
 - 正文引用编号[1]—[14]均有对应参考资料条目；未发现缺失编号。
 - 两张SVG均在正文以相对路径嵌入；没有Google搜索占位链接。
-- 两张SVG含title与desc；第一张图图例只解释实际存在的蓝/绿箭头，底部机构卡片不暗示资金顺序；第二张图增加权利关系箭头及语义说明。
+- 两张SVG含title与desc；第一张图图例只解释实际存在的蓝/绿箭头，底部机构卡片不暗示资金顺序；第二张图以不同颜色箭头区分权利对象与基金对底层资产的持有关系，并标注箭头不表示现金支付路径。
 - SVG源文件的根元素、title/desc、闭合标签和箭头引用已检查；同版SVG用Inkscape导出预览并进行人工视觉抽查，中文字体可读。
 - 学生正文未出现claim ID、source ID、G0—G7、PR/Issue或角色提示等编辑标签。
 - 未出现正式Q03题面、教师答案或评分密钥；临江练习与正式单元测评边界已写明。
