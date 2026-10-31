@@ -13,7 +13,7 @@
 |lessons/unit-01/01-G.md|8c3e190432d5762c7642c5b8e79ed88d934f0558|学生正文；Gemini表达风格整合与G2/G3修订版|
 |lessons/unit-01/assets/01-G-financing-relations.svg|7121633c9a5e6bd3b6941489c5e706e8e189bd9f|企业融资—证券发行—二级市场—机构分工图|
 |lessons/unit-01/assets/01-G-market-roles.svg|d6844ffdbbfd9071487afdedf151ec0b86411eda|存款、普通股、公司债券、ETF份额权利层级图|
-|reviews/01-G-g4-source-map.md|a99f7b3895a294d370df014e65d8df083d7851ef|学生正文主张—证据映射|
+|reviews/01-G-g4-source-map.md|ea103fea5247d4b0dd6db2e1e18f927a4b5ab438|学生正文主张—证据映射|
 
 ## 2. 结构与教学蓝图自检
 
@@ -59,7 +59,7 @@
 ## 6. 工程状态与未完成事项
 
 - PR #75仍为Open/Draft，仓库保持Private；没有合并main、公开仓库或创建Release。
-- 最新可见Actions运行#41179313100对应旧提交bc62dc4cf4ed015c75a18e989cd3291a89c2695c；job为failure、runner_id=0、无执行步骤。它不是当前学生正文SHA的成功验证。当前HEAD没有可证明成功的CI结果，**不宣称CI通过**。
+- 历史Actions运行#41179313100对应旧提交bc62dc4cf4ed015c75a18e989cd3291a89c2695c；job为failure、runner_id=0、无执行步骤。该运行不是当前G4候选稿的成功验证。本次G4静态自检未执行CI，**不宣称CI通过**；后续工程/发布检查按G7执行。
 - 本轮未执行G7 HTML/PDF/离线包构建、manifest、版权发行检查；这些留在G7。
 - 本轮未进行独立G6逐段审稿、持证法律专业意见或真实零基础学员试学/计时；不得将作者自检冒充上述工作。
 
@@ -68,3 +68,23 @@
 **G4作者交付包完整，作者自检通过；等待项目负责人审阅。**
 
 这不等于负责人签署G4-Pass，也不等于G5、G6或G7通过。负责人确认教材内容与结构后，才启动G5；教师答案与评分密钥仍须放在独立私有位置。
+
+
+## 8. 2026-10-31 补充静态复核
+
+本轮重新读取 `lesson/01-G` 分支中的实际文件，对原自检记录进行版本和结构复核。此前第1节记录的 `01-G-g4-source-map.md` SHA 已更正为当前实际blob SHA：`ea103fea5247d4b0dd6db2e1e18f927a4b5ab438`。
+
+### 复核结果
+
+- 学生正文blob SHA仍为 `8c3e190432d5762c7642c5b8e79ed88d934f0558`；两张SVG分别为 `7121633c9a5e6bd3b6941489c5e706e8e189bd9f`、`d6844ffdbbfd9071487afdedf151ec0b86411eda`。
+- G2 claim ledger共49条映射、40个不同的原子主张ID；G4 source map引用的19个不同claim ID均能在ledger中找到。
+- 三个稳定锚点 `node-K-01-G-01/02/03` 在正文中各出现一次，且与 `curriculum/nodes-01.csv` 对应行的anchor路径完全一致。
+- 两个正文相对图片路径均存在；正文引用编号[1]—[14]均至少出现一次，并各有对应的参考资料条目。
+- 两张SVG均有单一根svg元素、title和desc；ID无重复，marker-end引用均能找到对应定义，标签配对检查通过，未发现外部图片嵌入。此项是源文件结构检查，不等同于浏览器、真机或读屏器测试。
+- 学生正文可见文本未泄漏G0—G7、PR/Issue、claim/source内部编号；没有提前展示正式Q03题面、教师答案或评分密钥。正文明确说明正式测评材料另行提供。
+- `curriculum/nodes-01.csv`、`curriculum/edges-01.csv`、`curriculum/lesson-map-01.csv`未修改，当前读取SHA分别为 `35e65cefca4b2bf91d568af3c245ce741b46531f`、`6fdaab5bf4bffa77b0e42ed8049464a8a75f5832`、`91cccefab4093b9ed79bb12a23521dda39dab0be`。
+- 对商业银行法、公司法及证监会令第222号的官方页面进行了可访问性与标题/日期抽查；未新增金融或法律主张，也未改变G2证据边界。
+
+### 本轮结论
+
+本轮发现并修正的唯一版本问题是source-map SHA记录过期。未发现新的G4范围内内容或结构阻断项。**G4作者交付包及作者自检通过；项目负责人审阅仍待完成。G5不启动，G6/G7不作通过声明。**
