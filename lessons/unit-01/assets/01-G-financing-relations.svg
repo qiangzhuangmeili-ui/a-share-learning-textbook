@@ -1,86 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1010" viewBox="0 0 1600 1010" role="img" aria-labelledby="title desc">
-<title id="title">四种典型融资与交易活动的资金和权利关系</title>
-<desc id="desc">四个并列区域分别展示银行贷款、新股发行、公司债券发行和普通二级市场交易。银行贷款中的储户与银行、银行与借款企业是两组不同合同关系；新股和债券发行由投资者向发行人提供资金并取得相应证券权利；二级市场交易由买方向卖方支付价款并取得已发行证券。图中不表示账户级资金划转。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">从企业资金缺口到证券交易：金融市场全链条关系图</title>
+<desc id="desc">图示企业通过银行贷款或证券发行取得资金。银行路径中储户与银行、银行与企业是两组不同合同关系。证券发行路径中投资者认购新股或公司债券，发行人取得资金。证券发行后，二级市场买方支付价款给卖方并取得已发行证券，发行人通常不取得该笔交易价款。证券公司提供服务，交易所组织交易并实行自律管理，中国证监会依法监管，中国结算办理相应登记结算。ETF投资者直接持有基金份额，基金持有底层证券。</desc>
 <defs>
-  <marker id="arrowBlue" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#2563a6"/></marker>
-  <marker id="arrowGreen" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#23836a"/></marker>
-  <marker id="arrowOrange" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#b86b25"/></marker>
-  <style>
-    .bg{fill:#f5f7fa}.title{font:700 34px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#18334d}.sub{font:18px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#526578}
-    .panel{fill:#fff;stroke:#ccd6e0;stroke-width:2}.head{font:700 23px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#18334d}
-    .node{fill:#eef4fa;stroke:#7993ac;stroke-width:2}.node2{fill:#edf7f3;stroke:#72a997;stroke-width:2}
-    .nt{font:700 20px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#20384e}.small{font:16px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#4b5e70}
-    .lab{font:16px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#27435c;font-weight:600}
-    .money{stroke:#2563a6;stroke-width:4;fill:none;marker-end:url(#arrowBlue)}.right{stroke:#23836a;stroke-width:4;fill:none;marker-end:url(#arrowGreen)}.obligation{stroke:#b86b25;stroke-width:3.5;fill:none;marker-end:url(#arrowOrange)}
-    .note{fill:#fff8eb;stroke:#dfbd8e;stroke-width:1.5}.foot{font:16px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#526578}
-  </style>
+ <marker id="blue" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12z" fill="#2563a6"/></marker>
+ <marker id="green" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12z" fill="#21846b"/></marker>
+ <marker id="orange" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12z" fill="#b86b25"/></marker>
+ <marker id="purple" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12z" fill="#8061a2"/></marker>
+ <style>
+ .bg{fill:#f4f7fa}.title{font:700 34px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#18334d}.sub{font:18px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#566a7c}
+ .panel{fill:#fff;stroke:#cbd6e0;stroke-width:2}.head{font:700 23px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#18334d}
+ .node{fill:#edf4fa;stroke:#7894ae;stroke-width:2}.nodeg{fill:#edf7f3;stroke:#70a793;stroke-width:2}.nodeo{fill:#fff5e9;stroke:#d2a06c;stroke-width:2}.nodep{fill:#f3eff8;stroke:#9b83b5;stroke-width:2}
+ .nt{font:700 20px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#20384e}.sm{font:16px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#4c6072}.lab{font:600 16px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#29465e}
+ .money{stroke:#2563a6;stroke-width:4;fill:none;marker-end:url(#blue)}.right{stroke:#21846b;stroke-width:4;fill:none;marker-end:url(#green)}.service{stroke:#8061a2;stroke-width:3;stroke-dasharray:9 7;fill:none;marker-end:url(#purple)}.reg{stroke:#b86b25;stroke-width:3;stroke-dasharray:4 7;fill:none;marker-end:url(#orange)}
+ .note{fill:#fff9ee;stroke:#dfbf91;stroke-width:1.5}.foot{font:15px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#566a7c}
+ </style>
 </defs>
-<rect class="bg" width="1600" height="1010"/>
-<text x="60" y="66" class="title">四种典型活动：资金流向与权利关系不能混为一谈</text>
-<text x="60" y="103" class="sub">先看谁提供资金、谁取得资金，再看出资者获得什么权利</text>
+<rect width="1600" height="1120" class="bg"/>
+<text x="55" y="62" class="title">一笔资金如何走完金融市场？</text>
+<text x="55" y="98" class="sub">先看资金从哪里来，再看投资者取得什么权利，以及发行后的证券如何流通</text>
 
-<rect x="40" y="145" width="365" height="755" rx="18" class="panel"/>
-<text x="65" y="190" class="head">一、银行贷款</text>
-<rect x="105" y="225" width="235" height="86" rx="12" class="node"/>
-<text x="222" y="260" text-anchor="middle" class="nt">储户</text><text x="222" y="287" text-anchor="middle" class="small">存款人</text>
-<rect x="105" y="430" width="235" height="86" rx="12" class="node2"/>
-<text x="222" y="465" text-anchor="middle" class="nt">商业银行</text><text x="222" y="492" text-anchor="middle" class="small">存款业务 / 贷款业务</text>
-<rect x="105" y="690" width="235" height="86" rx="12" class="node"/>
-<text x="222" y="725" text-anchor="middle" class="nt">借款企业</text><text x="222" y="752" text-anchor="middle" class="small">借款人</text>
-<path d="M222 311 V425" class="money"/>
-<text x="238" y="370" class="lab">存款关系</text>
-<path d="M178 516 V685" class="money"/>
-<text x="65" y="592" class="lab">贷款资金</text>
-<path d="M270 690 V522" class="obligation"/>
-<text x="280" y="610" class="lab">按合同还本付息</text>
-<rect x="64" y="810" width="317" height="63" rx="10" class="note"/>
-<text x="222" y="836" text-anchor="middle" class="small">两组不同合同关系</text>
-<text x="222" y="858" text-anchor="middle" class="small">不表示某笔存款逐元转贷</text>
+<rect x="45" y="130" width="1510" height="340" rx="18" class="panel"/>
+<text x="75" y="173" class="head">一、企业取得资金：银行贷款与证券发行是不同路径</text>
+<rect x="85" y="225" width="245" height="92" rx="12" class="node"/>
+<text x="207" y="262" text-anchor="middle" class="nt">储户</text><text x="207" y="291" text-anchor="middle" class="sm">资金盈余方</text>
+<rect x="465" y="225" width="245" height="92" rx="12" class="nodeg"/>
+<text x="587" y="262" text-anchor="middle" class="nt">商业银行</text><text x="587" y="291" text-anchor="middle" class="sm">吸收存款 / 发放贷款</text>
+<rect x="850" y="225" width="280" height="92" rx="12" class="nodeg"/>
+<text x="990" y="262" text-anchor="middle" class="nt">融资企业</text><text x="990" y="291" text-anchor="middle" class="sm">借款人 / 发行人</text>
+<path d="M330 270 H458" class="money"/><text x="394" y="247" text-anchor="middle" class="lab">存款关系</text>
+<path d="M710 270 H843" class="money"/><text x="777" y="247" text-anchor="middle" class="lab">贷款资金</text>
+<path d="M843 307 H718" class="right"/><text x="780" y="338" text-anchor="middle" class="lab">按合同偿还本息</text>
+<rect x="1200" y="220" width="290" height="104" rx="12" class="nodeo"/>
+<text x="1345" y="257" text-anchor="middle" class="nt">重要边界</text><text x="1345" y="285" text-anchor="middle" class="sm">储户—银行、银行—企业</text><text x="1345" y="309" text-anchor="middle" class="sm">是两组不同合同关系</text>
+<rect x="465" y="365" width="245" height="72" rx="12" class="node"/>
+<text x="587" y="394" text-anchor="middle" class="nt">证券投资者</text><text x="587" y="420" text-anchor="middle" class="sm">认购新发行证券</text>
+<path d="M710 388 H843" class="money"/><text x="777" y="366" text-anchor="middle" class="lab">认购资金</text>
+<path d="M843 420 H710" class="right"/><text x="777" y="453" text-anchor="middle" class="lab">新股 / 公司债券</text>
+<text x="990" y="394" text-anchor="middle" class="sm">公司取得发行资金</text>
+<text x="990" y="420" text-anchor="middle" class="sm">投资者取得股东权利或债权</text>
 
-<rect x="425" y="145" width="365" height="755" rx="18" class="panel"/>
-<text x="450" y="190" class="head">二、发行新的普通股</text>
-<rect x="480" y="340" width="255" height="95" rx="12" class="node"/>
-<text x="607" y="377" text-anchor="middle" class="nt">投资者</text><text x="607" y="407" text-anchor="middle" class="small">认购新股</text>
-<rect x="480" y="610" width="255" height="95" rx="12" class="node2"/>
-<text x="607" y="647" text-anchor="middle" class="nt">发行公司</text><text x="607" y="677" text-anchor="middle" class="small">取得筹资资金</text>
-<path d="M555 435 V605" class="money"/>
-<text x="570" y="510" class="lab">认购资金</text>
-<path d="M665 610 V440" class="right"/>
-<text x="680" y="535" class="lab">股份及股东权利</text>
-<rect x="450" y="770" width="315" height="92" rx="10" class="note"/>
-<text x="607" y="802" text-anchor="middle" class="small">普通股代表权益</text>
-<text x="607" y="829" text-anchor="middle" class="small">不形成固定到期本息支付义务</text>
+<rect x="45" y="495" width="1510" height="270" rx="18" class="panel"/>
+<text x="75" y="538" class="head">二、证券发行后：已发行证券可以在投资者之间转让</text>
+<rect x="145" y="590" width="300" height="100" rx="12" class="node"/>
+<text x="295" y="630" text-anchor="middle" class="nt">卖方投资者</text><text x="295" y="660" text-anchor="middle" class="sm">转让已持有证券</text>
+<rect x="1155" y="590" width="300" height="100" rx="12" class="node"/>
+<text x="1305" y="630" text-anchor="middle" class="nt">买方投资者</text><text x="1305" y="660" text-anchor="middle" class="sm">取得已发行证券</text>
+<path d="M445 615 H1148" class="right"/><text x="795" y="595" text-anchor="middle" class="lab">已发行证券转让</text>
+<path d="M1155 670 H452" class="money"/><text x="800" y="710" text-anchor="middle" class="lab">交易价款由买方支付给卖方</text>
+<rect x="570" y="720" width="460" height="35" rx="9" class="note"/>
+<text x="800" y="744" text-anchor="middle" class="sm">普通二级市场交易通常不是发行人当次新增融资</text>
 
-<rect x="810" y="145" width="365" height="755" rx="18" class="panel"/>
-<text x="835" y="190" class="head">三、发行一般公司债券</text>
-<rect x="865" y="340" width="255" height="95" rx="12" class="node"/>
-<text x="992" y="377" text-anchor="middle" class="nt">投资者</text><text x="992" y="407" text-anchor="middle" class="small">认购公司债券</text>
-<rect x="865" y="610" width="255" height="95" rx="12" class="node2"/>
-<text x="992" y="647" text-anchor="middle" class="nt">发行公司</text><text x="992" y="677" text-anchor="middle" class="small">取得筹资资金</text>
-<path d="M940 435 V605" class="money"/>
-<text x="955" y="510" class="lab">认购资金</text>
-<path d="M1050 610 V440" class="right"/>
-<text x="1065" y="535" class="lab">债券及债权</text>
-<rect x="835" y="770" width="315" height="92" rx="10" class="note"/>
-<text x="992" y="802" text-anchor="middle" class="small">债券约定按期还本付息</text>
-<text x="992" y="829" text-anchor="middle" class="small">约定不等于保证实际兑付</text>
+<rect x="45" y="790" width="1510" height="245" rx="18" class="panel"/>
+<text x="75" y="832" class="head">三、机构分工：服务、交易组织、监管和登记结算不是同一件事</text>
+<rect x="85" y="875" width="250" height="105" rx="12" class="nodep"/>
+<text x="210" y="915" text-anchor="middle" class="nt">证券公司</text><text x="210" y="946" text-anchor="middle" class="sm">承销 / 经纪等服务</text>
+<rect x="450" y="875" width="250" height="105" rx="12" class="node"/>
+<text x="575" y="915" text-anchor="middle" class="nt">证券交易所</text><text x="575" y="946" text-anchor="middle" class="sm">组织交易 / 自律管理</text>
+<rect x="815" y="875" width="250" height="105" rx="12" class="nodeo"/>
+<text x="940" y="915" text-anchor="middle" class="nt">中国证监会</text><text x="940" y="946" text-anchor="middle" class="sm">依法监督管理证券市场</text>
+<rect x="1180" y="875" width="300" height="105" rx="12" class="nodeg"/>
+<text x="1330" y="915" text-anchor="middle" class="nt">中国结算</text><text x="1330" y="946" text-anchor="middle" class="sm">登记 / 存管 / 过户 / 清算交收</text>
+<path d="M335 927 H442" class="service"/><path d="M700 927 H807" class="reg"/><path d="M1065 927 H1172" class="service"/>
+<text x="800" y="1010" text-anchor="middle" class="foot">箭头为职责衔接示意，不代表资金流向，也不是完整业务流程</text>
 
-<rect x="1195" y="145" width="365" height="755" rx="18" class="panel"/>
-<text x="1220" y="190" class="head">四、普通二级市场交易</text>
-<rect x="1250" y="340" width="255" height="95" rx="12" class="node"/>
-<text x="1377" y="377" text-anchor="middle" class="nt">买方投资者</text><text x="1377" y="407" text-anchor="middle" class="small">取得已发行证券</text>
-<rect x="1250" y="610" width="255" height="95" rx="12" class="node2"/>
-<text x="1377" y="647" text-anchor="middle" class="nt">卖方投资者</text><text x="1377" y="677" text-anchor="middle" class="small">转让已持有证券</text>
-<path d="M1300 435 V605" class="money"/>
-<text x="1315" y="510" class="lab">交易价款</text>
-<path d="M1455 610 V440" class="right"/>
-<text x="1470" y="535" class="lab">已发行证券</text>
-<rect x="1220" y="770" width="315" height="92" rx="10" class="note"/>
-<text x="1377" y="802" text-anchor="middle" class="small">通常不是发行人当次新增融资</text>
-<text x="1377" y="829" text-anchor="middle" class="small">清算交收按适用规则办理</text>
-
-<rect x="60" y="925" width="28" height="7" fill="#2563a6"/><text x="100" y="934" class="foot">资金或合同关系</text>
-<rect x="300" y="925" width="28" height="7" fill="#23836a"/><text x="340" y="934" class="foot">证券或权利关系</text>
-<rect x="600" y="925" width="28" height="7" fill="#b86b25"/><text x="640" y="934" class="foot">偿付义务方向</text>
-<text x="60" y="974" class="foot">注：本图为教学示意，不是个人账户资金划转图，也不替代具体证券业务规则。</text>
+<text x="55" y="1070" class="foot">图例：蓝色实线＝资金或合同关系；绿色实线＝证券或权利关系；紫色虚线＝服务/业务衔接；橙色点划线＝监管或自律关系。</text>
 </svg>
