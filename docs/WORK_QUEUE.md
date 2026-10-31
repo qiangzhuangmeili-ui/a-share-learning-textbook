@@ -29,7 +29,7 @@
 
 | 顺序 | 课程 | 当前状态 | 下一步 |
 |---|---|---|---|
-| 1 | 01-G《知识整合与综合验收》 | Issue [#74](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/74) 已建立；分支`lesson/01-G`；主PR [#75](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/75) Open/Draft；G0/G1/G2均已按门禁签收；**G3-pass：项目负责人2026-10-31已采纳，准入G4** | G2台账49条claim-source映射、40个原子主张；风险承担主体与有来源支持的损失路径已核证，01-A/01-B/01-E冻结术语已复核。G3蓝图明确三节点目标、先修阅读、示范—引导—独立应用、60分钟安排及G03不重复制作作品的处理；图谱候选边仅建议、未改图。G3蓝图已获负责人采纳；收到负责人关于结构重复和情境迁移不足的反馈后，已整合用户提供的Gemini中文稿，完成学生正文、两张SVG、G2主张—证据映射和作者自检；自检通过，待负责人审阅。澄岳案例承担完整示范，临江案例仅为Q02迁移练习，G5正式测评另用第三个陌生情境。保持G0范围、60分钟预算和稳定节点ID不变 |
+| 1 | 01-G《知识整合与综合验收》 | Issue [#74](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/74) 已建立；分支`lesson/01-G`；主PR [#75](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/75) Open/Draft；G0/G1/G2按门禁签收；G3由负责人采纳；G4作者交付与自检完成；**G5作者侧交付完成，独立审阅待进行** | G2台账49条claim-source映射、40个原子主张；G3冻结三个节点、正式题号和15+15+30分钟预算。G4学生正文及两张SVG已提交，负责人于2026-10-31明确指示以正文SHA e3d94b5529aefa4e81cfb5856e3433dc58e938a6启动G5。G5学生练习与6张自检卡已提交；Q01澄岳关系图、Q02临江融资分析、Q03景澜全新情境；教师答案与评分合同及9份虚构回归案例存于独立Private教师库PR #3。静态自检通过，独立题目/评分合同审阅待进行；G6/G7未启动。稳定节点ID、G0范围和课程图谱未修改 |
 | 2 | 02《股票所有权与投资回报》 | 尚未启动 | 01-G按G0—G7完成后，按课程计划创建02的G0 Issue和主分支 |
 | 3 | 03—39 | 尚未启动或按各自Issue记录 | 逐课启动，不提前虚构整套图谱、来源核证或审稿通过状态 |
 
