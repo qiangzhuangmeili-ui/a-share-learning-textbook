@@ -13,7 +13,7 @@
 |lessons/unit-01/01-G.md|e3d94b5529aefa4e81cfb5856e3433dc58e938a6|学生正文；Gemini表达风格整合与G2/G3修订版|
 |lessons/unit-01/assets/01-G-financing-relations.svg|7121633c9a5e6bd3b6941489c5e706e8e189bd9f|企业融资—证券发行—二级市场—机构分工图|
 |lessons/unit-01/assets/01-G-market-roles.svg|d6844ffdbbfd9071487afdedf151ec0b86411eda|存款、普通股、公司债券、ETF份额权利层级图|
-|reviews/01-G-g4-source-map.md|e843440387c9edff08ee0d0a7e93a5d6cab2a576|学生正文主张—证据映射|
+|reviews/01-G-g4-source-map.md|772cf6f8da3e5a26948e723418d06ea43894f37a|学生正文主张—证据映射|
 
 ## 2. 结构与教学蓝图自检
 
