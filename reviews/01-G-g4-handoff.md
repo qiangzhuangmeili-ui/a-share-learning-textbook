@@ -1,37 +1,67 @@
-# 01-G｜G4结构重写版交接记录
+# 跨对话交接单｜01-G G4教材整合与自检
 
-- 日期：2026-10-31
-- 仓库/分支：qiangzhuangmeili-ui/a-share-learning-textbook / lesson/01-G
-- Issue/PR：#74 / #75
-- G0/G1/G2：已按门禁签收。
-- G3：项目负责人2026-10-31已采纳，G3-pass。
-- 当前阶段：**根据项目负责人反馈完成G4结构重写，等待负责人审阅；G5尚未启动。**
+- 对话角色/本次任务：总编辑；整合用户提供的Gemini中文修改稿、完成G4学生教材、原创图示复核、主张—证据映射与作者自检。
+- 日期/课号/节点ID：2026-10-31；01-G；K-01-G-01、K-01-G-02、K-01-G-03。
+- 仓库/分支/关联Issue或PR：qiangzhuangmeili-ui/a-share-learning-textbook；lesson/01-G；Issue #74；主PR #75（Open/Draft）。
 
-## 本轮交付
+## 实际已读取文件及SHA
 
-1. 学生正文：lessons/unit-01/01-G.md
-2. 全链条关系图：lessons/unit-01/assets/01-G-financing-relations.svg
-3. 投资者持有对象与权利层级图：lessons/unit-01/assets/01-G-market-roles.svg
-4. 主张—证据映射：reviews/01-G-g4-source-map.md
-5. 作者内部自查：reviews/01-G-g4-self-audit.md
+- 用户提供的Gemini文字底稿：01_g.md（会话上传文件，无GitHub blob SHA）。
+- blueprints/01-G-g3.md：93940c47d6d684f8c6ec299eb936eab4d70a261e。
+- sources/claim-ledgers/01-G.csv：6f04194df7c464a940ac064312c436cb757eb8f3。
+- reviews/01-G-g2-signoff.md：146e9c46fcd9bed54a4d047382b4e6525e85fc22。
+- docs/CONTENT_STANDARD.md、docs/SOURCE_POLICY.md、docs/GRAPH_SPEC.md、prompts/roles/04_TEXTBOOK_AUTHOR.md、prompts/roles/README.md。
+- curriculum/nodes-01.csv：35e65cefca4b2bf91d568af3c245ce741b46531f。
+- curriculum/edges-01.csv：6fdaab5bf4bffa77b0e42ed8049464a8a75f5832。
+- curriculum/lesson-map-01.csv：91cccefab4093b9ed79bb12a23521dda39dab0be。
 
-## 本轮重写
+## 本次实际创建/修改文件
 
-- 将叙事改为：企业资金缺口 → 融资路径与权利 → 机构分工 → 一级/二级市场 → 投资者持有的资产/权利 → 风险 → 全新情境迁移。
-- 将融资方式压缩到一张比较表，机构职责集中到一个章节，风险集中到一个表格；删除重复的分节复述、重复五步法和重复小结。
-- 保留澄岳主案例用于完整示范。
-- 增加完整的临江精密装备新情境，提供企业资金缺口、三种互为备选的融资方案、人物、二级市场交易、ETF、机构和风险事实，并要求学习者独立完成五项任务；30分钟任务含明确建议时间分配。
-- 两张图示改为一张全链条图和一张投资者持有权利层级图。
-- 保留G3冻结的15+15+30分钟、K-01-G-01/02/03锚点和Q-01-G-01/02/03题号；不修改nodes、edges、lesson-map。
+1. lessons/unit-01/01-G.md：7d4115909bb246480e3ef08786023f64e831bb96。
+2. lessons/unit-01/assets/01-G-financing-relations.svg：7121633c9a5e6bd3b6941489c5e706e8e189bd9f。
+3. lessons/unit-01/assets/01-G-market-roles.svg：7939be809540ee8823fd77d92f8adab3d00fe037。
+4. reviews/01-G-g4-source-map.md：包含学生正文、两张图的blob SHA及G2 claim-source映射。
+5. reviews/01-G-g4-self-audit.md：作者自检报告。
+6. reviews/01-G-g4-handoff.md：本交接单。
+7. docs/WORK_QUEUE.md：更新01-G当前门禁状态。
+8. lessons/unit-01/README.md：更新01-G状态。
 
-## 边界与状态
+## 工具执行结果
 
-- 学生案例均为教学假设；不提供教师答案。
-- 继续遵守G2排除项：不量化风险概率、最大损失、回收率或追偿时间；不作股债无条件风险排序；不引入流动性折价/额外等待机制。
-- 本轮自查不是独立G6审稿；未进行G7构建。
-- G5正式测评、评分rubric与教师答案尚未创建；教师答案仍须保存在用户指定的独立私有位置。
-- PR #75保持Open/Draft，仓库保持Private；不合并main、不公开、不创建Release。
+- 已通过GitHub连接器在原分支lesson/01-G更新上述文件；没有创建堆叠PR。
+- PR #75保持Open/Draft；没有合并main、改变仓库Private状态、创建Release或公开资料。
+- 没有修改nodes-01.csv、edges-01.csv、lesson-map-01.csv；其SHA与本轮读取值一致。
+- 没有生成或提交PDF/HTML/离线发行包；这些属于G7。
 
-## 下一步
+## 已证实事实及来源编号
 
-请项目负责人先审阅本版结构和新情境是否达到预期。负责人确认后再进入G5；G5应使用不同于澄岳和临江的第三个陌生情境作为正式Q03测评，以避免学习者背诵本教材案例。
+- 银行中介、存款/贷款关系、股权/债权、机构职责、证券发行与普通二级市场交易、ETF层级及风险概念均按G2台账映射。
+- 正文使用G2已核证的直接/限定支持或明确标注的有限综合推论；不扩展排除项。
+- 正文引用编号[1]—[14]均有对应参考资料；历史投教材料只作一般概念辅助。
+- 澄岳案例为完整示范；临江案例为15分钟Q02迁移练习，不是G5正式测评题面。G5应另用第三个未在教材出现的陌生案例。
+- 三个稳定节点锚点各出现一次，课程图谱文件未改。
+
+## 未核问题/假设/阻断错误
+
+- GitHub Actions最新可见运行#41179313100对应旧提交bc62dc4cf4ed015c75a18e989cd3291a89c2695c；job失败，runner_id=0且无步骤。当前HEAD没有可证明成功的自动化验证结果，不宣称CI通过。
+- 尚未进行独立G6审稿、持证法律专业意见或真实零基础学员试学/计时。
+- 来源许可未因页面可访问而视为再分发授权；仓库继续Private。
+- G5教师答案/评分密钥的独立私有保存位置仍待用户指定。
+
+## 校验命令及结果
+
+- GitHub文件读取与静态检查：三锚点各1次且与nodes-01.csv对应；14个引用编号均有正文引用和参考资料条目；两张SVG相对路径均存在；无Google搜索占位链接；编辑标签未泄漏到学生正文。
+- 主张映射检查：source-map中的claim_id均存在于01-G.csv。
+- SVG检查：根元素、title、desc、闭合标签及方向箭头引用检查通过；同版SVG使用Inkscape导出预览并人工视觉抽查，中文字体可读。
+- G2排除项复核：无流动性折价/额外等待机制、已实现/未实现损益、复合必然因果链、股债无条件排序或风险量化。
+- 学生资料检查：无正式Q03题面、教师答案或评分密钥。
+
+## 任务门禁
+
+**G4作者交付完成；作者自检通过；待项目负责人审阅。** 不宣称负责人签署G4-Pass，不宣称G5/G6/G7通过。
+
+## 下一角色、必读输入、仅允许完成的工作
+
+- 下一角色：项目负责人审阅G4学生正文、两张图、主张—证据映射与自检记录。
+- 必读：本交接单列出的G4四项核心文件、blueprints/01-G-g3.md、reviews/01-G-g2-signoff.md、sources/claim-ledgers/01-G.csv。
+- 负责人确认后才允许启动G5；G5需单独制作学生练习/验收卡/正式Q03测评，并把教师答案和评分密钥保存在独立私有位置。未经确认不进入G5。
