@@ -9,7 +9,7 @@
 - 用户提供的Gemini文字底稿：01_g.md（会话上传文件，无GitHub blob SHA）。
 - blueprints/01-G-g3.md：93940c47d6d684f8c6ec299eb936eab4d70a261e。
 - sources/claim-ledgers/01-G.csv：6f04194df7c464a940ac064312c436cb757eb8f3。
-- reviews/01-G-g2-signoff.md：146e9c46fcd9bed54a4d047382b4e6525e85fc22。
+- reviews/01-G-g2-signoff.md：6065e9da7cf974c5af9b2dbd5c9c04b2cd9bec3c。
 - docs/CONTENT_STANDARD.md、docs/SOURCE_POLICY.md、docs/GRAPH_SPEC.md、prompts/roles/04_TEXTBOOK_AUTHOR.md、prompts/roles/README.md。
 - curriculum/nodes-01.csv：35e65cefca4b2bf91d568af3c245ce741b46531f。
 - curriculum/edges-01.csv：6fdaab5bf4bffa77b0e42ed8049464a8a75f5832。
@@ -20,8 +20,8 @@
 1. lessons/unit-01/01-G.md：7d4115909bb246480e3ef08786023f64e831bb96。
 2. lessons/unit-01/assets/01-G-financing-relations.svg：7121633c9a5e6bd3b6941489c5e706e8e189bd9f。
 3. lessons/unit-01/assets/01-G-market-roles.svg：7939be809540ee8823fd77d92f8adab3d00fe037。
-4. reviews/01-G-g4-source-map.md：包含学生正文、两张图的blob SHA及G2 claim-source映射。
-5. reviews/01-G-g4-self-audit.md：作者自检报告。
+4. reviews/01-G-g4-source-map.md：a99f7b3895a294d370df014e65d8df083d7851ef；包含学生正文、两张图的blob SHA及G2 claim-source映射。
+5. reviews/01-G-g4-self-audit.md：71ee5f03d3cd0509c21faf4cf690ea2de341f83d；作者自检报告。
 6. reviews/01-G-g4-handoff.md：本交接单。
 7. docs/WORK_QUEUE.md：更新01-G当前门禁状态。
 8. lessons/unit-01/README.md：更新01-G状态。
