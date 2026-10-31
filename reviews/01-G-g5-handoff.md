@@ -14,7 +14,7 @@
 - 学生练习：assessment/unit-01/01-G.md — f6ae9c0a5c77b41fa83a64adf71416db55307ca1
 - 学生自检卡：cards/unit-01/01-G.json — a9be4acdd3235ef73ca12d6b1419e176cc4bd9f3
 - 题目—节点—证据映射：reviews/01-G-g5-item-map.md — 66da38eb3cb8fcdb8d2126ea775fd1b422578f0e
-- 作者静态自检：reviews/01-G-g5-check.md — 由本交接单所引用的最新提交提供
+- 作者静态自检：reviews/01-G-g5-check.md — f156bc604360a58f8fad5a5f2c3996567f2a1578
 - 本交接单：reviews/01-G-g5-handoff.md
 
 ### 独立Private教师资料库
