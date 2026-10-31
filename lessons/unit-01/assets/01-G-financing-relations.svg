@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
 <title id="title">从企业资金缺口到证券交易：金融市场全链条关系图</title>
-<desc id="desc">图示企业通过银行贷款或证券发行取得资金。银行路径中储户与银行、银行与企业是两组不同合同关系。证券发行路径中投资者认购新股或公司债券，发行人取得资金。证券发行后，二级市场买方支付价款给卖方并取得已发行证券，发行人通常不取得该笔交易价款。证券公司提供服务，交易所组织交易并实行自律管理，中国证监会依法监管，中国结算办理相应登记结算。ETF投资者直接持有基金份额，基金持有底层证券。</desc>
+<desc id="desc">图示企业通过银行贷款或证券发行取得资金。银行路径中储户与银行、银行与企业是两组不同合同关系。证券发行路径中投资者认购新股或公司债券，发行人取得资金。证券发行后，二级市场买方支付价款给卖方并取得已发行证券，发行人通常不取得该笔交易价款。底部卡片分别列示证券公司、证券交易所、中国证监会和中国结算的职责；卡片不表示机构依次传递资金。</desc>
 <defs>
  <marker id="blue" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12z" fill="#2563a6"/></marker>
  <marker id="green" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12z" fill="#21846b"/></marker>
@@ -63,5 +63,5 @@
 
 <text x="800" y="1010" text-anchor="middle" class="foot">机构职责并非依次流转；各机构按法律法规和业务规则分别履职</text>
 
-<text x="55" y="1070" class="foot">图例：蓝色实线＝资金或合同关系；绿色实线＝证券或权利关系；紫色虚线＝服务/业务衔接；橙色点划线＝监管或自律关系。</text>
+<text x="55" y="1070" class="foot">图例：蓝色实线箭头＝资金或合同关系；绿色实线箭头＝证券或权利关系。底部机构卡片分别列示职能，不表示机构间顺序或资金流。</text>
 </svg>
