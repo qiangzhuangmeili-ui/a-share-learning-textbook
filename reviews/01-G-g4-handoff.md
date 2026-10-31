@@ -21,7 +21,7 @@
 2. lessons/unit-01/assets/01-G-financing-relations.svg：7121633c9a5e6bd3b6941489c5e706e8e189bd9f。
 3. lessons/unit-01/assets/01-G-market-roles.svg：d6844ffdbbfd9071487afdedf151ec0b86411eda。
 4. reviews/01-G-g4-source-map.md：ea103fea5247d4b0dd6db2e1e18f927a4b5ab438；包含学生正文、两张图的blob SHA及G2 claim-source映射。
-5. reviews/01-G-g4-self-audit.md：210b9bd355a0c7e6d85a77ffd54060db00b8c5cb；作者自检报告。
+5. reviews/01-G-g4-self-audit.md：8ac1bb2d86ce71bd65acb115fa33d631074fdb78；作者自检报告。
 6. reviews/01-G-g4-handoff.md：本交接单。
 7. docs/WORK_QUEUE.md：更新01-G当前门禁状态。
 8. lessons/unit-01/README.md：更新01-G状态。
@@ -65,3 +65,11 @@
 - 下一角色：项目负责人审阅G4学生正文、两张图、主张—证据映射与自检记录。
 - 必读：本交接单列出的G4四项核心文件、blueprints/01-G-g3.md、reviews/01-G-g2-signoff.md、sources/claim-ledgers/01-G.csv。
 - 负责人确认后才允许启动G5；G5需单独制作学生练习/验收卡/正式Q03测评，并把教师答案和评分密钥保存在独立私有位置。未经确认不进入G5。
+
+
+## 2026-10-31 补充复核记录
+
+- 已更正G4自检报告中source-map blob SHA过期的问题；当前source map SHA为 `ea103fea5247d4b0dd6db2e1e18f927a4b5ab438`，更新后的自检报告blob SHA为 `8ac1bb2d86ce71bd65acb115fa33d631074fdb78`。
+- 复核49条claim-source映射、40个原子主张ID、source-map引用的19个claim ID、三个正文锚点、两张SVG路径、14项正文引用及SVG源文件结构；均通过本轮静态检查。
+- 本轮未执行CI、HTML/PDF构建或真实设备测试，不将其记为通过；这些仍按G7或后续实际使用验收处理。
+- 未发现新的G4阻断项；G4仍待项目负责人审阅，G5未启动。
