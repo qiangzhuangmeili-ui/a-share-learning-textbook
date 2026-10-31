@@ -2,9 +2,9 @@
 
 - 日期：2026-10-31
 - 学生正文：lessons/unit-01/01-G.md
-- 当前正文blob SHA：7d4115909bb246480e3ef08786023f64e831bb96
+- 当前正文blob SHA：8c3e190432d5762c7642c5b8e79ed88d934f0558
 - 全链条关系图blob SHA：7121633c9a5e6bd3b6941489c5e706e8e189bd9f
-- 权利层级图blob SHA：7939be809540ee8823fd77d92f8adab3d00fe037
+- 权利层级图blob SHA：d6844ffdbbfd9071487afdedf151ec0b86411eda
 - 文字底稿：用户提供的01_g.md；保留其自然、连贯的讲解语言和澄岳—临江案例结构，按G2/G3边界修订。
 - G4状态：作者交付完成；自检通过；等待项目负责人审阅；尚未进入G5。
 - 证据基线：sources/claim-ledgers/01-G.csv（49条映射、40个原子主张ID）及reviews/01-G-g2-signoff.md。
