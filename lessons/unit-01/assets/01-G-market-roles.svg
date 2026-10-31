@@ -2,12 +2,12 @@
 <title id="title">投资者持有的对象与权利层级</title>
 <desc id="desc">图示银行存款对应存款人对银行的存款权利；普通股对应股份和股东权利；一般公司债券对应债券持有人对发行人的债权；ETF投资者直接持有基金份额，基金通过管理人和托管人安排持有底层证券，基金份额不等于直接持有每项底层证券。</desc>
 <defs>
- <marker id="claimArrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#607d96"/></marker>
+ <marker id="claimArrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#607d96"/></marker><marker id="assetArrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#21846b"/></marker>
  <style>
  .bg{fill:#f4f7fa}.title{font:700 32px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#18334d}.sub{font:18px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#566a7c}
  .panel{fill:#fff;stroke:#ccd6e0;stroke-width:2}.n1{fill:#edf4fa;stroke:#7894ae;stroke-width:2}.n2{fill:#edf7f3;stroke:#70a793;stroke-width:2}.n3{fill:#fff5e9;stroke:#d2a06c;stroke-width:2}.n4{fill:#f3eff8;stroke:#9b83b5;stroke-width:2}
  .h{font:700 21px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#20384e}.b{font:16px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#4c6072}.s{font:15px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#566a7c}
- .line{stroke:#607d96;stroke-width:3;fill:none;marker-end:url(#claimArrow)}.arrow{stroke:#21846b;stroke-width:3;fill:none;marker-end:url(#claimArrow)}
+ .line{stroke:#607d96;stroke-width:3;fill:none;marker-end:url(#claimArrow)}.arrow{stroke:#21846b;stroke-width:3;fill:none;marker-end:url(#assetArrow)}
  </style>
 </defs>
 <rect width="1450" height="720" class="bg"/>
@@ -52,4 +52,4 @@
 <rect x="1225" y="500" width="145" height="90" rx="12" class="n2"/>
 <text x="1297" y="537" text-anchor="middle" class="h">底层资产</text><text x="1297" y="566" text-anchor="middle" class="b">股票 / 债券等</text>
 <text x="1075" y="630" text-anchor="middle" class="s">投资者持有基金份额，不等于直接持有每项底层证券</text>
-<text x="725" y="695" text-anchor="middle" class="s">箭头指向权利关系的相对方，或表示基金对底层资产的持有关系；不表示现金支付路径</text></svg>
+<text x="725" y="695" text-anchor="middle" class="s">箭头表示投资者取得的权利对象，或基金对底层资产的持有关系；不表示现金支付路径</text></svg>
