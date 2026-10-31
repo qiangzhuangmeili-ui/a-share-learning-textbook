@@ -17,9 +17,9 @@
 
 ## 本次实际创建/修改文件
 
-1. lessons/unit-01/01-G.md：7d4115909bb246480e3ef08786023f64e831bb96。
+1. lessons/unit-01/01-G.md：8c3e190432d5762c7642c5b8e79ed88d934f0558。
 2. lessons/unit-01/assets/01-G-financing-relations.svg：7121633c9a5e6bd3b6941489c5e706e8e189bd9f。
-3. lessons/unit-01/assets/01-G-market-roles.svg：7939be809540ee8823fd77d92f8adab3d00fe037。
+3. lessons/unit-01/assets/01-G-market-roles.svg：d6844ffdbbfd9071487afdedf151ec0b86411eda。
 4. reviews/01-G-g4-source-map.md：a99f7b3895a294d370df014e65d8df083d7851ef；包含学生正文、两张图的blob SHA及G2 claim-source映射。
 5. reviews/01-G-g4-self-audit.md：71ee5f03d3cd0509c21faf4cf690ea2de341f83d；作者自检报告。
 6. reviews/01-G-g4-handoff.md：本交接单。
