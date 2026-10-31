@@ -57,8 +57,6 @@
 <text x="1215" y="611" text-anchor="middle" class="h">基金托管人</text><text x="1215" y="635" text-anchor="middle" class="b">依法履行托管职责</text>
 <path d="M905 650 C905 675 970 675 1015 690" class="service"/>
 <path d="M1215 650 C1215 675 1170 675 1145 690" class="service"/>
-<text x="930" y="676" text-anchor="middle" class="s">管理职责</text>
-<text x="1190" y="676" text-anchor="middle" class="s">托管职责</text>
 <rect x="935" y="690" width="290" height="48" rx="10" class="n2"/>
 <text x="1080" y="711" text-anchor="middle" class="h">基金财产 / 底层资产</text>
 <text x="1080" y="730" text-anchor="middle" class="s">基金按合同持有底层证券</text>
