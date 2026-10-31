@@ -29,7 +29,7 @@
 
 | 顺序 | 课程 | 当前状态 | 下一步 |
 |---|---|---|---|
-| 1 | 01-G《知识整合与综合验收》 | Issue [#74](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/74) 已建立；分支`lesson/01-G`；主PR [#75](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/75) Open/Draft；G0/G1/G2均已按门禁签收；**G3-pass：项目负责人2026-10-31已采纳，准入G4** | G2台账49条claim-source映射、40个原子主张；风险承担主体与有来源支持的损失路径已核证，01-A/01-B/01-E冻结术语已复核。G3蓝图明确三节点目标、先修阅读、示范—引导—独立应用、60分钟安排及G03不重复制作作品的处理；图谱候选边仅建议、未改图。G3蓝图已获负责人采纳；G4学生正文初稿与两张原创SVG已提交，作者内部自查完成。保持G0范围、60分钟预算和稳定节点ID不变 |
+| 1 | 01-G《知识整合与综合验收》 | Issue [#74](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/74) 已建立；分支`lesson/01-G`；主PR [#75](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/75) Open/Draft；G0/G1/G2均已按门禁签收；**G3-pass：项目负责人2026-10-31已采纳，准入G4** | G2台账49条claim-source映射、40个原子主张；风险承担主体与有来源支持的损失路径已核证，01-A/01-B/01-E冻结术语已复核。G3蓝图明确三节点目标、先修阅读、示范—引导—独立应用、60分钟安排及G03不重复制作作品的处理；图谱候选边仅建议、未改图。G3蓝图已获负责人采纳；G4学生正文初稿（含15+15+30分钟建议安排）与两张原创SVG已提交，作者内部自查完成。保持G0范围、60分钟预算和稳定节点ID不变 |
 | 2 | 02《股票所有权与投资回报》 | 尚未启动 | 01-G按G0—G7完成后，按课程计划创建02的G0 Issue和主分支 |
 | 3 | 03—39 | 尚未启动或按各自Issue记录 | 逐课启动，不提前虚构整套图谱、来源核证或审稿通过状态 |
 
