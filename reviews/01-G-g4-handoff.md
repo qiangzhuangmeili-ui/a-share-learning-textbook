@@ -9,7 +9,7 @@
 
 ## 本轮交付
 
-- 学生正文最终blob SHA：`105b4a81679a83ea620c9422a098195101082056`。
+- 学生正文最终blob SHA：`bc3b62c4baedcaf18faaf3eab29d31bb91de4df5`。
 - 融资关系图最终blob SHA：`9e9d212544bd1a9f5855bec34f4f6159990c9621`。
 - 市场参与者图最终blob SHA：`215992166f28f3ea422ad62fb73c0cce9c581207`。
 
