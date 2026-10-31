@@ -1,0 +1,152 @@
+{
+  "status": "draft",
+  "lesson_id": "01-G",
+  "title": "知识整合与综合验收：学生自检卡",
+  "audience": "student",
+  "version": "0.1.0",
+  "answer_key_status": "not_embedded",
+  "cards": [
+    {
+      "card_id": "CARD-01-G-01",
+      "node_id": "K-01-G-01",
+      "kind": "recall",
+      "difficulty": 1,
+      "front": "不看教材，列出金融市场关系图需要区分的四类关系。每一类各写一个例子，并说明一条关系线至少应标明哪些信息。",
+      "hint": "先从资金与合同、证券与权利、服务与交易、监管与自律四个角度回忆；再检查关系线的起点、终点、方向和文字标签。",
+      "answer_ref": null,
+      "response_format": "short_text",
+      "estimated_minutes": 4,
+      "scoring_method": "teacher_assessed",
+      "feedback_strategy": "按关系类别是否完整、例子是否属于对应类别、关系线标注是否足够清楚进行反馈；遗漏时返回教材“图示的四种关系标签”部分复习。",
+      "retry_link": "lessons/unit-01/01-G.md#node-K-01-G-01",
+      "source_ids": [
+        "SRC-SAMR-03",
+        "SRC-SAMR-04",
+        "SRC-SAMR-01",
+        "SRC-CSRC-09",
+        "SRC-CSDC-03"
+      ],
+      "rubric_ref": null
+    },
+    {
+      "card_id": "CARD-01-G-02",
+      "node_id": "K-01-G-01",
+      "kind": "connect",
+      "difficulty": 2,
+      "front": "以澄岳智能设备股份有限公司的案例为基础，独立画出一张关系图。至少呈现银行存款与企业贷款、发行新股、发行一般公司债券、普通二级市场交易，以及证券公司、证券交易所、中国证监会和中国结算的关系。每条线都要写明关系类型和方向（如适用）。",
+      "hint": "先列出参与者，再分别处理资金/合同、证券/权利、服务/交易、监管/自律关系；不要把不同关系合并成一条箭头。",
+      "answer_ref": null,
+      "response_format": "diagram_and_short_explanation",
+      "estimated_minutes": 7,
+      "scoring_method": "teacher_assessed",
+      "feedback_strategy": "检查参与者、关系类型、方向和标签；若储户与借款企业被连成同一份贷款合同，或机构职责被混为一谈，返回教材相应段落重画。",
+      "retry_link": "lessons/unit-01/01-G.md#node-K-01-G-01",
+      "source_ids": [
+        "SRC-SAMR-03",
+        "SRC-SAMR-04",
+        "SRC-SAMR-02",
+        "SRC-SAMR-01",
+        "SRC-CSRC-09",
+        "SRC-CSDC-03",
+        "SRC-CSRC-10"
+      ],
+      "rubric_ref": null
+    },
+    {
+      "card_id": "CARD-01-G-03",
+      "node_id": "K-01-G-02",
+      "kind": "compare",
+      "difficulty": 2,
+      "front": "比较银行贷款、发行新的普通股、发行一般公司债券和普通二级市场交易。分别写出资金提供者、资金取得者、出资者取得的权利，以及该活动是否属于发行人当次新增融资。",
+      "hint": "不要只按“有没有中介”分类。逐项回答谁提供资金、谁取得资金、形成什么权利义务，再判断是否发生新证券发行。",
+      "answer_ref": null,
+      "response_format": "comparison_table",
+      "estimated_minutes": 6,
+      "scoring_method": "teacher_assessed",
+      "feedback_strategy": "按四种活动逐项检查资金提供者、取得者、权利义务和融资性质；出现混淆时返回教材“四种活动，四种不同的资金与权利关系”部分。",
+      "retry_link": "lessons/unit-01/01-G.md#node-K-01-G-02",
+      "source_ids": [
+        "SRC-SAMR-03",
+        "SRC-SAMR-04",
+        "SRC-SAMR-02",
+        "SRC-CSRC-10",
+        "SRC-CSRC-11",
+        "SRC-CSRC-15",
+        "SRC-CSRC-06"
+      ],
+      "rubric_ref": null
+    },
+    {
+      "card_id": "CARD-01-G-04",
+      "node_id": "K-01-G-02",
+      "kind": "apply",
+      "difficulty": 2,
+      "front": "某上市公司没有发行新证券。投资者甲把自己已经持有的一部分股票卖给投资者乙。请说明这项活动中的买方、卖方、交易对象、交易价款关系，并解释为什么不能仅凭这笔普通交易就认定发行人取得了新增融资。",
+      "hint": "先确认股票在交易前由谁持有，再分别写出买方和卖方的行为；最后判断这次活动是否发生了新证券发行。",
+      "answer_ref": null,
+      "response_format": "short_text",
+      "estimated_minutes": 5,
+      "scoring_method": "teacher_assessed",
+      "feedback_strategy": "检查买卖双方、已发行证券、交易价款方向和“普通/通常”的适用限定；如把卖出所得归给发行人，返回教材二级市场部分重新分析。",
+      "retry_link": "lessons/unit-01/01-G.md#node-K-01-G-02",
+      "source_ids": [
+        "SRC-CSRC-06",
+        "SRC-SAMR-02",
+        "SRC-SAMR-01"
+      ],
+      "rubric_ref": null
+    },
+    {
+      "card_id": "CARD-01-G-05",
+      "node_id": "K-01-G-02",
+      "kind": "apply",
+      "difficulty": 3,
+      "front": "分别分析以下情境：①借款企业未按约偿还银行贷款；②公司未能按债券条款按期支付本息；③公司经营不景气；④持有的证券市场价格下跌。每种情境写出需要关注的主体、触发条件和资料支持的可能影响。不要推断具体概率、损失上限或最终回收结果。",
+      "hint": "先区分公司/借款企业、银行、债券持有人和证券持有人，再把风险类别与触发条件逐项对应。",
+      "answer_ref": null,
+      "response_format": "scenario_analysis",
+      "estimated_minutes": 7,
+      "scoring_method": "teacher_assessed",
+      "feedback_strategy": "检查风险承担主体与触发情境是否匹配，并检查是否把“可能”写成必然；超出资料支持范围时返回教材风险表复核。",
+      "retry_link": "lessons/unit-01/01-G.md#node-K-01-G-02",
+      "source_ids": [
+        "SRC-CSRC-14",
+        "SRC-SAMR-03",
+        "SRC-CSRC-10",
+        "SRC-SAMR-02"
+      ],
+      "rubric_ref": null
+    },
+    {
+      "card_id": "CARD-01-G-06",
+      "node_id": "K-01-G-03",
+      "related_node_ids": [
+        "K-01-G-01",
+        "K-01-G-02"
+      ],
+      "kind": "connect",
+      "difficulty": 3,
+      "front": "独立迁移：假设衡岳工业机器人股份有限公司需要为扩产筹资，正在比较银行贷款、发行普通股和发行一般公司债券。公司股票上市后，一名投资者把自己已持有的股票卖给另一名投资者；另有投资者买入一只持有多家公司股票的ETF。请独立画出简化关系图，并用文字比较资金关系、权利对象、机构服务和至少两类风险。公司、人物和事件均为教学假设。",
+      "hint": "先拆分融资活动与普通二级市场交易，再区分股票、公司债券和ETF份额；风险分析只写主体、触发条件和有依据支持的影响。",
+      "answer_ref": null,
+      "response_format": "scenario_analysis_and_diagram",
+      "estimated_minutes": 10,
+      "scoring_method": "teacher_assessed",
+      "feedback_strategy": "完成后分别检查三个节点的证据；若只复述定义而不能在新公司、新人物情境中建立关系图，应回到相应节点重新作答。",
+      "retry_link": "lessons/unit-01/01-G.md#node-K-01-G-03",
+      "source_ids": [
+        "SRC-IMF-02",
+        "SRC-SAMR-03",
+        "SRC-SAMR-04",
+        "SRC-SAMR-02",
+        "SRC-CSRC-10",
+        "SRC-CSRC-14",
+        "SRC-CSRC-09",
+        "SRC-CSDC-03",
+        "SRC-SAMR-05",
+        "SRC-SSE-06"
+      ],
+      "rubric_ref": null
+    }
+  ]
+}
