@@ -17,11 +17,11 @@
 
 ## 本次实际创建/修改文件
 
-1. lessons/unit-01/01-G.md：8c3e190432d5762c7642c5b8e79ed88d934f0558。
+1. lessons/unit-01/01-G.md：bfaecfecb9e2415e9d30923c61651dcd7d53b937。
 2. lessons/unit-01/assets/01-G-financing-relations.svg：7121633c9a5e6bd3b6941489c5e706e8e189bd9f。
 3. lessons/unit-01/assets/01-G-market-roles.svg：d6844ffdbbfd9071487afdedf151ec0b86411eda。
-4. reviews/01-G-g4-source-map.md：ea103fea5247d4b0dd6db2e1e18f927a4b5ab438；包含学生正文、两张图的blob SHA及G2 claim-source映射。
-5. reviews/01-G-g4-self-audit.md：8ac1bb2d86ce71bd65acb115fa33d631074fdb78；作者自检报告。
+4. reviews/01-G-g4-source-map.md：e843440387c9edff08ee0d0a7e93a5d6cab2a576；包含学生正文、两张图的blob SHA及G2 claim-source映射。
+5. reviews/01-G-g4-self-audit.md：cc94fc923157f4af2d8a42d576f07ce194eea7e3；作者自检报告。
 6. reviews/01-G-g4-handoff.md：本交接单。
 7. docs/WORK_QUEUE.md：更新01-G当前门禁状态。
 8. lessons/unit-01/README.md：更新01-G状态。
@@ -73,3 +73,12 @@
 - 复核49条claim-source映射、40个原子主张ID、source-map引用的19个claim ID、三个正文锚点、两张SVG路径、14项正文引用及SVG源文件结构；均通过本轮静态检查。
 - 本轮未执行CI、HTML/PDF构建或真实设备测试，不将其记为通过；这些仍按G7或后续实际使用验收处理。
 - 未发现新的G4阻断项；G4仍待项目负责人审阅，G5未启动。
+
+
+## 2026-10-31 第二轮内容复核
+
+- 补充学生参考资料[15]《民法典》第667—668条，并在银行贷款合同关系处增加[1][15]引用，补齐`SRC-SAMR-04`在学生参考资料中的缺项。
+- 精确修订第222号令第8条的机构表述与风险/收益边界：区分中国证监会注册、证券交易所审核意见和中国证券业协会报备。
+- 按用户补充的六项标准复核正文叙事、澄岳/临江案例分工、G2证据边界、两张图、G3时间/节点和G5隔离。未发现新的G4范围阻断项。
+- 原始`01_g.md`未在当前项目文件/Library检索中找到；不能声称已逐句与Gemini底稿作差异比较。独立G6审稿、法律专业意见、真实学员试学/计时仍未开展。
+- 当前自检报告blob SHA：`cc94fc923157f4af2d8a42d576f07ce194eea7e3`；当前主张—证据映射blob SHA：`e843440387c9edff08ee0d0a7e93a5d6cab2a576`；当前学生正文blob SHA：`bfaecfecb9e2415e9d30923c61651dcd7d53b937`。
