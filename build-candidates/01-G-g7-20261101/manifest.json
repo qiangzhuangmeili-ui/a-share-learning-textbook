@@ -53,7 +53,7 @@
   },
   "link_check_status": "15/15 public source URLs opened successfully; internal HTML navigation and stable anchors statically verified; private review URL removed from student package",
   "pdf_status": "not-built; ReportLab build and PDF text/visual checks pending",
-  "offline_zip_status": "built; 11 entries; UTF-8 filenames; stored ZIP; per-entry CRC32 calculated; extraction validation pending",
+  "offline_zip_status": "built; custom parser verified 11/11 entries, central directory and per-entry CRC32; external unzip utility compatibility spot-check pending",
   "copyright_status": "Private candidate only; no source text or third-party images copied; most source pages do not explicitly grant full-text translation or redistribution rights; no public release authorized",
   "ci_status": "CI-not-executed",
   "offline_zip_blob_sha": "6c0368b0d1584132b4e800b80733c8298337614b",
@@ -100,7 +100,8 @@
     "crc32_calculated": true,
     "zip_local_header_signature": true,
     "zip_eocd_signature": true,
-    "extract_validation": "pending"
+    "extract_validation": "custom parser: 11/11 entries parsed; central directory count=11; CRC32 all match; UTF-8 flags and expected names verified; no unexpected entries",
+    "external_unzip_spot_check": "pending"
   },
   "g7_preflight_report": "reviews/01-G-g7-preflight-20261101.md",
   "g7_handoff": "reviews/01-G-g7-handoff-20261101.md",
