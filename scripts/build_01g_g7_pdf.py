@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build 01-G student PDFs with ReportLab Platypus and SVG vector rendering.
 
-Requires: reportlab and svglib. Uses ReportLab's built-in STSong-Light CID font
+Requires reportlab and svglib. Uses ReportLab's built-in STSong-Light CID font
 for Simplified Chinese. This script builds candidate PDFs only; it does not publish.
 """
 from pathlib import Path
@@ -32,14 +32,13 @@ BOTTOM = 18 * mm
 WIDTH = PAGE_W - LEFT - RIGHT
 
 def git_blob_sha(data: bytes) -> str:
-    return hashlib.sha1(("blob %d\\0" % len(data)).encode() + data).hexdigest()
+    return hashlib.sha1(("blob %d\0" % len(data)).encode() + data).hexdigest()
 
 def inline_md(text: str) -> str:
     s = html.escape(text, quote=False)
-    s = re.sub(r"\\*\\*(.+?)\\*\\*", r"<b>\\1</b>", s)
-    s = re.sub(r"(?<!\\*)\\*([^*]+)\\*(?!\\*)", r"<i>\\1</i>", s)
-    s = re.sub(r"`([^`]+)`", r"<font color='#44566a'>\\1</font>", s)
-    s = re.sub(r"\\[(\\d+(?:[,\\-–]\\d+)*)\\]", r"<super>[\\1]</super>", s)
+    s = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
+    s = re.sub(r"(?<!\*)\*([^*]+)\*(?!\*)", r"<i>\1</i>", s)
+    s = re.sub(r"\[(\d+(?:[,\-–]\d+)*)\]", r"<super>[\1]</super>", s)
     return s
 
 def make_styles():
@@ -85,9 +84,9 @@ def parse_markdown(md: str, root: Path, styles, include_svg=True):
         text = raw.strip()
         if not text or text.startswith("<!--"):
             flush(); i += 1; continue
-        if text.startswith('<a id='):
+        if text.startswith("<a id="):
             i += 1; continue
-        image = re.match(r'^!\\[([^\\]]*)\\]\\(([^)]+)\\)$', text)
+        image = re.match(r'^!\[([^\]]*)\]\(([^)]+)\)$', text)
         if image:
             flush()
             alt, rel = image.group(1), image.group(2)
@@ -99,7 +98,7 @@ def parse_markdown(md: str, root: Path, styles, include_svg=True):
                     raise RuntimeError("SVG could not be parsed: " + str(svg_path))
                 story.extend([SVGFlowable(drawing), Spacer(1, 8)])
             i += 1; continue
-        heading = re.match(r'^(#{1,4})\\s+(.*)$', raw)
+        heading = re.match(r'^(#{1,4})\s+(.*)$', raw)
         if heading:
             flush()
             level = len(heading.group(1))
@@ -131,17 +130,17 @@ def parse_markdown(md: str, root: Path, styles, include_svg=True):
                 ]))
                 story.extend([Spacer(1,4), table, Spacer(1,8)])
             continue
-        if re.match(r'^[-*]\\s+', text):
+        if re.match(r'^[-*]\s+', text):
             flush()
-            while i < len(lines) and re.match(r'^\\s*[-*]\\s+', lines[i]):
-                item = re.sub(r'^\\s*[-*]\\s+', '', lines[i]).strip()
+            while i < len(lines) and re.match(r'^\s*[-*]\s+', lines[i]):
+                item = re.sub(r'^\s*[-*]\s+', '', lines[i]).strip()
                 story.append(Paragraph("• " + inline_md(item), styles["bullet"]))
                 i += 1
             continue
-        if re.match(r'^\\d+\\.\\s+', text):
+        if re.match(r'^\d+\.\s+', text):
             flush()
-            while i < len(lines) and re.match(r'^\\s*\\d+\\.\\s+', lines[i]):
-                m = re.match(r'^\\s*(\\d+)\\.\\s+(.*)$', lines[i])
+            while i < len(lines) and re.match(r'^\s*\d+\.\s+', lines[i]):
+                m = re.match(r'^\s*(\d+)\.\s+(.*)$', lines[i])
                 story.append(Paragraph(m.group(1) + ". " + inline_md(m.group(2)), styles["bullet"]))
                 i += 1
             continue
@@ -180,7 +179,7 @@ def build_pdf(path, story, title):
     doc.build(story, onFirstPage=page, onLaterPages=page)
     data = path.read_bytes()
     return {"file": path.name, "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest(),
-            "page_count": len(re.findall(rb"/Type\\s*/Page\\b", data))}
+            "page_count": len(re.findall(rb"/Type\s*/Page\b", data))}
 
 def main():
     parser = argparse.ArgumentParser()
@@ -215,7 +214,7 @@ def main():
         "outputs":results, "release_status":"candidate-not-released",
         "answer_isolation":"Student PDFs contain no teacher answer key or scoring rubric."
     }
-    (out/"pdf-build-manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+    (out/"pdf-build-manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(json.dumps(manifest,ensure_ascii=False,indent=2))
 
 if __name__ == "__main__":
