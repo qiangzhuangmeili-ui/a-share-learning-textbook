@@ -101,5 +101,8 @@
     "zip_local_header_signature": true,
     "zip_eocd_signature": true,
     "extract_validation": "pending"
-  }
+  },
+  "g7_preflight_report": "reviews/01-G-g7-preflight-20261101.md",
+  "g7_handoff": "reviews/01-G-g7-handoff-20261101.md",
+  "g7_status": "in-progress; HTML and offline ZIP candidate generated; PDF, ZIP extraction, standalone builder rerun, final rights review and final acceptance pending"
 }
