@@ -105,5 +105,10 @@
   },
   "g7_preflight_report": "reviews/01-G-g7-preflight-20261101.md",
   "g7_handoff": "reviews/01-G-g7-handoff-20261101.md",
-  "g7_status": "in-progress; HTML and offline ZIP candidate generated; PDF, ZIP extraction, standalone builder rerun, final rights review and final acceptance pending"
+  "g7_status": "in-progress; HTML and offline ZIP candidate generated; PDF, ZIP extraction, standalone builder rerun, final rights review and final acceptance pending",
+  "pdf_builder_script": {
+    "path": "scripts/build_01g_g7_pdf.py",
+    "blob_sha": "73697de387ce27fa766fb3b9a7111e6350489268",
+    "status": "saved; not yet executed; requires ReportLab + svglib; STSong-Light CID font"
+  }
 }
