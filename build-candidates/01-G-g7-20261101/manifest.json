@@ -42,7 +42,7 @@
     "data/nodes-01.csv": "35e65cefca4b2bf91d568af3c245ce741b46531f",
     "data/edges-01.csv": "6fdaab5bf4bffa77b0e42ed8049464a8a75f5832",
     "data/lesson-map-01.csv": "91cccefab4093b9ed79bb12a23521dda39dab0be",
-    "README.md": "1979ca209da4a34015c7722ca0f9f18fde4185be",
+    "README.md": "b91b0459510148ea6c8391220c979ddccd5f0ba0",
     "01-G-网页学习包.zip": "6c0368b0d1584132b4e800b80733c8298337614b"
   },
   "package_scope": "Student-only candidate; excludes teacher answers, rubrics, key-error dictionary and synthetic regression responses",
@@ -51,10 +51,15 @@
     "edges": "data/edges-01.csv",
     "lesson_map": "data/lesson-map-01.csv"
   },
-  "link_check_status": "15/15 public source URLs opened successfully; internal HTML navigation and stable anchors statically verified; no private GitHub review URL embedded in student package",
-  "pdf_status": "not-built",
-  "offline_zip_status": "built; 11 entries; UTF-8 names; stored ZIP; CRC32 recorded per entry",
-  "copyright_status": "Private candidate only; most source pages do not explicitly grant full-text translation or redistribution rights; final rights review pending",
+  "link_check_status": "15/15 public source URLs opened successfully; internal HTML navigation and stable anchors statically verified; private review URL removed from student package",
+  "pdf_status": "not-built; ReportLab build and PDF text/visual checks pending",
+  "offline_zip_status": "built; 11 entries; UTF-8 filenames; stored ZIP; per-entry CRC32 calculated; extraction validation pending",
+  "copyright_status": "Private candidate only; no source text or third-party images copied; most source pages do not explicitly grant full-text translation or redistribution rights; no public release authorized",
   "ci_status": "CI-not-executed",
-  "offline_zip_blob_sha": "6c0368b0d1584132b4e800b80733c8298337614b"
+  "offline_zip_blob_sha": "6c0368b0d1584132b4e800b80733c8298337614b",
+  "builder_script": {
+    "path": "scripts/build_01g_g7_web.mjs",
+    "blob_sha": "8d08151781a1c65bc543ad26c88a778091401381",
+    "status": "saved-for-reproducibility; not yet executed as standalone Node CLI"
+  }
 }
