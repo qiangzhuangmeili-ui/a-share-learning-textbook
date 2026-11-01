@@ -61,5 +61,45 @@
     "path": "scripts/build_01g_g7_web.mjs",
     "blob_sha": "8d08151781a1c65bc543ad26c88a778091401381",
     "status": "saved-for-reproducibility; not yet executed as standalone Node CLI"
+  },
+  "graph_validation": {
+    "nodes": 21,
+    "edges": 35,
+    "requires_edges": 30,
+    "lesson_map_rows": 21,
+    "g_nodes": [
+      "K-01-G-01",
+      "K-01-G-02",
+      "K-01-G-03"
+    ],
+    "g_related_edges": 8,
+    "missing_endpoints": 0,
+    "requires_cycle": false
+  },
+  "html_validation": {
+    "pages": 4,
+    "doctype_lang_csp": true,
+    "inline_scripts": false,
+    "internal_links": "all resolved",
+    "local_images": "2/2 SVG paths resolved",
+    "stable_node_anchors": "3/3",
+    "assessment_anchors": "3/3",
+    "self_check_retry_links": "6/6"
+  },
+  "external_source_links": {
+    "checked": 15,
+    "opened": 15,
+    "failed": 0,
+    "checked_on": "2026-11-01"
+  },
+  "offline_zip": {
+    "blob_sha": "6c0368b0d1584132b4e800b80733c8298337614b",
+    "bytes": 103634,
+    "entries": 11,
+    "utf8_names": true,
+    "crc32_calculated": true,
+    "zip_local_header_signature": true,
+    "zip_eocd_signature": true,
+    "extract_validation": "pending"
   }
 }
