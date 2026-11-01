@@ -20,56 +20,51 @@ const INPUT = {
   ledger: 'sources/claim-ledgers/01-G.csv'
 };
 const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+
 function inline(s) {
   let links = [];
-  s = String(s).replace(/\\[([^\\]]+)\\]\\(([^)]+)\\)/g, (m,label,url) => {
-    const safe = /^(https?:\\/\\/|mailto:|#|assets\\/|教材\\.html|课后练习\\.html|self-check\\.html)/i.test(url);
+  s = String(s).replace(/\[([^\]]+)\]\(([^)]+)\)/g, (m,label,url) => {
+    const safe = /^(https?:\/\/|mailto:|#|assets\/|教材\.html|课后练习\.html|self-check\.html)/i.test(url);
     if (!safe) return esc(label);
-    const ext = /^https?:\\/\\//i.test(url);
+    const ext = /^https?:\/\//i.test(url);
     const tag = '<a href="' + esc(url) + '"' + (ext ? ' target="_blank" rel="noopener noreferrer"' : '') + '>' + esc(label) + '</a>';
     const token = '@@LINK' + links.length + '@@';
     links.push(tag); return token;
   });
-  s = esc(s).replace(/`([^`]+)`/g,'<code>$1</code>')
-    .replace(/\\*\\*(.+?)\\*\\*/g,'<strong>$1</strong>')
+  s = esc(s)
+    .replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>')
     .replace(/~~(.+?)~~/g,'<del>$1</del>')
-    .replace(/(?<!\\*)\\*([^*]+)\\*(?!\\*)/g,'<em>$1</em>')
-    .replace(/\\[(\\d+(?:[,\\-–]\\d+)*)\\]/g,'<sup>[$1]</sup>');
+    .replace(/(?<!\*)\*([^*]+)\*(?!\*)/g,'<em>$1</em>')
+    .replace(/\[(\d+(?:[,\-–]\d+)*)\]/g,'<sup>[$1]</sup>');
   for (let i=0;i<links.length;i++) s = s.replace('@@LINK'+i+'@@', links[i]);
   return s;
 }
 function render(md) {
-  const lines = md.replace(/\\r/g,'').split('\\n');
+  const lines = md.replace(/\r/g,'').split('\n');
   let out = '', i = 0, para = [];
-  const flush = () => { if (para.length) { out += '<p>' + inline(para.join(' ')) + '</p>\\n'; para = []; } };
+  const flush = () => { if (para.length) { out += '<p>' + inline(para.join(' ')) + '</p>\n'; para = []; } };
   while (i < lines.length) {
     const raw = lines[i], t = raw.trim();
     if (!t) { flush(); i++; continue; }
-    let m = t.match(/^<!--\\s*assessment_id:\\s*([A-Za-z0-9_-]+)\\s*-->$/);
-    if (m) { flush(); out += '<span id="' + esc(m[1]) + '" class="anchor"></span>\\n'; i++; continue; }
+    let m = t.match(/^<!--\s*assessment_id:\s*([A-Za-z0-9_-]+)\s*-->$/);
+    if (m) { flush(); out += '<span id="' + esc(m[1]) + '" class="anchor"></span>\n'; i++; continue; }
     if (t.startsWith('<!--')) { flush(); i++; continue; }
-    m = t.match(/^<a\\s+id=["']([A-Za-z0-9_-]+)["']\\s*><\\/a>$/i);
-    if (m) { flush(); out += '<span id="' + esc(m[1]) + '" class="anchor"></span>\\n'; i++; continue; }
-    if (t.startsWith('```')) {
-      flush(); i++; const code = [];
-      while (i < lines.length && !lines[i].trim().startsWith('```')) code.push(lines[i++]);
-      if (i < lines.length) i++;
-      out += '<pre><code>' + esc(code.join('\\n')) + '</code></pre>\\n'; continue;
-    }
-    m = t.match(/^!\\[([^\\]]*)\\]\\(([^)]+)\\)$/);
-    if (m) { flush(); out += '<figure><img loading="lazy" src="' + esc(m[2]) + '" alt="' + esc(m[1]) + '"><figcaption>' + esc(m[1]) + '</figcaption></figure>\\n'; i++; continue; }
-    m = raw.match(/^(#{1,4})\\s+(.*)$/);
+    m = t.match(/^<a\s+id=["']([A-Za-z0-9_-]+)["']\s*><\/a>$/i);
+    if (m) { flush(); out += '<span id="' + esc(m[1]) + '" class="anchor"></span>\n'; i++; continue; }
+    m = t.match(/^!\[([^\]]*)\]\(([^)]+)\)$/);
+    if (m) { flush(); out += '<figure><img loading="lazy" src="' + esc(m[2]) + '" alt="' + esc(m[1]) + '"><figcaption>' + esc(m[1]) + '</figcaption></figure>\n'; i++; continue; }
+    m = raw.match(/^(#{1,4})\s+(.*)$/);
     if (m) {
       flush(); const n = m[1].length, text = m[2], q = text.match(/Q-01-G-0[123]/);
       const id = q ? q[0] : 'section-' + (i+1);
-      out += '<h' + n + ' id="' + id + '">' + inline(text) + '</h' + n + '>\\n'; i++; continue;
+      out += '<h' + n + ' id="' + id + '">' + inline(text) + '</h' + n + '>\n'; i++; continue;
     }
-    if (t === '---' || t === '***') { flush(); out += '<hr>\\n'; i++; continue; }
+    if (t === '---' || t === '***') { flush(); out += '<hr>\n'; i++; continue; }
     if (t.startsWith('|')) {
       flush(); const rows = [];
       while (i < lines.length && lines[i].trim().startsWith('|')) {
-        const row = lines[i++].trim().replace(/^\\|/,'').replace(/\\|$/,'').split('|').map(x=>x.trim());
-        if (!row.every(c=>/^:?-{3,}:?$/.test(c.replace(/\\s/g,'')))) rows.push(row);
+        const row = lines[i++].trim().replace(/^\|/,'').replace(/\|$/,'').split('|').map(x=>x.trim());
+        if (!row.every(c=>/^:?-{3,}:?$/.test(c.replace(/\s/g,'')))) rows.push(row);
       }
       if (rows.length) {
         const n = Math.max.apply(null, rows.map(r=>r.length));
@@ -77,22 +72,22 @@ function render(md) {
         for (let j=0;j<n;j++) out += '<th>' + inline(rows[0][j] || '') + '</th>';
         out += '</tr></thead><tbody>';
         for (const row of rows.slice(1)) { out += '<tr>'; for (let j=0;j<n;j++) out += '<td>' + inline(row[j] || '') + '</td>'; out += '</tr>'; }
-        out += '</tbody></table></div>\\n';
+        out += '</tbody></table></div>\n';
       } continue;
     }
-    if (/^[-*]\\s+/.test(t)) {
+    if (/^[-*]\s+/.test(t)) {
       flush(); out += '<ul>';
-      while (i < lines.length && /^\\s*[-*]\\s+/.test(lines[i])) {
-        const item = lines[i++].trim().replace(/^[-*]\\s+/,'');
-        const cb = item.match(/^\\[([ xX])\\]\\s*(.*)$/);
+      while (i < lines.length && /^\s*[-*]\s+/.test(lines[i])) {
+        const item = lines[i++].trim().replace(/^[-*]\s+/,'');
+        const cb = item.match(/^\[([ xX])\]\s*(.*)$/);
         out += cb ? '<li class="task"><input type="checkbox" disabled ' + (cb[1].toLowerCase()==='x'?'checked':'') + '> ' + inline(cb[2]) + '</li>' : '<li>' + inline(item) + '</li>';
       }
-      out += '</ul>\\n'; continue;
+      out += '</ul>\n'; continue;
     }
-    if (/^\\d+\\.\\s+/.test(t)) {
+    if (/^\d+\.\s+/.test(t)) {
       flush(); out += '<ol>';
-      while (i < lines.length && /^\\s*\\d+\\.\\s+/.test(lines[i])) out += '<li>' + inline(lines[i++].trim().replace(/^\\d+\\.\\s+/,'')) + '</li>';
-      out += '</ol>\\n'; continue;
+      while (i < lines.length && /^\s*\d+\.\s+/.test(lines[i])) out += '<li>' + inline(lines[i++].trim().replace(/^\d+\.\s+/,'')) + '</li>';
+      out += '</ol>\n'; continue;
     }
     para.push(t); i++;
   }
@@ -123,7 +118,7 @@ async function main() {
   const read = p => fs.readFile(path.join(root,p),'utf8');
   const lesson=await read(INPUT.lesson), assessment=await read(INPUT.assessment), cards=JSON.parse(await read(INPUT.cards));
   const bodyLesson=render(lesson), bodyAssessment=render(assessment);
-  const cardBody='<div class="status"><strong>使用说明</strong>先独立回忆或作答，再按提示回看教材。自检卡不提供标准答案。</div>' + cards.cards.map((c,i)=>'<section class="card"><h2>自检卡 '+(i+1)+'</h2><p><strong>对应节点：</strong>'+esc(c.node_id)+'　<strong>建议用时：</strong>'+esc(c.estimated_minutes)+'分钟</p><p><strong>任务：</strong>'+inline(c.front)+'</p><div class="hint"><strong>提示：</strong>'+inline(c.hint)+'</div><p><strong>完成后自查：</strong>'+inline(c.feedback_strategy)+'</p><p><a href="教材.html#'+esc(c.node_id.replace(/^K-/,'node-K-'))+'">回看相关教材段落</a></p></section>').join('');
+  const cardBody='<div class="status"><strong>使用说明</strong>先独立回忆或作答，再按提示回看教材。自检卡不提供标准答案。</div>' + cards.cards.map((c,i)=>'<section class="card"><h2>自检卡 '+(i+1)+'</h2><p><strong>对应节点：</strong>'+esc(c.node_id)+'　<strong>建议用时：</strong>'+esc(c.estimated_minutes)+'分钟</p><p><strong>任务：</strong>'+inline(c.front)+'</p><div class="hint"><strong>提示：</strong>'+inline(c.hint)+'</div><p><strong>完成后自查：</strong>'+inline(c.feedback_strategy)+'</p><p><a href="教材.html#node-'+esc(c.node_id)+'">回看相关教材段落</a></p></section>').join('');
   const indexBody='<div class="status"><strong>G7构建候选版</strong>G6-content-pass；项目负责人已批准进入G7。当前仅供Private内部预览，尚未发行，不得公开再分发。</div><section class="card"><h2>1. 阅读教材</h2><a href="教材.html">打开教材HTML</a></section><section class="card"><h2>2. 完成单元综合验收</h2><a href="课后练习.html">打开课后练习HTML</a></section><section class="card"><h2>3. 使用自检卡</h2><a href="self-check.html">打开自检卡</a></section>';
   await fs.mkdir(path.join(out,'assets'),{recursive:true}); await fs.mkdir(path.join(out,'data'),{recursive:true});
   const outputs={
@@ -138,14 +133,14 @@ async function main() {
     [INPUT.nodes]:'data/nodes-01.csv',[INPUT.edges]:'data/edges-01.csv',[INPUT.lessonMap]:'data/lesson-map-01.csv'
   };
   for (const [src,dst] of Object.entries(copyMap)) await fs.copyFile(path.join(root,src),path.join(out,dst));
-  const readme='01-G 离线学习包（G7候选版）\\n\\n包含4个HTML页面、2张SVG、3份图谱CSV快照、manifest和本说明。解压后打开 index.html。\\n本包为Private候选材料，尚未完成G7最终验收，不得公开再分发。\\nPDF未包含在本ZIP中，尚未构建。\\n不包含教师答案、评分rubric、关键错误字典或教师回归作答。\\n';
+  const readme='01-G 离线学习包（G7候选版）\n\n包含4个HTML页面、2张SVG、3份图谱CSV快照、manifest和本说明。解压后打开 index.html。\n本包为Private候选材料，尚未完成G7最终验收，不得公开再分发。\nPDF未包含在本ZIP中，尚未构建。\n不包含教师答案、评分rubric、关键错误字典或教师回归作答。\n';
   await fs.writeFile(path.join(out,'README.md'),readme,'utf8');
   const inputShas={}; for (const p of Object.values(INPUT)) inputShas[p]=gitBlobSha(await fs.readFile(path.join(root,p)));
-  const manifest={lesson_id:'01-G',build_stage:'G7 candidate',build_date:'2026-11-01',release_status:'candidate-not-released',repository_visibility:'Private',g6:{status:'G6-content-pass',score:90,critical:0,major:0,minor:1,review:'reviews/01-G-g6-targeted-rereview-20261101.md'},editor_approval:'approved',source_cutoff_date:'2026-10-30',inputs:inputShas,pdf_status:'not-built',offline_zip_status:'built',copyright_status:'Private candidate only; redistribution rights review pending',ci_status:'CI-not-executed'};
+  const manifest={outputs:{},lesson_id:'01-G',build_stage:'G7 candidate',build_date:'2026-11-01',release_status:'candidate-not-released',repository_visibility:'Private',g6:{status:'G6-content-pass',score:90,critical:0,major:0,minor:1,review:'reviews/01-G-g6-targeted-rereview-20261101.md'},editor_approval:'approved',source_cutoff_date:'2026-10-30',inputs:inputShas,pdf_status:'not-built',offline_zip_status:'built',copyright_status:'Private candidate only; redistribution rights review pending',ci_status:'CI-not-executed'};
   for (const [n,c] of Object.entries(outputs)) manifest.outputs[n]=gitBlobSha(Buffer.from(c,'utf8'));
-  await fs.writeFile(path.join(out,'manifest.json'),JSON.stringify(manifest,null,2)+'\\n','utf8');
+  await fs.writeFile(path.join(out,'manifest.json'),JSON.stringify(manifest,null,2)+'\n','utf8');
   const zipFiles={}; for (const n of await fs.readdir(out,{recursive:true})) { const full=path.join(out,n); if ((await fs.stat(full)).isFile()) zipFiles[n.replaceAll(path.sep,'/')]=await fs.readFile(full); }
   await fs.writeFile(path.join(out,'01-G-网页学习包.zip'),zipStore(zipFiles));
-  console.log(JSON.stringify({out,htmlPages:Object.keys(outputs).length,cardCount:cards.cards.length,zipEntries:Object.keys(zipFiles).length+1}));
+  console.log(JSON.stringify({out,htmlPages:Object.keys(outputs).length,cardCount:cards.cards.length,zipEntries:Object.keys(zipFiles).length}));
 }
 main().catch(e=>{console.error(e);process.exit(1);});
