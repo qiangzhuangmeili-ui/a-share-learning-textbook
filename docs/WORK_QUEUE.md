@@ -60,5 +60,5 @@
 - 候选目录：`build-candidates/01-G-g7-20261101/`。
 - G7预检：`reviews/01-G-g7-preflight-20261101.md`。
 - G7交接：`reviews/01-G-g7-handoff-20261101.md`。
-- 当前候选已生成4页HTML和11项ZIP；PDF与ZIP独立解压验证未完成。
+- 当前候选已生成4页HTML和11项ZIP；ZIP自定义解析器已完成11项结构/CRC验证，外部unzip/7-Zip兼容性抽测待做；PDF尚未构建。
 - 不得把G7候选包标记为正式发行；不得合并main、创建Release或公开仓库。
