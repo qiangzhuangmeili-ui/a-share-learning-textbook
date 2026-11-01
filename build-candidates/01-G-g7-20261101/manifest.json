@@ -1,0 +1,58 @@
+{
+  "lesson_id": "01-G",
+  "title": "知识整合与综合验收",
+  "build_stage": "G7 candidate",
+  "build_date": "2026-11-01",
+  "release_status": "candidate-not-released",
+  "repository_visibility": "Private",
+  "editor_approval": {
+    "status": "approved",
+    "date": "2026-11-01",
+    "basis": "Project owner explicitly instructed entry into G7; approval transition is recorded in reviews/01-G-editor-approval-20261101.md"
+  },
+  "g6": {
+    "status": "G6-content-pass",
+    "score": 90,
+    "critical": 0,
+    "major": 0,
+    "minor": 1,
+    "review": "reviews/01-G-g6-targeted-rereview-20261101.md",
+    "review_blob_sha": "69b98a27f1b43e67459a459ae9812272e0a20e97"
+  },
+  "source_cutoff_date": "2026-10-30",
+  "inputs": {
+    "lessons/unit-01/01-G.md": "6444874de14543492aae4e1dad94c8e92d300d88",
+    "assessment/unit-01/01-G.md": "f25fab631e80c11997088fa10cfa0c1e50b6698a",
+    "cards/unit-01/01-G.json": "a9be4acdd3235ef73ca12d6b1419e176cc4bd9f3",
+    "lessons/unit-01/assets/01-G-financing-relations.svg": "5665f99a4544933f83c0fa03414b8dc18c280a43",
+    "lessons/unit-01/assets/01-G-market-roles.svg": "f119f928454e4996bacf7829b7e23478a5c8c01b",
+    "curriculum/nodes-01.csv": "35e65cefca4b2bf91d568af3c245ce741b46531f",
+    "curriculum/edges-01.csv": "6fdaab5bf4bffa77b0e42ed8049464a8a75f5832",
+    "curriculum/lesson-map-01.csv": "91cccefab4093b9ed79bb12a23521dda39dab0be",
+    "sources/sources.csv": "6e2a9d1b9973bf727b0eb42aa66e5f4f6aeab634",
+    "sources/claim-ledgers/01-G.csv": "6f04194df7c464a940ac064312c436cb757eb8f3"
+  },
+  "outputs": {
+    "index.html": "5b7b942bf1820ec29cfa4fb681053883707f4ef4",
+    "教材.html": "5182424a3bb25fe292d42cf8915330edaa4afeed",
+    "课后练习.html": "cd2b059af04b6265776c4375039554e36ba76a29",
+    "self-check.html": "3ac2c1b8ae4fc1d3bcf1591d2e4d8ccac2bf13a1",
+    "assets/01-G-financing-relations.svg": "5665f99a4544933f83c0fa03414b8dc18c280a43",
+    "assets/01-G-market-roles.svg": "f119f928454e4996bacf7829b7e23478a5c8c01b",
+    "data/nodes-01.csv": "35e65cefca4b2bf91d568af3c245ce741b46531f",
+    "data/edges-01.csv": "6fdaab5bf4bffa77b0e42ed8049464a8a75f5832",
+    "data/lesson-map-01.csv": "91cccefab4093b9ed79bb12a23521dda39dab0be",
+    "README.md": "1979ca209da4a34015c7722ca0f9f18fde4185be"
+  },
+  "package_scope": "Student-only candidate; excludes teacher answers, rubrics, key-error dictionary and synthetic regression responses",
+  "graph_snapshot": {
+    "nodes": "data/nodes-01.csv",
+    "edges": "data/edges-01.csv",
+    "lesson_map": "data/lesson-map-01.csv"
+  },
+  "link_check_status": "pending external link verification",
+  "pdf_status": "not-built",
+  "offline_zip_status": "not-built",
+  "copyright_status": "Private candidate only; most source pages do not explicitly grant full-text translation or redistribution rights; final rights review pending",
+  "ci_status": "CI-not-executed"
+}
