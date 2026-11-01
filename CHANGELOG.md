@@ -2,7 +2,7 @@
 
 - G6首次全量审查90/100；2026-11-01独立定向复审关闭M1及m1—m5，Critical=0、Major=0，M6仅为非阻断台账同步项，授予G6-content-pass。
 - 项目负责人于2026-11-01明确指示进入G7，按流程记录editor-approved；G7候选构建与发布安全检查已启动。
-- 01-G G7候选已生成4个HTML页面、2张SVG、3份图谱CSV快照及11项离线ZIP候选包；15/15公开来源链接打开成功；HTML导航、锚点、图片路径、学生答案隔离及图谱端点/requires无环静态检查通过。G7预检与交接记录见reviews/01-G-g7-preflight-20261101.md和reviews/01-G-g7-handoff-20261101.md。ZIP独立解压、PDF构建、Node脚本独立复跑、最终版权/再分发权限审查及G7最终验收尚待完成。PR #75保持Open/Draft，仓库保持Private，不合并main、不创建Release。
+- 01-G G7候选已生成4个HTML页面、2张SVG、3份图谱CSV快照及11项离线ZIP候选包；15/15公开来源链接打开成功；HTML导航、锚点、图片路径、学生答案隔离及图谱端点/requires无环静态检查通过。G7预检与交接记录见reviews/01-G-g7-preflight-20261101.md和reviews/01-G-g7-handoff-20261101.md。ZIP外部unzip/7-Zip兼容性抽测、PDF构建、Node脚本独立复跑、最终版权/再分发权限审查及G7最终验收尚待完成。PR #75保持Open/Draft，仓库保持Private，不合并main、不创建Release。
 
 ## 2026-10-30 — 01-D与01-E Private学生学习版正式发布
 
