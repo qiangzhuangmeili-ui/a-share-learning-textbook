@@ -33,7 +33,7 @@
     "sources/claim-ledgers/01-G.csv": "6f04194df7c464a940ac064312c436cb757eb8f3"
   },
   "outputs": {
-    "index.html": "5b7b942bf1820ec29cfa4fb681053883707f4ef4",
+    "index.html": "11cdd45c1a20a23ecafabc49a2c4c898ae5c0231",
     "教材.html": "5182424a3bb25fe292d42cf8915330edaa4afeed",
     "课后练习.html": "75ffb5b0249a24b73c0a1996065800d47f48e73f",
     "self-check.html": "116e215f270e7e006bb3af8f9e3f55fa8c0e0277",
@@ -50,7 +50,7 @@
     "edges": "data/edges-01.csv",
     "lesson_map": "data/lesson-map-01.csv"
   },
-  "link_check_status": "internal HTML navigation and stable anchors statically verified; external link verification pending",
+  "link_check_status": "15/15 public source URLs opened successfully; internal HTML navigation and stable anchors statically verified; no private GitHub review URL embedded in student package",
   "pdf_status": "not-built",
   "offline_zip_status": "not-built",
   "copyright_status": "Private candidate only; most source pages do not explicitly grant full-text translation or redistribution rights; final rights review pending",
