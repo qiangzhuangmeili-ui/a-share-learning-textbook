@@ -29,7 +29,7 @@
 
 | 顺序 | 课程 | 当前状态 | 下一步 |
 |---|---|---|---|
-| 1 | 01-G《知识整合与综合验收》 | Issue [#74](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/74)；分支`lesson/01-G`；主PR [#75](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/75) Open/Draft；G0—G5按阶段完成；2026-11-01独立定向复审关闭M1及m1—m5，授予**G6-content-pass（90/100，Critical=0、Major=0、Minor=1非阻断）**；项目负责人于2026-11-01明确采纳报告并批准进入G7；**G7构建候选与发布安全检查进行中** | G2台账49条claim-source映射、40个原子主张；G3冻结三个节点、正式题号和15+15+30分钟预算。G5学生练习、6张自检卡、独立Private教师评分合同及9份虚构回归案例已完成。G6首次全量审查90/100、Critical=0、Major=1（M1）、Minor=5；2026-11-01定向复审确认M1和m1—m5关闭，无新Critical/Major，另记M6为非阻断台账事项。编辑批准依据为项目负责人本轮明确指示进入G7。当前G7已生成4个HTML页面、2张SVG、3份图谱CSV快照及11项离线ZIP候选包；15/15公开来源链接已成功打开；HTML内部导航、3个稳定知识节点锚点、Q01—Q03题目锚点、6张自检卡回链、图片路径和学生答案隔离静态检查通过。ZIP已计算11项CRC32并检查ZIP头/EOCD签名，但尚未独立解压验证；PDF尚未构建；最终版权/再分发权限核验及G7最终验收尚未完成。G7未通过前不得归档为已发行、合并main、创建Release或公开仓库。稳定节点ID、G0范围和课程图谱未修改 |
+| 1 | 01-G《知识整合与综合验收》 | Issue [#74](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/74)；分支`lesson/01-G`；主PR [#75](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/75) Open/Draft；G0—G5按阶段完成；2026-11-01独立定向复审关闭M1及m1—m5，授予**G6-content-pass（90/100，Critical=0、Major=0、Minor=1非阻断）**；项目负责人于2026-11-01明确采纳报告并批准进入G7；**G7构建候选与发布安全检查进行中** | G2台账49条claim-source映射、40个原子主张；G3冻结三个节点、正式题号和15+15+30分钟预算。G5学生练习、6张自检卡、独立Private教师评分合同及9份虚构回归案例已完成。G6首次全量审查90/100、Critical=0、Major=1（M1）、Minor=5；2026-11-01定向复审确认M1和m1—m5关闭，无新Critical/Major，另记M6为非阻断台账事项。编辑批准依据为项目负责人本轮明确指示进入G7。当前G7已生成4个HTML页面、2张SVG、3份图谱CSV快照及11项离线ZIP候选包；15/15公开来源链接已成功打开；HTML内部导航、3个稳定知识节点锚点、Q01—Q03题目锚点、6张自检卡回链、图片路径和学生答案隔离静态检查通过。ZIP结构、中央目录、11项CRC32及UTF-8文件名已由自定义解析器逐项验证；外部unzip/7-Zip兼容性抽测待做；PDF尚未构建；最终版权/再分发权限核验及G7最终验收尚未完成。G7未通过前不得归档为已发行、合并main、创建Release或公开仓库。稳定节点ID、G0范围和课程图谱未修改 |
 | 2 | 02《股票所有权与投资回报》 | 尚未启动 | 01-G按G0—G7完成后，按课程计划创建02的G0 Issue和主分支 |
 | 3 | 03—39 | 尚未启动或按各自Issue记录 | 逐课启动，不提前虚构整套图谱、来源核证或审稿通过状态 |
 
@@ -44,7 +44,7 @@
 | G4 学生教材 | `lessons/unit-01/01-G.md`、两张原创SVG、主张—证据映射、自查与交接 | **作者交付完成、自检通过；负责人于2026-10-31明确指示以正文SHA e3d94b5529aefa4e81cfb5856e3433dc58e938a6为基线启动G5。** |
 | G5 测评资源 | 学生练习、自检卡、独立单元测评；教师评分密钥另存用户指定私有位置 | **G5作者侧交付完成、静态自检通过；题目与教师评分合同已纳入2026-10-31首次G6独立审查。审查提出Q03时间分配和基金管理/托管评分点显式化问题（m2/m3），当前与学生题面同步返修；教师答案仍只存独立Private教师库PR #3。** |
 | G6 独立审稿 | 冻结候选SHA、独立内容评分、问题分级和修复复核 | **G6-content-pass：90/100（沿用首次全量评分），Critical=0、Major=0；2026-11-01定向复审关闭M1及m1—m5，M6仅为非阻断状态台账事项。项目负责人已采纳报告，editor-approved。** |
-| G7 构建与发行检查 | HTML/PDF/离线包、manifest、链接/锚点/答案隔离/版权核验 | **进行中**：4个HTML页面、2张SVG、3份图谱CSV、manifest和11项离线ZIP候选已生成；15/15公开来源链接打开成功；本地导航/锚点/图片/答案隔离及图谱端点/requires无环静态检查通过。预检报告`reviews/01-G-g7-preflight-20261101.md`、交接单`reviews/01-G-g7-handoff-20261101.md`已提交。ZIP独立解压、PDF构建、Node脚本独立复跑、最终版权/再分发权限核验和G7最终验收待完成；未发行 |
+| G7 构建与发行检查 | HTML/PDF/离线包、manifest、链接/锚点/答案隔离/版权核验 | **进行中**：4个HTML页面、2张SVG、3份图谱CSV、manifest和11项离线ZIP候选已生成；15/15公开来源链接打开成功；本地导航/锚点/图片/答案隔离及图谱端点/requires无环静态检查通过。预检报告`reviews/01-G-g7-preflight-20261101.md`、交接单`reviews/01-G-g7-handoff-20261101.md`已提交。ZIP外部unzip/7-Zip兼容性抽测、PDF构建、Node脚本独立复跑、最终版权/再分发权限核验和G7最终验收待完成；未发行 |
 
 ### 01-G工作边界
 
