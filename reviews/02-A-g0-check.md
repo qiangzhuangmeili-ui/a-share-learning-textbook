@@ -32,6 +32,8 @@
 - Issue #70仍为Open；PR #71为Open/Draft/未合并，head `df52377ef735773b18e9829acfa7755d63b27491`，尚无正式PR review提交或评论。故02-A地图是**待审课程提案**，不是main已批准文件。
 - PR #75当前为Open/Draft/未合并，head `e44f87f877793a97bf30fdf5625be101c56a4bbb`。其10月31日首次G6审查曾为90/100、Critical=0、Major=1；11月1日定向复审报告（blob `69b98a27f1b43e67459a459ae9812272e0a20e97`）关闭M1及m1—m5，确认G6-content-pass；最新评论及G7预检显示G7-in-progress，PDF、ZIP外部解压、构建脚本独立复跑和最终版权/再分发核验仍待完成。
 - PR #75分支中的 `docs/WORK_QUEUE.md`（blob `b3fd99b4d326b9b50e04696bfdf7e4613f168071`）已把既有教材审稿/发行收尾与后续课程生产分成A/B两条队列；该文件仍在Open PR分支，尚未进入main。
+
+02-A启动后，已在PR #75分支将01-G G7收尾归入A线、02-A教材生产归入B线，并登记受控并行G0例外；当前队列blob为`99813b57d46641eac7dad14a91063d9457f1f26e`（后续状态摘要修订另有提交）。README状态摘要与PR #75正文也已在该分支更新，均未进入main。
 - 远端分支搜索未发现既有 `lesson/02-A` 分支；本轮新建该分支。未发现已有02-A教材主PR。
 
 ## 3. G0核对表
