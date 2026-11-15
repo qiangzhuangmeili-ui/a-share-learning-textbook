@@ -1,30 +1,22 @@
 # 02-A G0交接单
 
-- 对话角色/本次任务：00项目总编辑与调度｜建立02-A课程范围候选
-- 日期/课号/节点ID：2026-11-15｜02-A｜K-02-A-01/02/03（候选）
+- 对话角色/本次任务：00项目总编辑与调度｜02-A G0范围自检及负责人签收准备
+- 日期/课号/节点ID：2026-11-15｜02-A｜K-02-A-01/02/03（待负责人签收）
 - 仓库/分支/关联Issue或PR：`qiangzhuangmeili-ui/a-share-learning-textbook`｜`lesson/02-A`｜Issue #77｜主PR #78（Open/Draft）
-- 实际已读取文件及SHA：
-  - `README.md`：592d3089f0a71ea0dfb7862998a8a9af1398d226
-  - `PROJECT_PLAN.md`：8877f16243e9e34e26df0918132cc415778d286c
-  - `docs/CONTENT_STANDARD.md`：3a3e47be1df8dd2d8f147c67dd2981d5ee037a8f
-  - `docs/SOURCE_POLICY.md`：4fed7b2841fe9034f953b455667c0907a05509ea
-  - `docs/PROJECT_WORKFLOW.md`：9c9baebe518aa527d95372ecd98e059bde667093
-  - `docs/GRAPH_SPEC.md`：c17d171a8267b0cb8a7a95bba0859608d102dfad
-  - `finished-lessons/01-A/教材.md`：15bd21468eba2d37bd0571d878f42052db1e6a5e
-  - `finished-lessons/01-F/教材.html`：477b7f0a5db8daf3cb0baf2409de11551dda540a
-  - PR #71课程地图：53c58bc13dc0ecb341e12284dba7a717bd7b79a7（Draft分支）
-- 本次新建文件：
-  - `blueprints/02-A-g0.md`
-  - `curriculum/nodes-02.csv`
-  - `reviews/02-A-g0-check.md`
-  - `reviews/02-A-g0-handoff.md`
-- 工具执行结果：Issue #77与分支`lesson/02-A`已在GitHub创建；本次文件通过该分支提交；主PR #78（Open/Draft）后回填URL和SHA。
-- 已证实事实及来源编号：02-A为单元02第一节；PR #71候选地图的课程名、60分钟时长和三个主题已读取；01-A与01-F学生版文件已作为语言/教学风格参照。尚无02-A G1来源ID。
-- 未核问题/假设/阻断错误：公司法人财产、股份及股东权利、持股比例的法律含义、有限责任及其例外均待G1/G2核实；PR #71架构待审；01-G PR #75的G7尚未完成。
-- 校验命令及结果：人工对照课程地图、节点/题号映射、60分钟预算、相邻课边界和项目标准；尚未运行图谱校验脚本，因为G3尚未建立正式图谱边。
-- 任务门禁：**G0候选已提交，待负责人签收；G0未通过，G1未启动。**
+- 实际读取的项目基线及SHA：见`reviews/02-A-g0-check.md`第1节；本轮重点复核PROJECT_PLAN、PROJECT_WORKFLOW、CONTENT_STANDARD、SOURCE_POLICY、GRAPH_SPEC、PR #71的02-A课程地图/单元蓝图/依赖表、nodes-01.csv和edges-01.csv。
+- 本轮实际修改文件：
+  - `blueprints/02-A-g0.md`：明确01-C为直接先修激活；修订K-02-A-01以直接覆盖股东/债权人身份区分；补齐目标—证据—题号映射、相邻课程边界和签收清单。
+  - `curriculum/nodes-02.csv`：同步三个候选节点目标和作品证据；source_ids保持空，status保持proposed。
+  - `reviews/02-A-g0-check.md`：补充当前PR/Issue状态、课程地图对齐表、目标—证据—题号追踪和G0门禁结论。
+  - `reviews/02-A-g0-handoff.md`：更新下一步角色与限制。
+- 工具执行结果：所有变更仅提交到`lesson/02-A`分支；PR #78保持Open/Draft、未合并；未改变仓库Private状态。
+- 已证实事实：PR #71 02-A课程地图明确60分钟、三个核心主题、股东/债权人区分目标、股票权益关系图产出及回顾01-C边界；项目计划G0要求课号、微目标、关键迁移产出和前置节点；项目工作流要求目标可观察可评估。
+- 未核问题/假设/阻断错误：PR #71尚未审定；01-G PR #75 G7尚未完成；中国公司财产、股东身份、股份权利及有限责任例外等法律事实尚未进入G1/G2核验。
+- 校验结果：手工对照PR #71课程地图字段与三个节点；核对CSV列数/节点ID/题号/课时/空source_ids；检查G0产出与G1—G7职责边界。尚未执行正式图谱脚本，因为G0不创建节点边。
+- 任务门禁：**G0总编辑自检完成，待负责人签收；不标记G0-pass；G1未启动。**
 - 下一角色、必读输入、仅允许完成的工作：
-  - 下一角色：01资料研究员。
-  - 必读：本蓝图、Issue #77、PR #71课程架构候选、`docs/SOURCE_POLICY.md`、`prompts/roles/01_SOURCE_RESEARCHER.md`、`templates/HANDOFF.md`。
-  - G0签收后只执行G1：采集中国现行法律法规、证监会/沪深交易所/中国结算官方投教与规则资料；建立来源卡与`sources/sources.csv`增量；记录准确条款、法域、施行日期、访问状态和许可限制。
-  - 不得在G1写学生教材、建立教师答案、宣称法律结论已通过G2，或修改稳定节点ID。
+  - 下一角色：项目负责人（G0签收）；负责人签收后才交01资料研究员。
+  - 必读：PR #78、`blueprints/02-A-g0.md`第11节、`reviews/02-A-g0-check.md`第7节。
+  - 负责人确认或修改课程范围、三个节点及题号、时长、先修和相邻课边界。
+  - G0签收后，仍须满足PR #75 G7完成及PR #71课程架构审定两个队列条件，方可进入G1。
+  - G1资料研究员届时只采集和记录中国现行官方/权威来源，建立来源卡和sources.csv增量；不得写学生教材、不得创建学生答案、不得改动已签收稳定ID。
