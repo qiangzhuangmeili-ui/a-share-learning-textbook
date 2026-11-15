@@ -1,0 +1,30 @@
+# 02-A G0交接单
+
+- 对话角色/本次任务：00项目总编辑与调度｜建立02-A课程范围候选
+- 日期/课号/节点ID：2026-11-15｜02-A｜K-02-A-01/02/03（候选）
+- 仓库/分支/关联Issue或PR：`qiangzhuangmeili-ui/a-share-learning-textbook`｜`lesson/02-A`｜Issue #77｜主PR待创建
+- 实际已读取文件及SHA：
+  - `README.md`：592d3089f0a71ea0dfb7862998a8a9af1398d226
+  - `PROJECT_PLAN.md`：8877f16243e9e34e26df0918132cc415778d286c
+  - `docs/CONTENT_STANDARD.md`：3a3e47be1df8dd2d8f147c67dd2981d5ee037a8f
+  - `docs/SOURCE_POLICY.md`：4fed7b2841fe9034f953b455667c0907a05509ea
+  - `docs/PROJECT_WORKFLOW.md`：9c9baebe518aa527d95372ecd98e059bde667093
+  - `docs/GRAPH_SPEC.md`：c17d171a8267b0cb8a7a95bba0859608d102dfad
+  - `finished-lessons/01-A/教材.md`：15bd21468eba2d37bd0571d878f42052db1e6a5e
+  - `finished-lessons/01-F/教材.html`：477b7f0a5db8daf3cb0baf2409de11551dda540a
+  - PR #71课程地图：53c58bc13dc0ecb341e12284dba7a717bd7b79a7（Draft分支）
+- 本次新建文件：
+  - `blueprints/02-A-g0.md`
+  - `curriculum/nodes-02.csv`
+  - `reviews/02-A-g0-check.md`
+  - `reviews/02-A-g0-handoff.md`
+- 工具执行结果：Issue #77与分支`lesson/02-A`已在GitHub创建；本次文件通过该分支提交；主PR待创建后回填URL和SHA。
+- 已证实事实及来源编号：02-A为单元02第一节；PR #71候选地图的课程名、60分钟时长和三个主题已读取；01-A与01-F学生版文件已作为语言/教学风格参照。尚无02-A G1来源ID。
+- 未核问题/假设/阻断错误：公司法人财产、股份及股东权利、持股比例的法律含义、有限责任及其例外均待G1/G2核实；PR #71架构待审；01-G PR #75的G7尚未完成。
+- 校验命令及结果：人工对照课程地图、节点/题号映射、60分钟预算、相邻课边界和项目标准；尚未运行图谱校验脚本，因为G3尚未建立正式图谱边。
+- 任务门禁：**G0候选已提交，待负责人签收；G0未通过，G1未启动。**
+- 下一角色、必读输入、仅允许完成的工作：
+  - 下一角色：01资料研究员。
+  - 必读：本蓝图、Issue #77、PR #71课程架构候选、`docs/SOURCE_POLICY.md`、`prompts/roles/01_SOURCE_RESEARCHER.md`、`templates/HANDOFF.md`。
+  - G0签收后只执行G1：采集中国现行法律法规、证监会/沪深交易所/中国结算官方投教与规则资料；建立来源卡与`sources/sources.csv`增量；记录准确条款、法域、施行日期、访问状态和许可限制。
+  - 不得在G1写学生教材、建立教师答案、宣称法律结论已通过G2，或修改稳定节点ID。
