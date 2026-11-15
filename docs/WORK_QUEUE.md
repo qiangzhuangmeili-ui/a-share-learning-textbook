@@ -32,7 +32,7 @@
 | 顺序 | 课程 | 当前状态 | 下一步 |
 |---|---|---|---|
 
-| 1 | 02《股票所有权与投资回报》 | **02-A G0候选已启动**：Issue [#77](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/77)、分支 `lesson/02-A`、主PR [#78](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/78) Open/Draft；G0待负责人签收；G1未启动 | 用户于2026-11-15明确要求并行开展02-A G0范围准备。此为受控并行例外，不改变课程学习顺序；**G1资料采集须等待01-G G7完成，并以PR #71课程架构审定版本为依据**。不得因G0启动宣称02-A教材已开始撰写或事实已核验 |
+| 1 | 02《股票所有权与投资回报》 | **02-A G0-pass（负责人2026-11-15已签收）**：Issue [#77](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/77)、分支 `lesson/02-A`、主PR [#78](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/78) Open/Draft、未合并；三个节点与题号已冻结；G1未启动 | G0签收记录：`reviews/02-A-g0-signoff-20261115.md`。**G1资料采集仍须等待01-G G7完成及PR #71课程架构审定**；若架构审定改变02-A范围，先按变更控制修订。G0通过不代表02-A学生教材已开始撰写或法律事实已核验 |
 | 2 | 03—39 | 尚未启动或按各自Issue记录 | 逐课启动，不提前虚构整套图谱、来源核证或审稿通过状态 |
 
 ### 01-G阶段门禁跟踪
