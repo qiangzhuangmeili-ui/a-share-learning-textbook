@@ -2,7 +2,7 @@
 
 - 对话角色/本次任务：00项目总编辑与调度｜建立02-A课程范围候选
 - 日期/课号/节点ID：2026-11-15｜02-A｜K-02-A-01/02/03（候选）
-- 仓库/分支/关联Issue或PR：`qiangzhuangmeili-ui/a-share-learning-textbook`｜`lesson/02-A`｜Issue #77｜主PR待创建
+- 仓库/分支/关联Issue或PR：`qiangzhuangmeili-ui/a-share-learning-textbook`｜`lesson/02-A`｜Issue #77｜主PR #78（Open/Draft）
 - 实际已读取文件及SHA：
   - `README.md`：592d3089f0a71ea0dfb7862998a8a9af1398d226
   - `PROJECT_PLAN.md`：8877f16243e9e34e26df0918132cc415778d286c
@@ -18,7 +18,7 @@
   - `curriculum/nodes-02.csv`
   - `reviews/02-A-g0-check.md`
   - `reviews/02-A-g0-handoff.md`
-- 工具执行结果：Issue #77与分支`lesson/02-A`已在GitHub创建；本次文件通过该分支提交；主PR待创建后回填URL和SHA。
+- 工具执行结果：Issue #77与分支`lesson/02-A`已在GitHub创建；本次文件通过该分支提交；主PR #78（Open/Draft）后回填URL和SHA。
 - 已证实事实及来源编号：02-A为单元02第一节；PR #71候选地图的课程名、60分钟时长和三个主题已读取；01-A与01-F学生版文件已作为语言/教学风格参照。尚无02-A G1来源ID。
 - 未核问题/假设/阻断错误：公司法人财产、股份及股东权利、持股比例的法律含义、有限责任及其例外均待G1/G2核实；PR #71架构待审；01-G PR #75的G7尚未完成。
 - 校验命令及结果：人工对照课程地图、节点/题号映射、60分钟预算、相邻课边界和项目标准；尚未运行图谱校验脚本，因为G3尚未建立正式图谱边。
