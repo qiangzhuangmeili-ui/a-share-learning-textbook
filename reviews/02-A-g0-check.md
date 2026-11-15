@@ -4,7 +4,7 @@
 - 仓库：`qiangzhuangmeili-ui/a-share-learning-textbook`（Private）
 - Issue：[ #77 ](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/77)
 - 工作分支：`lesson/02-A`
-- 主PR：待创建
+- 主PR：[ #78 ](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/78)
 - 结论：**G0候选文件已提交，等待课程负责人审阅；不标记G0-pass。**
 
 ## 1. 本轮实际读取的基线
