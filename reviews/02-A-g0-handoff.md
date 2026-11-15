@@ -5,8 +5,8 @@
 - 仓库/分支/关联Issue或PR：`qiangzhuangmeili-ui/a-share-learning-textbook`｜`lesson/02-A`｜Issue #77｜主PR #78（Open/Draft）
 - 实际读取的项目基线及SHA：见`reviews/02-A-g0-check.md`第1节；本轮重点复核PROJECT_PLAN、PROJECT_WORKFLOW、CONTENT_STANDARD、SOURCE_POLICY、GRAPH_SPEC、PR #71的02-A课程地图/单元蓝图/依赖表、nodes-01.csv和edges-01.csv。
 - 本轮实际修改文件：
-  - `blueprints/02-A-g0.md`：明确01-C为直接先修激活；修订K-02-A-01以直接覆盖股东/债权人身份区分；补齐目标—证据—题号映射、相邻课程边界和签收清单。
-  - `curriculum/nodes-02.csv`：同步三个候选节点目标和作品证据；source_ids保持空，status保持proposed。
+  - `blueprints/02-A-g0.md`：明确01-C为建议回顾的先修基础；修订K-02-A-01以直接覆盖股东/债权人身份区分；补齐目标—证据—题号映射、相邻课程边界和签收清单。
+  - `curriculum/nodes-02.csv`：同步三个候选节点目标和作品证据；source_ids保持空，status为planned（与nodes-01.csv既有状态约定一致）。
   - `reviews/02-A-g0-check.md`：补充当前PR/Issue状态、课程地图对齐表、目标—证据—题号追踪和G0门禁结论。
   - `reviews/02-A-g0-handoff.md`：更新下一步角色与限制。
 - 工具执行结果：所有变更仅提交到`lesson/02-A`分支；PR #78保持Open/Draft、未合并；未改变仓库Private状态。
