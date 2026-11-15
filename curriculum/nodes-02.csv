@@ -1,0 +1,4 @@
+node_id,lesson_id,title,node_kind,objective,estimate_minutes,artifact,lesson_anchor,assessment_id,source_ids,status
+K-02-A-01,02-A,股票与股东身份,concept,解释持有普通股与股东身份的关系并区分股东权益与公司法人财产,15,股票权益关系图与情境辨析,lessons/unit-02/02-A.md#node-K-02-A-01,Q-02-A-01,,proposed
+K-02-A-02,02-A,持股数量与持股比例,concept,在明确股份类别和总股数口径的简化情境中解释股数与持股比例并指出比例的解释边界,15,持股数量与比例简表,lessons/unit-02/02-A.md#node-K-02-A-02,Q-02-A-02,,proposed
+K-02-A-03,02-A,股东有限责任的基本边界,concept,解释股东有限责任的基本含义并区分责任边界与股票投资价值损失且识别待核法定例外,15,有限责任边界辨析表,lessons/unit-02/02-A.md#node-K-02-A-03,Q-02-A-03,,proposed
