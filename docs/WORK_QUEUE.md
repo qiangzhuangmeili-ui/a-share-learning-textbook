@@ -1,6 +1,6 @@
 # 教材项目工作队列
 
-> 更新日期：2026-10-31。此文件是管理快照，不代替GitHub Issue、PR和实际文件。PR状态以GitHub元数据为准；本文件不授权合并、公开或发行。
+> 更新日期：2026-11-15。此文件是管理快照，不代替GitHub Issue、PR和实际文件。PR状态以GitHub元数据为准；本文件不授权合并、公开或发行。
 
 ## 管理原则
 
@@ -30,7 +30,7 @@
 | 顺序 | 课程 | 当前状态 | 下一步 |
 |---|---|---|---|
 | 1 | 01-G《知识整合与综合验收》 | Issue [#74](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/74)；分支`lesson/01-G`；主PR [#75](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/75) Open/Draft；G0—G5按阶段完成；2026-11-01独立定向复审关闭M1及m1—m5，授予**G6-content-pass（90/100，Critical=0、Major=0、Minor=1非阻断）**；项目负责人于2026-11-01明确采纳报告并批准进入G7；**G7构建候选与发布安全检查进行中** | G2台账49条claim-source映射、40个原子主张；G3冻结三个节点、正式题号和15+15+30分钟预算。G5学生练习、6张自检卡、独立Private教师评分合同及9份虚构回归案例已完成。G6首次全量审查90/100、Critical=0、Major=1（M1）、Minor=5；2026-11-01定向复审确认M1和m1—m5关闭，无新Critical/Major，另记M6为非阻断台账事项。编辑批准依据为项目负责人本轮明确指示进入G7。当前G7已生成4个HTML页面、2张SVG、3份图谱CSV快照及11项离线ZIP候选包；15/15公开来源链接已成功打开；HTML内部导航、3个稳定知识节点锚点、Q01—Q03题目锚点、6张自检卡回链、图片路径和学生答案隔离静态检查通过。ZIP结构、中央目录、11项CRC32及UTF-8文件名已由自定义解析器逐项验证；外部unzip/7-Zip兼容性抽测待做；PDF尚未构建；最终版权/再分发权限核验及G7最终验收尚未完成。G7未通过前不得归档为已发行、合并main、创建Release或公开仓库。稳定节点ID、G0范围和课程图谱未修改 |
-| 2 | 02《股票所有权与投资回报》 | 尚未启动 | 01-G按G0—G7完成后，按课程计划创建02的G0 Issue和主分支 |
+| 2 | 02《股票所有权与投资回报》 | **02-A G0候选已启动**：Issue [#77](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/77)、分支 `lesson/02-A`、主PR [#78](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/78) Open/Draft；G0待负责人签收；G1未启动 | 用户于2026-11-15明确要求并行开展02-A G0范围准备。此为受控并行例外，不改变课程学习顺序；**G1资料采集须等待01-G G7完成，并以PR #71课程架构审定版本为依据**。不得因G0启动宣称02-A教材已开始撰写或事实已核验 |
 | 3 | 03—39 | 尚未启动或按各自Issue记录 | 逐课启动，不提前虚构整套图谱、来源核证或审稿通过状态 |
 
 ### 01-G阶段门禁跟踪
