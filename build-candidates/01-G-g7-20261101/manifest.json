@@ -1,0 +1,114 @@
+{
+  "lesson_id": "01-G",
+  "title": "知识整合与综合验收",
+  "build_stage": "G7 candidate",
+  "build_date": "2026-11-01",
+  "release_status": "candidate-not-released",
+  "repository_visibility": "Private",
+  "editor_approval": {
+    "status": "approved",
+    "date": "2026-11-01",
+    "basis": "Project owner explicitly instructed entry into G7; approval transition is recorded in reviews/01-G-editor-approval-20261101.md"
+  },
+  "g6": {
+    "status": "G6-content-pass",
+    "score": 90,
+    "critical": 0,
+    "major": 0,
+    "minor": 1,
+    "review": "reviews/01-G-g6-targeted-rereview-20261101.md",
+    "review_blob_sha": "69b98a27f1b43e67459a459ae9812272e0a20e97"
+  },
+  "source_cutoff_date": "2026-10-30",
+  "inputs": {
+    "lessons/unit-01/01-G.md": "6444874de14543492aae4e1dad94c8e92d300d88",
+    "assessment/unit-01/01-G.md": "f25fab631e80c11997088fa10cfa0c1e50b6698a",
+    "cards/unit-01/01-G.json": "a9be4acdd3235ef73ca12d6b1419e176cc4bd9f3",
+    "lessons/unit-01/assets/01-G-financing-relations.svg": "5665f99a4544933f83c0fa03414b8dc18c280a43",
+    "lessons/unit-01/assets/01-G-market-roles.svg": "f119f928454e4996bacf7829b7e23478a5c8c01b",
+    "curriculum/nodes-01.csv": "35e65cefca4b2bf91d568af3c245ce741b46531f",
+    "curriculum/edges-01.csv": "6fdaab5bf4bffa77b0e42ed8049464a8a75f5832",
+    "curriculum/lesson-map-01.csv": "91cccefab4093b9ed79bb12a23521dda39dab0be",
+    "sources/sources.csv": "6e2a9d1b9973bf727b0eb42aa66e5f4f6aeab634",
+    "sources/claim-ledgers/01-G.csv": "6f04194df7c464a940ac064312c436cb757eb8f3"
+  },
+  "outputs": {
+    "index.html": "11cdd45c1a20a23ecafabc49a2c4c898ae5c0231",
+    "教材.html": "5182424a3bb25fe292d42cf8915330edaa4afeed",
+    "课后练习.html": "75ffb5b0249a24b73c0a1996065800d47f48e73f",
+    "self-check.html": "116e215f270e7e006bb3af8f9e3f55fa8c0e0277",
+    "assets/01-G-financing-relations.svg": "5665f99a4544933f83c0fa03414b8dc18c280a43",
+    "assets/01-G-market-roles.svg": "f119f928454e4996bacf7829b7e23478a5c8c01b",
+    "data/nodes-01.csv": "35e65cefca4b2bf91d568af3c245ce741b46531f",
+    "data/edges-01.csv": "6fdaab5bf4bffa77b0e42ed8049464a8a75f5832",
+    "data/lesson-map-01.csv": "91cccefab4093b9ed79bb12a23521dda39dab0be",
+    "README.md": "b91b0459510148ea6c8391220c979ddccd5f0ba0",
+    "01-G-网页学习包.zip": "6c0368b0d1584132b4e800b80733c8298337614b"
+  },
+  "package_scope": "Student-only candidate; excludes teacher answers, rubrics, key-error dictionary and synthetic regression responses",
+  "graph_snapshot": {
+    "nodes": "data/nodes-01.csv",
+    "edges": "data/edges-01.csv",
+    "lesson_map": "data/lesson-map-01.csv"
+  },
+  "link_check_status": "15/15 public source URLs opened successfully; internal HTML navigation and stable anchors statically verified; private review URL removed from student package",
+  "pdf_status": "not-built; ReportLab build and PDF text/visual checks pending",
+  "offline_zip_status": "built; custom parser verified 11/11 entries, central directory and per-entry CRC32; external unzip utility compatibility spot-check pending",
+  "copyright_status": "Private candidate only; no source text or third-party images copied; most source pages do not explicitly grant full-text translation or redistribution rights; no public release authorized",
+  "ci_status": "CI-not-executed",
+  "offline_zip_blob_sha": "6c0368b0d1584132b4e800b80733c8298337614b",
+  "builder_script": {
+    "path": "scripts/build_01g_g7_web.mjs",
+    "blob_sha": "8d08151781a1c65bc543ad26c88a778091401381",
+    "status": "saved-for-reproducibility; not yet executed as standalone Node CLI"
+  },
+  "graph_validation": {
+    "nodes": 21,
+    "edges": 35,
+    "requires_edges": 30,
+    "lesson_map_rows": 21,
+    "g_nodes": [
+      "K-01-G-01",
+      "K-01-G-02",
+      "K-01-G-03"
+    ],
+    "g_related_edges": 8,
+    "missing_endpoints": 0,
+    "requires_cycle": false
+  },
+  "html_validation": {
+    "pages": 4,
+    "doctype_lang_csp": true,
+    "inline_scripts": false,
+    "internal_links": "all resolved",
+    "local_images": "2/2 SVG paths resolved",
+    "stable_node_anchors": "3/3",
+    "assessment_anchors": "3/3",
+    "self_check_retry_links": "6/6"
+  },
+  "external_source_links": {
+    "checked": 15,
+    "opened": 15,
+    "failed": 0,
+    "checked_on": "2026-11-01"
+  },
+  "offline_zip": {
+    "blob_sha": "6c0368b0d1584132b4e800b80733c8298337614b",
+    "bytes": 103634,
+    "entries": 11,
+    "utf8_names": true,
+    "crc32_calculated": true,
+    "zip_local_header_signature": true,
+    "zip_eocd_signature": true,
+    "extract_validation": "custom parser: 11/11 entries parsed; central directory count=11; CRC32 all match; UTF-8 flags and expected names verified; no unexpected entries",
+    "external_unzip_spot_check": "pending"
+  },
+  "g7_preflight_report": "reviews/01-G-g7-preflight-20261101.md",
+  "g7_handoff": "reviews/01-G-g7-handoff-20261101.md",
+  "g7_status": "in-progress; HTML and offline ZIP candidate generated; PDF, ZIP extraction, standalone builder rerun, final rights review and final acceptance pending",
+  "pdf_builder_script": {
+    "path": "scripts/build_01g_g7_pdf.py",
+    "blob_sha": "73697de387ce27fa766fb3b9a7111e6350489268",
+    "status": "saved; not yet executed; requires ReportLab + svglib; STSong-Light CID font"
+  }
+}
