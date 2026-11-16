@@ -1,0 +1,81 @@
+{
+  "outputs": {
+    "index.html": "cc7d3bb7dce6e6ff22e7e93273165480495de863",
+    "教材.html": "e148f5e6acdd4508a1fe78cdedd8fa0ac9e7d36f",
+    "课后练习.html": "e1437253331f5810b7b2bec6a535f691d0f26a9e",
+    "self-check.html": "266af8a5e54303409e38157eb9ab6212b2c65c4f"
+  },
+  "lesson_id": "01-G",
+  "build_stage": "G7 candidate",
+  "build_date": "2026-11-16",
+  "release_status": "candidate-not-released",
+  "g7_validation_status": "validated-awaiting-owner-approval",
+  "g7_validation_date": "2026-11-16",
+  "owner_final_approval": false,
+  "public_redistribution_authorized": false,
+  "repository_visibility": "Private",
+  "g6": {
+    "status": "G6-content-pass",
+    "score": 90,
+    "critical": 0,
+    "major": 0,
+    "minor": 1,
+    "review": "reviews/01-G-g6-targeted-rereview-20261101.md"
+  },
+  "editor_approval": "approved",
+  "source_cutoff_date": "2026-10-30",
+  "inputs": {
+    "lessons/unit-01/01-G.md": "f1f0e627449c9f4081673a6a5e51cd18edf60565",
+    "assessment/unit-01/01-G.md": "f25fab631e80c11997088fa10cfa0c1e50b6698a",
+    "cards/unit-01/01-G.json": "a9be4acdd3235ef73ca12d6b1419e176cc4bd9f3",
+    "lessons/unit-01/assets/01-G-financing-relations.svg": "5665f99a4544933f83c0fa03414b8dc18c280a43",
+    "lessons/unit-01/assets/01-G-market-roles.svg": "f119f928454e4996bacf7829b7e23478a5c8c01b",
+    "curriculum/nodes-01.csv": "35e65cefca4b2bf91d568af3c245ce741b46531f",
+    "curriculum/edges-01.csv": "6fdaab5bf4bffa77b0e42ed8049464a8a75f5832",
+    "curriculum/lesson-map-01.csv": "91cccefab4093b9ed79bb12a23521dda39dab0be",
+    "sources/sources.csv": "6e2a9d1b9973bf727b0eb42aa66e5f4f6aeab634",
+    "sources/claim-ledgers/01-G.csv": "6f04194df7c464a940ac064312c436cb757eb8f3"
+  },
+  "pdf_status": "built",
+  "pdf_outputs": [
+    {
+      "file": "01-G-教材.pdf",
+      "bytes": 50997,
+      "sha256": "30a53fcaa17a9afd5a4830c348c82576a644b500499cbc16b77535261a434942",
+      "page_count": 10,
+      "extracted_text_chars": 11735,
+      "tounicode_font_instances": 10,
+      "link_annotations": 15
+    },
+    {
+      "file": "01-G-课后练习.pdf",
+      "bytes": 20381,
+      "sha256": "034e7406f5ba51e3f55704ffad00ba8066693ce9621140ca258813e85230ad6b",
+      "page_count": 5,
+      "extracted_text_chars": 4629,
+      "tounicode_font_instances": 5,
+      "link_annotations": 0
+    },
+    {
+      "file": "01-G-自检卡.pdf",
+      "bytes": 7915,
+      "sha256": "46f45a287e9b10b8eca61d096956e67ccf2936b2675c79ff0eb117c2770d63b3",
+      "page_count": 2,
+      "extracted_text_chars": 1566,
+      "tounicode_font_instances": 2,
+      "link_annotations": 0
+    },
+    {
+      "file": "01-G-完整学习材料.pdf",
+      "bytes": 77661,
+      "sha256": "9431c99ad2be728bb49ec8eaf8b88039a34d7abcb3e774df233a7eaa3ee3b9c3",
+      "page_count": 18,
+      "extracted_text_chars": 18071,
+      "tounicode_font_instances": 18,
+      "link_annotations": 15
+    }
+  ],
+  "offline_zip_status": "built",
+  "copyright_status": "Private archive only; no public redistribution authorization",
+  "ci_status": "CI-not-executed"
+}

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1450" height="830" viewBox="0 0 1450 830" role="img" aria-labelledby="title desc">
+<title id="title">投资者持有的对象与权利层级</title>
+<desc id="desc">图示银行存款对应存款人对银行的存款权利；普通股对应股份和股东权利；一般公司债券对应债券持有人对发行人的债权。ETF投资者直接持有基金份额，基金按照基金合同持有底层证券；基金管理人与基金托管人分别以独立机构角色履行管理和托管职责，二者不是同一个机构，也不代表投资者直接持有底层证券。</desc>
+<defs>
+ <marker id="claimArrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#607d96"/></marker>
+ <marker id="assetArrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#21846b"/></marker>
+ <marker id="serviceArrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#8061a2"/></marker>
+ <style>
+ .bg{fill:#f4f7fa}.title{font:700 32px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#18334d}.sub{font:18px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#566a7c}
+ .panel{fill:#fff;stroke:#ccd6e0;stroke-width:2}.n1{fill:#edf4fa;stroke:#7894ae;stroke-width:2}.n2{fill:#edf7f3;stroke:#70a793;stroke-width:2}.n3{fill:#fff5e9;stroke:#d2a06c;stroke-width:2}.n4{fill:#f3eff8;stroke:#9b83b5;stroke-width:2}
+ .h{font:700 21px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#20384e}.b{font:16px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#4c6072}.s{font:15px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#566a7c}
+ .line{stroke:#607d96;stroke-width:3;fill:none;marker-end:url(#claimArrow)}.arrow{stroke:#21846b;stroke-width:3;fill:none;marker-end:url(#assetArrow)}.service{stroke:#8061a2;stroke-width:3;stroke-dasharray:8 6;fill:none;marker-end:url(#serviceArrow)}
+ </style>
+</defs>
+<rect width="1450" height="830" class="bg"/>
+<text x="55" y="62" class="title">投资者买到的是什么？先分清资产与权利层级</text>
+<text x="55" y="100" class="sub">都可以用金额表示，不代表它们代表同一种权利</text>
+
+<rect x="45" y="145" width="660" height="235" rx="18" class="panel"/>
+<text x="75" y="185" class="h">银行存款</text>
+<rect x="90" y="225" width="230" height="90" rx="12" class="n1"/>
+<text x="205" y="262" text-anchor="middle" class="h">存款人</text><text x="205" y="291" text-anchor="middle" class="b">资金存入银行</text>
+<path d="M320 270 H425" class="line"/>
+<rect x="430" y="225" width="220" height="90" rx="12" class="n2"/>
+<text x="540" y="262" text-anchor="middle" class="h">商业银行</text><text x="540" y="291" text-anchor="middle" class="b">存款合同相对方</text>
+<text x="370" y="345" text-anchor="middle" class="s">存款人取得对银行的存款权利</text>
+
+<rect x="745" y="145" width="660" height="235" rx="18" class="panel"/>
+<text x="775" y="185" class="h">普通股</text>
+<rect x="790" y="225" width="230" height="90" rx="12" class="n1"/>
+<text x="905" y="262" text-anchor="middle" class="h">股东</text><text x="905" y="291" text-anchor="middle" class="b">持有公司股份</text>
+<path d="M1020 270 H1125" class="arrow"/>
+<rect x="1130" y="225" width="220" height="90" rx="12" class="n2"/>
+<text x="1240" y="262" text-anchor="middle" class="h">股份及股东权利</text><text x="1240" y="291" text-anchor="middle" class="b">权益关系</text>
+<text x="1070" y="345" text-anchor="middle" class="s">不等于直接拥有公司某项具体财产</text>
+
+<rect x="45" y="415" width="660" height="255" rx="18" class="panel"/>
+<text x="75" y="455" class="h">一般公司债券</text>
+<rect x="90" y="500" width="230" height="90" rx="12" class="n1"/>
+<text x="205" y="537" text-anchor="middle" class="h">债券持有人</text><text x="205" y="566" text-anchor="middle" class="b">持有公司债券</text>
+<path d="M320 545 H425" class="line"/>
+<rect x="430" y="500" width="220" height="90" rx="12" class="n3"/>
+<text x="540" y="537" text-anchor="middle" class="h">发行人债务</text><text x="540" y="566" text-anchor="middle" class="b">约定本息偿付义务</text>
+<text x="370" y="630" text-anchor="middle" class="s">债权关系；约定偿付不等于保证兑付</text>
+
+<rect x="745" y="415" width="660" height="340" rx="18" class="panel"/>
+<text x="775" y="455" class="h">ETF基金份额</text>
+<rect x="780" y="490" width="185" height="65" rx="12" class="n1"/>
+<text x="872" y="518" text-anchor="middle" class="h">ETF投资者</text><text x="872" y="542" text-anchor="middle" class="b">直接持有基金份额</text>
+<path d="M965 522 H1015" class="arrow"/>
+<rect x="1020" y="490" width="340" height="65" rx="12" class="n2"/>
+<text x="1190" y="518" text-anchor="middle" class="h">ETF基金份额</text><text x="1190" y="542" text-anchor="middle" class="b">投资者直接持有的权利对象</text>
+
+<rect x="780" y="585" width="250" height="65" rx="12" class="n4"/>
+<text x="905" y="611" text-anchor="middle" class="h">基金管理人</text><text x="905" y="635" text-anchor="middle" class="b">依法管理基金财产</text>
+<rect x="1090" y="585" width="250" height="65" rx="12" class="n4"/>
+<text x="1215" y="611" text-anchor="middle" class="h">基金托管人</text><text x="1215" y="635" text-anchor="middle" class="b">依法履行托管职责</text>
+<path d="M905 650 C905 675 970 675 1015 690" class="service"/>
+<path d="M1215 650 C1215 675 1170 675 1145 690" class="service"/>
+<rect x="935" y="690" width="290" height="48" rx="10" class="n2"/>
+<text x="1080" y="711" text-anchor="middle" class="h">基金财产 / 底层资产</text>
+<text x="1080" y="730" text-anchor="middle" class="s">基金按合同持有底层证券</text>
+
+<text x="725" y="795" text-anchor="middle" class="s">投资者持有基金份额；基金持有底层证券。管理人与托管人分别履职，是不同机构，不代表投资者直接持有底层证券。</text>
+</svg>

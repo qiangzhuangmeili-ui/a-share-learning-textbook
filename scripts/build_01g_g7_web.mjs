@@ -1,12 +1,13 @@
 #!/usr/bin/env node
 // Deterministic 01-G G7 student HTML + offline ZIP candidate builder.
 // Node.js built-ins only. This script does not publish, merge, or create a Release.
-const fs = require('node:fs/promises');
-const path = require('node:path');
-const crypto = require('node:crypto');
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import crypto from 'node:crypto';
 
 const root = path.resolve(process.argv[2] || process.cwd());
-const out = path.resolve(process.argv[3] || path.join(root, 'build-candidates/01-G-g7-20261101'));
+const out = path.resolve(process.argv[3] || path.join(root, 'build-candidates/01-G-g7-20261116'));
+const buildDate = process.argv[4] || '2026-11-16';
 const INPUT = {
   lesson: 'lessons/unit-01/01-G.md',
   assessment: 'assessment/unit-01/01-G.md',
@@ -55,9 +56,9 @@ function render(md) {
     if (m) { flush(); out += '<figure><img loading="lazy" src="' + esc(m[2]) + '" alt="' + esc(m[1]) + '"><figcaption>' + esc(m[1]) + '</figcaption></figure>\n'; i++; continue; }
     m = raw.match(/^(#{1,4})\s+(.*)$/);
     if (m) {
-      flush(); const n = m[1].length, text = m[2], q = text.match(/Q-01-G-0[123]/);
+      flush(); const n = m[1].length, tag = n + 1, text = m[2], q = text.match(/Q-01-G-0[123]/);
       const id = q ? q[0] : 'section-' + (i+1);
-      out += '<h' + n + ' id="' + id + '">' + inline(text) + '</h' + n + '>\n'; i++; continue;
+      out += '<h' + tag + ' id="' + id + '">' + inline(text) + '</h' + tag + '>\n'; i++; continue;
     }
     if (t === '---' || t === '***') { flush(); out += '<hr>\n'; i++; continue; }
     if (t.startsWith('|')) {
@@ -93,9 +94,9 @@ function render(md) {
   }
   flush(); return out;
 }
-const css = 'body{margin:0;background:#f3f6f9;color:#1d2935;font:16px/1.78 -apple-system,BlinkMacSystemFont,"Noto Sans CJK SC","Microsoft YaHei",sans-serif}header{background:#173a57;color:#fff;padding:28px max(20px,calc((100vw - 960px)/2)) 24px}header h1{font-size:28px;line-height:1.35}nav{max-width:1000px;margin:18px auto;padding:0 20px;display:flex;gap:10px;flex-wrap:wrap}nav a{background:#fff;border:1px solid #d7e0e8;border-radius:9px;padding:7px 12px;text-decoration:none;color:#245b85}main{max-width:1000px;margin:0 auto 28px;padding:30px clamp(18px,4vw,42px);background:#fff;border:1px solid #dce3ea;border-radius:14px}h1,h2,h3{line-height:1.4;color:#183a55}h2{margin-top:32px;padding-bottom:8px;border-bottom:1px solid #dce3ea}h3{margin-top:24px}a{color:#1e5d91;overflow-wrap:anywhere}figure{text-align:center;margin:24px auto}figure img{max-width:100%;height:auto;border:1px solid #dce3ea;border-radius:8px}figcaption,footer{font-size:13px;color:#637181}.table-wrap{overflow-x:auto;margin:16px 0}table{border-collapse:collapse;width:100%;font-size:14px}th,td{border:1px solid #d3dce5;padding:9px 10px;text-align:left;vertical-align:top}th{background:#edf2f6}li{margin:5px 0}code{background:#f1f4f7;padding:1px 4px;border-radius:4px}blockquote{margin:18px 0;padding:12px 18px;border-left:4px solid #91a9bd;background:#f5f8fb}.card,.status{border:1px solid #d8e1e9;border-radius:12px;padding:18px;margin:16px 0}.hint{background:#f3f7fa;border-left:4px solid #92aabe;padding:10px 14px}.anchor{display:block;visibility:hidden}@media(max-width:600px){main{border-radius:0;border-left:0;border-right:0;padding:22px 16px}}@media print{body{background:#fff}header{background:#fff;color:#111}nav,footer{display:none}main{border:0;margin:0;padding:0}figure,table,.card{break-inside:avoid}}';
+const css = '*{box-sizing:border-box}body{margin:0;background:#f3f6f9;color:#1d2935;font:16px/1.78 -apple-system,BlinkMacSystemFont,"Noto Sans CJK SC","Microsoft YaHei",sans-serif}header{background:#173a57;color:#fff;padding:28px max(20px,calc((100vw - 960px)/2)) 24px}header h1{font-size:28px;line-height:1.35}nav{max-width:1000px;margin:18px auto;padding:0 20px;display:flex;gap:10px;flex-wrap:wrap}nav a{background:#fff;border:1px solid #d7e0e8;border-radius:9px;padding:7px 12px;text-decoration:none;color:#245b85}main{max-width:1000px;margin:0 auto 28px;padding:30px clamp(18px,4vw,42px);background:#fff;border:1px solid #dce3ea;border-radius:14px}h1,h2,h3,h4,h5{line-height:1.4;color:#183a55;overflow-wrap:anywhere}p,li,td{overflow-wrap:anywhere}h2{margin-top:32px;padding-bottom:8px;border-bottom:1px solid #dce3ea}h3{margin-top:24px}h4{margin-top:18px}h5{margin-top:14px}a{color:#1e5d91;overflow-wrap:anywhere}figure{text-align:center;margin:24px auto}figure img{max-width:100%;height:auto;border:1px solid #dce3ea;border-radius:8px}figcaption,footer{font-size:13px;color:#637181}.table-wrap{overflow-x:auto;margin:16px 0}table{border-collapse:collapse;width:100%;font-size:14px}th,td{border:1px solid #d3dce5;padding:9px 10px;text-align:left;vertical-align:top}th{background:#edf2f6}li{margin:5px 0}code{background:#f1f4f7;padding:1px 4px;border-radius:4px}blockquote{margin:18px 0;padding:12px 18px;border-left:4px solid #91a9bd;background:#f5f8fb}.card,.status{border:1px solid #d8e1e9;border-radius:12px;padding:18px;margin:16px 0}.hint{background:#f3f7fa;border-left:4px solid #92aabe;padding:10px 14px}.anchor{display:block;visibility:hidden}@media(max-width:600px){main{border-radius:0;border-left:0;border-right:0;padding:22px 16px}}@media print{body{background:#fff}header{background:#fff;color:#111}nav,footer{display:none}main{border:0;margin:0;padding:0}figure,table,.card{break-inside:avoid}}';
 function page(title, subtitle, body) {
-  return '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta http-equiv="Content-Security-Policy" content="default-src \'self\'; img-src \'self\' data:; style-src \'unsafe-inline\'; script-src \'none\'; object-src \'none\'; base-uri \'none\'; form-action \'none\'"><title>' + esc(title) + '</title><style>' + css + '</style></head><body><header><small>股票知识学习 · 第一单元</small><h1>' + esc(title) + '</h1><p>' + esc(subtitle) + '</p></header><nav><a href="index.html">学习包首页</a><a href="教材.html">教材</a><a href="课后练习.html">课后练习</a><a href="self-check.html">自检卡</a></nav><main>' + body + '</main><footer>01-G学生学习材料候选版 · G6内容审查通过 · G7候选，尚未发行 · 不含教师答案</footer></body></html>';
+  return '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta http-equiv="Content-Security-Policy" content="default-src \'self\'; img-src \'self\' file: data:; style-src \'unsafe-inline\'; script-src \'none\'; object-src \'none\'; base-uri \'none\'; form-action \'none\'"><title>' + esc(title) + '</title><style>' + css + '</style></head><body><header><small>股票知识学习 · 第一单元</small><h1>' + esc(title) + '</h1><p>' + esc(subtitle) + '</p></header><nav><a href="index.html">学习包首页</a><a href="教材.html">教材</a><a href="课后练习.html">课后练习</a><a href="self-check.html">自检卡</a></nav><main>' + body + '</main><footer>01-G学生学习材料候选版 · G6内容审查通过 · G7候选，尚未发行 · 不含教师答案</footer></body></html>';
 }
 function gitBlobSha(buf) { return crypto.createHash('sha1').update('blob ' + buf.length + '\0').update(buf).digest('hex'); }
 function crc32(buf) { let c=0xffffffff; for (const b of buf) { c^=b; for(let k=0;k<8;k++) c=(c>>>1)^((c&1)?0xedb88320:0); } return (c^0xffffffff)>>>0; }
@@ -133,13 +134,19 @@ async function main() {
     [INPUT.nodes]:'data/nodes-01.csv',[INPUT.edges]:'data/edges-01.csv',[INPUT.lessonMap]:'data/lesson-map-01.csv'
   };
   for (const [src,dst] of Object.entries(copyMap)) await fs.copyFile(path.join(root,src),path.join(out,dst));
-  const readme='01-G 离线学习包（G7候选版）\n\n包含4个HTML页面、2张SVG、3份图谱CSV快照、manifest和本说明。解压后打开 index.html。\n本包为Private候选材料，尚未完成G7最终验收，不得公开再分发。\nPDF未包含在本ZIP中，尚未构建。\n不包含教师答案、评分rubric、关键错误字典或教师回归作答。\n';
+  const pdfManifestPath=path.join(out,'pdf','pdf-build-manifest.json');
+  let pdfManifest=null;
+  try { pdfManifest=JSON.parse(await fs.readFile(pdfManifestPath,'utf8')); } catch {}
+  const readme='01-G 离线学习包（G7候选版）\n\n包含4个HTML页面、2张SVG、3份图谱CSV快照、manifest和本说明。解压后打开 index.html。\n本包为Private学生学习候选材料，尚未授权公开再分发。\n'+(pdfManifest?'另含4份PDF，位于 pdf/ 目录。\n':'PDF尚未构建。\n')+'不包含教师答案、评分rubric、关键错误字典或教师回归作答。\n';
   await fs.writeFile(path.join(out,'README.md'),readme,'utf8');
   const inputShas={}; for (const p of Object.values(INPUT)) inputShas[p]=gitBlobSha(await fs.readFile(path.join(root,p)));
-  const manifest={outputs:{},lesson_id:'01-G',build_stage:'G7 candidate',build_date:'2026-11-01',release_status:'candidate-not-released',repository_visibility:'Private',g6:{status:'G6-content-pass',score:90,critical:0,major:0,minor:1,review:'reviews/01-G-g6-targeted-rereview-20261101.md'},editor_approval:'approved',source_cutoff_date:'2026-10-30',inputs:inputShas,pdf_status:'not-built',offline_zip_status:'built',copyright_status:'Private candidate only; redistribution rights review pending',ci_status:'CI-not-executed'};
+  const pdfOutputs=pdfManifest ? pdfManifest.outputs : [];
+  const manifest={outputs:{},lesson_id:'01-G',build_stage:'G7 candidate',build_date:buildDate,release_status:'candidate-not-released',g7_validation_status:'validated-awaiting-owner-approval',g7_validation_date:'2026-11-16',owner_final_approval:false,public_redistribution_authorized:false,repository_visibility:'Private',g6:{status:'G6-content-pass',score:90,critical:0,major:0,minor:1,review:'reviews/01-G-g6-targeted-rereview-20261101.md'},editor_approval:'approved',source_cutoff_date:'2026-10-30',inputs:inputShas,pdf_status:pdfManifest?'built':'not-built',pdf_outputs:pdfOutputs,offline_zip_status:'built',copyright_status:'Private archive only; no public redistribution authorization',ci_status:'CI-not-executed'};
   for (const [n,c] of Object.entries(outputs)) manifest.outputs[n]=gitBlobSha(Buffer.from(c,'utf8'));
   await fs.writeFile(path.join(out,'manifest.json'),JSON.stringify(manifest,null,2)+'\n','utf8');
-  const zipFiles={}; for (const n of await fs.readdir(out,{recursive:true})) { const full=path.join(out,n); if ((await fs.stat(full)).isFile()) zipFiles[n.replaceAll(path.sep,'/')]=await fs.readFile(full); }
+  const packageFiles=['index.html','教材.html','课后练习.html','self-check.html','README.md','manifest.json','assets/01-G-financing-relations.svg','assets/01-G-market-roles.svg','data/nodes-01.csv','data/edges-01.csv','data/lesson-map-01.csv'];
+  if (pdfManifest) packageFiles.push('pdf/01-G-教材.pdf','pdf/01-G-课后练习.pdf','pdf/01-G-自检卡.pdf','pdf/01-G-完整学习材料.pdf','pdf/pdf-build-manifest.json');
+  const zipFiles={}; for (const relative of packageFiles) zipFiles[relative]=await fs.readFile(path.join(out,relative));
   await fs.writeFile(path.join(out,'01-G-网页学习包.zip'),zipStore(zipFiles));
   console.log(JSON.stringify({out,htmlPages:Object.keys(outputs).length,cardCount:cards.cards.length,zipEntries:Object.keys(zipFiles).length}));
 }

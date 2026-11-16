@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Build 01-G student PDFs with ReportLab Platypus and SVG vector rendering.
 
-Requires reportlab and svglib. Uses ReportLab's built-in STSong-Light CID font
-for Simplified Chinese. This script builds candidate PDFs only; it does not publish.
+Requires reportlab, svglib and pypdf. Uses ReportLab's built-in STSong-Light CID font
+for Simplified Chinese, with a ToUnicode CMap added for reliable text extraction. This script builds candidate PDFs only; it does not publish.
 """
 from pathlib import Path
 import argparse, hashlib, html, json, re
@@ -11,8 +11,11 @@ from reportlab.lib import colors
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.units import mm
+from reportlab.graphics.shapes import String
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.cidfonts import UnicodeCIDFont
+from pypdf import PdfReader, PdfWriter
+from pypdf.generic import DecodedStreamObject, NameObject
 from reportlab.platypus import (
     SimpleDocTemplate, Paragraph, Spacer, PageBreak, Table, TableStyle,
     Flowable, KeepTogether, HRFlowable
@@ -34,11 +37,59 @@ WIDTH = PAGE_W - LEFT - RIGHT
 def git_blob_sha(data: bytes) -> str:
     return hashlib.sha1(("blob %d\0" % len(data)).encode() + data).hexdigest()
 
+TO_UNICODE_CMAP = b"""/CIDInit /ProcSet findresource begin
+12 dict begin
+begincmap
+/CIDSystemInfo << /Registry (Adobe) /Ordering (UCS) /Supplement 0 >> def
+/CMapName /Adobe-Identity-UCS def
+/CMapType 2 def
+1 begincodespacerange
+<0000> <FFFF>
+endcodespacerange
+1 beginbfrange
+<0000> <FFFF> <0000>
+endbfrange
+endcmap
+CMapName currentdict /CMap defineresource pop
+end
+end
+"""
+
+def add_tounicode(path: Path) -> int:
+    reader = PdfReader(str(path))
+    writer = PdfWriter(clone_from=reader)
+    patched = 0
+    for page_obj in writer.pages:
+        resources = page_obj.get("/Resources", {})
+        fonts = resources.get("/Font", {})
+        for font_ref in fonts.values():
+            font = font_ref.get_object()
+            if font.get("/Subtype") == "/Type0" and font.get("/Encoding") == "/UniGB-UCS2-H":
+                cmap = DecodedStreamObject()
+                cmap.set_data(TO_UNICODE_CMAP)
+                font[NameObject("/ToUnicode")] = writer._add_object(cmap)
+                patched += 1
+    temp = path.with_name(path.stem + ".tounicode.tmp.pdf")
+    with temp.open("wb") as stream:
+        writer.write(stream)
+    temp.replace(path)
+    return patched
+
 def inline_md(text: str) -> str:
-    s = html.escape(text, quote=False)
+    links = []
+    def replace_link(match):
+        label = html.escape(match.group(1), quote=False)
+        url = html.escape(match.group(2), quote=True)
+        token = "@@LINK%d@@" % len(links)
+        links.append('<link href="%s" color="#1e5d91">%s</link>' % (url, label))
+        return token
+    s = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", replace_link, text)
+    s = html.escape(s, quote=False)
     s = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
     s = re.sub(r"(?<!\*)\*([^*]+)\*(?!\*)", r"<i>\1</i>", s)
     s = re.sub(r"\[(\d+(?:[,\-–]\d+)*)\]", r"<super>[\1]</super>", s)
+    for i, link in enumerate(links):
+        s = s.replace("@@LINK%d@@" % i, link)
     return s
 
 def make_styles():
@@ -69,6 +120,18 @@ class SVGFlowable(Flowable):
         renderPDF.draw(self.drawing, self.canv, 0, 0)
         self.canv.restoreState()
 
+def apply_svg_font(node):
+    """Use the registered CJK CID font for every SVG text node.
+
+    svglib otherwise maps the SVG's Noto Sans CJK / Microsoft YaHei family
+    names to Helvetica, which produces missing-glyph boxes in the PDF.
+    """
+    if isinstance(node, String):
+        node.fontName = FONT
+    for child in getattr(node, "contents", []) or []:
+        apply_svg_font(child)
+
+
 def parse_markdown(md: str, root: Path, styles, include_svg=True):
     lines = md.splitlines()
     story, i, para = [], 0, []
@@ -96,6 +159,7 @@ def parse_markdown(md: str, root: Path, styles, include_svg=True):
                 drawing = svg2rlg(str(svg_path))
                 if drawing is None:
                     raise RuntimeError("SVG could not be parsed: " + str(svg_path))
+                apply_svg_font(drawing)
                 story.extend([SVGFlowable(drawing), Spacer(1, 8)])
             i += 1; continue
         heading = re.match(r'^(#{1,4})\s+(.*)$', raw)
@@ -177,9 +241,21 @@ def build_pdf(path, story, title):
                             topMargin=TOP+5*mm, bottomMargin=BOTTOM+3*mm, title=title,
                             author="股票知识学习")
     doc.build(story, onFirstPage=page, onLaterPages=page)
+    tounicode_font_instances = add_tounicode(path)
+    reader = PdfReader(str(path))
+    extracted = "\n".join(page.extract_text() or "" for page in reader.pages)
+    if not extracted.strip():
+        raise RuntimeError("PDF text extraction returned no text after ToUnicode mapping: %s" % path.name)
+    if re.search(r"\]\(https?://", extracted):
+        raise RuntimeError("Raw Markdown link syntax remains in PDF text: %s" % path.name)
+    link_annotations = sum(
+        1 for page in reader.pages for annot_ref in page.get("/Annots", [])
+        if annot_ref.get_object().get("/Subtype") == "/Link"
+    )
     data = path.read_bytes()
     return {"file": path.name, "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest(),
-            "page_count": len(re.findall(rb"/Type\s*/Page\b", data))}
+            "page_count": len(reader.pages), "extracted_text_chars": len(extracted),
+            "tounicode_font_instances": tounicode_font_instances, "link_annotations": link_annotations}
 
 def main():
     parser = argparse.ArgumentParser()
@@ -205,7 +281,11 @@ def main():
     results.append(build_pdf(out/"01-G-完整学习材料.pdf", combined, "01-G 完整学习材料"))
     manifest = {
         "lesson_id":"01-G", "build_stage":"G7 candidate", "renderer":"ReportLab Platypus",
-        "cjk_font":"STSong-Light CIDFont", "svg_renderer":"svglib + ReportLab renderPDF",
+        "cjk_font":"STSong-Light CIDFont with ToUnicode CMap",
+        "pdf_text_extraction":"pypdf extraction checked after ToUnicode mapping",
+        "source_links":"Markdown source labels rendered as clickable PDF link annotations",
+        "svg_renderer":"svglib + ReportLab renderPDF; SVG text nodes use STSong-Light CIDFont",
+        "svg_text_font":FONT,
         "source_fingerprints":{
             "lesson":git_blob_sha((root/"lessons/unit-01/01-G.md").read_bytes()),
             "assessment":git_blob_sha((root/"assessment/unit-01/01-G.md").read_bytes()),

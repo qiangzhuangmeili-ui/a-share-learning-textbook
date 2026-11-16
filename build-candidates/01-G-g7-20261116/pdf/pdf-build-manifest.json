@@ -1,0 +1,55 @@
+{
+  "lesson_id": "01-G",
+  "build_stage": "G7 candidate",
+  "renderer": "ReportLab Platypus",
+  "cjk_font": "STSong-Light CIDFont with ToUnicode CMap",
+  "pdf_text_extraction": "pypdf extraction checked after ToUnicode mapping",
+  "source_links": "Markdown source labels rendered as clickable PDF link annotations",
+  "svg_renderer": "svglib + ReportLab renderPDF; SVG text nodes use STSong-Light CIDFont",
+  "svg_text_font": "STSong-Light",
+  "source_fingerprints": {
+    "lesson": "f1f0e627449c9f4081673a6a5e51cd18edf60565",
+    "assessment": "f25fab631e80c11997088fa10cfa0c1e50b6698a",
+    "cards": "a9be4acdd3235ef73ca12d6b1419e176cc4bd9f3"
+  },
+  "outputs": [
+    {
+      "file": "01-G-教材.pdf",
+      "bytes": 50997,
+      "sha256": "30a53fcaa17a9afd5a4830c348c82576a644b500499cbc16b77535261a434942",
+      "page_count": 10,
+      "extracted_text_chars": 11735,
+      "tounicode_font_instances": 10,
+      "link_annotations": 15
+    },
+    {
+      "file": "01-G-课后练习.pdf",
+      "bytes": 20381,
+      "sha256": "034e7406f5ba51e3f55704ffad00ba8066693ce9621140ca258813e85230ad6b",
+      "page_count": 5,
+      "extracted_text_chars": 4629,
+      "tounicode_font_instances": 5,
+      "link_annotations": 0
+    },
+    {
+      "file": "01-G-自检卡.pdf",
+      "bytes": 7915,
+      "sha256": "46f45a287e9b10b8eca61d096956e67ccf2936b2675c79ff0eb117c2770d63b3",
+      "page_count": 2,
+      "extracted_text_chars": 1566,
+      "tounicode_font_instances": 2,
+      "link_annotations": 0
+    },
+    {
+      "file": "01-G-完整学习材料.pdf",
+      "bytes": 77661,
+      "sha256": "9431c99ad2be728bb49ec8eaf8b88039a34d7abcb3e774df233a7eaa3ee3b9c3",
+      "page_count": 18,
+      "extracted_text_chars": 18071,
+      "tounicode_font_instances": 18,
+      "link_annotations": 15
+    }
+  ],
+  "release_status": "candidate-not-released",
+  "answer_isolation": "Student PDFs contain no teacher answer key or scoring rubric."
+}
