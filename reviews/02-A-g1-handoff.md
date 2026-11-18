@@ -24,7 +24,7 @@
   - 修改 `curriculum/nodes-02.csv`，blob SHA `46657bca850b7f52a2a233f694cd6647616d0e94`；只填入候选source_ids，不改稳定节点字段。
   - 新建 `reviews/02-A-g1-check.md`，blob SHA `90d40547849bb35d071b12ae4521b7ddf0944e17`。
   - 更新 `reviews/02-A-g1-readiness-check-20261116.md`，blob SHA `026168a8d7446da71e52f346828c8bedd1f2732d`。
-  - 本交接单：`reviews/02-A-g1-handoff.md`（创建后由GitHub回读确认SHA）。
+  - 本交接单：`reviews/02-A-g1-handoff.md`（本文件自身blob SHA不在正文自引用；以GitHub当前文件元数据为准，最终SHA随本次PR提交记录保留）。
   - 架构签收同步：`curriculum/phase-01-architecture.md`、`reviews/PHASE-01-ARCHITECTURE-2026-10-26.md)，并更新PR #71说明和签收评论。
 - **工具执行结果：** 文件均已通过GitHub API实际写入`lesson/02-A`或`curriculum/phase-01-architecture`分支；未合并PR，未更改仓库可见性。
 - **已证实事实及来源编号：**
