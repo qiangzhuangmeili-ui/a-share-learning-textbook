@@ -85,3 +85,25 @@ G1交付至少包括来源卡、`sources/sources.csv`增量、G1来源研究报�
 - 负责人审定后，若02-A G0范围不变，在既有PR #78分支启动G1；若课程架构改变02-A范围，先按变更控制修订G0并重新签收。
 
 **状态：G0-pass；G1-readiness-check-complete；G1-BLOCKED；PR #78仍Open/Draft。**
+
+
+## 8. 架构范围决定后的门禁更新｜2026-11-18
+
+课程负责人已于2026-11-18明确决定：09单元公开募集基础设施REITs移入选学／延伸阅读，不纳入基础主线。该决定已落实到PR #71的`curriculum/phase-01-architecture.md` DRAFT 0.2及架构审查补充记录。
+
+### 对02-A的影响
+- 09单元范围调整不改变02-A已签收的G0课程范围、三个稳定节点、正式题号、60分钟预算或01-C建议回顾关系。
+- 02-A G0仍为PASS；目前没有发现需要因本次REITs范围调整而重新签收02-A G0的理由。
+- 原G1门禁中“等待REITs范围决定”的子项已解除。
+
+### 当前唯一未完成门禁
+**PR #71整体第一阶段课程架构仍等待课程负责人正式审定与签收。** PR #71虽已更新为DRAFT 0.2，仍为Open/Draft、未合并；课程负责人尚未对整体10单元架构、单元边界和建议前置关系作正式签收。
+
+因此：
+- G1仍为BLOCKED，不启动来源采集；
+- 不新增`sources/sources.csv`条目或来源卡；
+- 不撰写学生正文，不创建教师参考答案或评分密钥；
+- PR #78继续Open/Draft、仓库保持Private；
+- 收到PR #71整体正式签收后，在现有`lesson/02-A`分支及PR #78中启动G1，不另建堆叠PR。
+
+**更新状态：G0-pass；REITs范围决策-resolved；G1-readiness-check-updated；G1-BLOCKED-pending-PR71-formal-signoff。**
