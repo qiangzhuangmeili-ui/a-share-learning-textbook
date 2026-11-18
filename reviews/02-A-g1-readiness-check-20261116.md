@@ -1,6 +1,6 @@
 # 02-A G1启动门禁核查｜2026-11-16
 
-> **本文件是G1启动前置条件核查，不是G1资料采集交付。G1当前仍为BLOCKED；不得将本文件标记为G1-Pass。**
+> **本文件是G1启动门禁与状态更新记录。2026-11-16及第8节为历史快照；2026-11-18课程负责人已签收整体架构并授权G1，当前状态见第9节。G1资料采集结果见`sources/02-A-g1.md`与`reviews/02-A-g1-check.md`。**
 
 ## 1. 任务身份与审查基线
 
@@ -87,7 +87,9 @@ G1交付至少包括来源卡、`sources/sources.csv`增量、G1来源研究报�
 **状态：G0-pass；G1-readiness-check-complete；G1-BLOCKED；PR #78仍Open/Draft。**
 
 
-## 8. 架构范围决定后的门禁更新｜2026-11-18
+## 8. 架构范围决定后的门禁更新（签收前快照）｜2026-11-18
+
+> 本节记录课程负责人正式签收前的状态；其中“仍等待签收/G1 BLOCKED”的结论已由第9节更新取代。
 
 课程负责人已于2026-11-18明确决定：09单元公开募集基础设施REITs移入选学／延伸阅读，不纳入基础主线。该决定已落实到PR #71的`curriculum/phase-01-architecture.md` DRAFT 0.2及架构审查补充记录。
 
@@ -107,3 +109,37 @@ G1交付至少包括来源卡、`sources/sources.csv`增量、G1来源研究报�
 - 收到PR #71整体正式签收后，在现有`lesson/02-A`分支及PR #78中启动G1，不另建堆叠PR。
 
 **更新状态：G0-pass；REITs范围决策-resolved；G1-readiness-check-updated；G1-BLOCKED-pending-PR71-formal-signoff。**
+
+
+## 9. 课程负责人正式签收与G1执行结果｜2026-11-18
+
+### 9.1 架构签收
+
+课程负责人于2026-11-18明确回复“好的，批准签收。然后启动G1工作”。第一阶段课程架构据此正式签收，签收记录见PR #71的`curriculum/phase-01-architecture.md`第11节及`reviews/PHASE-01-ARCHITECTURE-2026-10-26.md`第7.7节。
+
+- 09单元REITs移入选学／延伸阅读的范围决定已落实并包含在签收基线。
+- PR #71整体架构签收门禁：PASS。
+- 该签收不等于PR #71或PR #78合并，不改变仓库Private状态。
+
+### 9.2 对02-A G0的影响
+
+本次架构签收未改变02-A已签收的课程范围、三个稳定节点、题号映射、60分钟预算或01-C建议回顾关系。G0继续为PASS，无需因09单元REITs范围调整重新签收。
+
+### 9.3 G1实际执行与交付
+
+- `sources/02-A-g1.md`：完成第一轮官方来源卡和G1资料研究报告。
+- `sources/sources.csv`：新增SRC-SAMR-02、SRC-TAX-01、SRC-SPC-01；重新核查并更新SRC-CSRC-01、SRC-SAMR-01、SRC-SZSE-02的访问日期和状态。
+- `curriculum/nodes-02.csv`：三个已签收节点增加候选来源ID；node_id、目标、题号、估时和planned状态未改变。
+- `reviews/02-A-g1-check.md`：G1自检记录。
+- `reviews/02-A-g1-handoff.md`：交接02事实核查员的下一阶段工作边界。
+
+**G1结论：G1-pass with explicit exclusions。** 三个节点均已找到直接相关的法律原文或官方辅助资料；法规数据库正文访问限制、旧投教材料时效风险、股份类别/分母、有限责任适用条件等限制均已明确记录。G1通过不代表G2主张核证通过。
+
+### 9.4 仍未执行的工作与限制
+
+- G2尚未开始；尚未建立`sources/claim-ledgers/02-A.csv`。
+- 未撰写学生教材正文、学生练习答案或教师评分密钥。
+- 不更改G0稳定节点、题号、课程边界；不把候选来源关联误写为事实已验证。
+- PR #78保持Open/Draft；不合并、不创建Release、不公开仓库。
+
+**当前状态：G0-pass；架构-owner-signoff-pass；G1-pass-with-explicit-exclusions；G2-not-started；PR #78 Open/Draft。**
