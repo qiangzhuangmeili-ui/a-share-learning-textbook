@@ -19,9 +19,9 @@
 - **本次实际创建/修改文件（含路径）：**
   - 修改 `sources/sources.csv`：初始G2更新commit `af4fe073543ef4deaeed5c6fda1c863cc3d5c09a`；最终精确条文定位补充commit `fbed396ae72c813b2be25d1b1e2207335e19e892`；当前blob SHA `d4e4c026faad0cf431246342b9db659a214360e2`。
   - 修改 `curriculum/nodes-02.csv`：commit `2f64d0d7da5e5a440f83efacaf2a1924bc99aac7`；blob SHA `8d9ab6c771e399d2f33c40d6d3e12cf6efd09b23`。
-  - 新建 `sources/claim-ledgers/02-A.csv`：commit `927e38b576b9d73f47bff583cb2a614535695f0b`；blob SHA `70ae98086fafb5e249870b6f057c126e26501f88`。
-  - 新建 `reviews/02-A-source-review.md`：最终在`lesson/02-A`分支的最新修订commit `8b6a9610d27432e5a443e70a0c23e232fa698435`；blob SHA `9b500d1aa6fdd39c5173b0637587b3193c7dd35f`。
-  - 修改 `reviews/02-A-g1-readiness-check-20261116.md`：最初G2结果更新commit `00d0e16d0a4aa335c50b7185db2adc93c5cd8db6`；随后同步角色03名称的最终commit `a9fe98c34a43803500643aa948e06d19cd40871a`；当前blob SHA `dccb97b3baa38b335b1dfe8c1e783f7f64cce82f`。
+  - 新建 `sources/claim-ledgers/02-A.csv`：初始commit `927e38b576b9d73f47bff583cb2a614535695f0b`；追加一股数量单位及网络查询证明边界的最终commit `5cc3b75d9394bbc9433ec3870aefe831a949efd6`；当前blob SHA `5e6ec30c8e9de706fd58c6f8e99f372a58cc0e65`。
+  - 新建 `reviews/02-A-source-review.md`：最终在`lesson/02-A`分支的最新修订commit `886ffacf8d1a39981dc00ddf28ce0bdb622fe068`；blob SHA `bf25515b9dc7ea5c063c3cfdb409041e5545ed18`。
+  - 修改 `reviews/02-A-g1-readiness-check-20261116.md`：最初G2结果更新commit `00d0e16d0a4aa335c50b7185db2adc93c5cd8db6`；随后同步角色03名称的commit `a9fe98c34a43803500643aa948e06d19cd40871a`；追加登记查询证明边界的最终commit `9df6ae1e51878486bb6dad29de5e60d57fcbb531`；当前blob SHA `e6ca1f780656d2305bd8ef327a7521ac48fc741a`。
   - 新建本交接单：`reviews/02-A-g2-handoff.md`；初始commit `cbfa36b47c4ceaa2ea3ad406f62c0c41207724ed`，角色名称同步commit `da246e71cc2e313b41364cdd59088ce593aba792`；当前SHA以GitHub回读为准。
 - **工具执行结果与操作纠正：**
   - 上述最终交付均写入既有`lesson/02-A`分支，没有新建堆叠PR。
@@ -30,12 +30,12 @@
 - **已证实事实及来源编号：**
   - 公司法人财产、公司债务责任、股东权利及有限责任：SRC-SAMR-02；SRC-TAX-01交叉核对。
   - 证券形式及证券法适用：SRC-SAMR-01；SRC-CSRC-01仅作效力元数据。
-  - 证券账户、登记过户和持有人名册：SRC-CSRC-08；SRC-CSDC-02。
+  - 证券账户、登记过户和持有人名册：SRC-CSRC-08；SRC-CSDC-02。中国结算第4条明确最小数量单位为一股；第48条明确网络查询结果不作为持有证券的法律依据。
   - 法律目录快照：SRC-NPC-01。
   - 公司法施行时间及历史法律事实时间效力：SRC-SPC-01。
   - 证券登记结算规章未来修订观察：SRC-CSRC-09（立法计划不是现行规则）。
 - **claim ledger内容：**
-  - 42条主张—来源证据关系，36个不同claim_id，9列。
+  - 44条主张—来源证据关系，37个不同claim_id，9列。
   - 支持类型：`direct_support`、`reasonable_inference`、`no_evidence`、`contradicted`。
   - 核查状态：`verified`、`qualified`、`excluded`、`rejected`。
   - 对二级市场成交价作为法定责任上限、绝对免责、股份数量比例等于全部权利比例、一股持有人等于一人公司等错误说法已排除或拒绝。
@@ -48,7 +48,7 @@
   6. 2026年证监会立法计划提及未来研究修订登记结算办法；发布前需重新检查是否已正式公布新规。
 - **校验命令及结果：**
   - source index：37条记录，source_id唯一；新增SRC-NPC-01、SRC-CSRC-09；复核并更新既有SRC-CSRC-08、SRC-CSDC-02等来源。
-  - claim ledger：42条数据行，9列；所有source_id均存在于sources.csv；36个不同claim_id。
+  - claim ledger：44条数据行，9列；所有source_id均存在于sources.csv；37个不同claim_id。
   - node table：3个原有节点；source_ids全部可在sources.csv找到；node_id、objective、assessment_id、estimate_minutes、status未修改；状态仍为`planned`。
   - G2审查文件及门禁记录已从GitHub回读；main分支对应审查文件路径不存在，最终审查文件只在lesson/02-A。
   - 未创建`lessons/unit-02/02-A.md`，未创建学生答案或教师评分密钥；CI未执行，不宣称CI通过。
