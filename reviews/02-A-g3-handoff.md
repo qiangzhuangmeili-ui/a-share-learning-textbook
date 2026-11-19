@@ -61,12 +61,12 @@
   3. 二级市场受让人责任上限未获G2证据支持，不得写成成交金额或买入价。
   4. 类别股、跨境名义持有、复杂出资加速到期和人格否认个案不属于02-A主线。
   5. 图谱边仍为planned，待课程负责人采纳；G4锚点和G5题目文件尚未创建。
-- **任务门禁：** **G3教学设计自查通过；G3图谱子任务复核通过；整课G3待课程负责人采纳。** 本次自查不是独立第三方审稿、持证法律意见或真实学员试学。
+- **任务门禁：** **G3教学设计自查通过；G3图谱子任务复核通过；课程负责人已于2026-11-19明确采纳，G3-owner-adopted。** 采纳记录：reviews/02-A-g3-owner-signoff-20261119.md。 本次自查不是独立第三方审稿、持证法律意见或真实学员试学。
 - **下一角色、必读输入、仅允许完成的工作：**
-  - 下一步先由课程负责人审阅并采纳/提出定向修改，不自动进入G4。
-  - 负责人采纳后，下一角色为04中文教材作者，必读blueprints/02-A-g3.md、sources/claim-ledgers/02-A.csv、reviews/02-A-source-review.md、curriculum/nodes-02.csv及curriculum/edges-02.csv。
+  - 课程负责人已采纳G3；下一角色为04中文教材作者，必读blueprints/02-A-g3.md、sources/claim-ledgers/02-A.csv、reviews/02-A-source-review.md、curriculum/nodes-02.csv、curriculum/edges-02.csv及docs/CONTENT_STANDARD.md。
+  - G4仅撰写原创学生版教材与原创图示；不改变稳定ID/目标/题号，不创建G5正式题目答案或教师评分密钥。
   - G4只可依据已核实主张和本蓝图撰写原创学生版正文及原创图示；不得改稳定节点/题号，不得把编辑ID写入学生正文，不得新增未经核证的法律主张，不得创建教师答案或评分密钥，不得合并或公开仓库。
 
 ## 当前阶段状态
 
-G0-pass → G1-pass-with-explicit-exclusions → G2-pass-with-explicit-exclusions → G3-blueprint-self-audit-pass / graph-subtask-pass → **G3-owner-adoption-pending**。
+G0-pass → G1-pass-with-explicit-exclusions → G2-pass-with-explicit-exclusions → G3-owner-adopted → **G4-in-progress**。
