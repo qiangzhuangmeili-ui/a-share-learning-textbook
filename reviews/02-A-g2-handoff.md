@@ -17,10 +17,10 @@
   - `sources/claim-ledgers/README.md`（lesson/02-A）：`06cebf2b73e80961c87f2dd7e2761c911592ca65`
   - `templates/HANDOFF.md`（main）：已读取；按项目交接字段组织本单。
 - **本次实际创建/修改文件（含路径）：**
-  - 修改 `sources/sources.csv`：commit `af4fe073543ef4deaeed5c6fda1c863cc3d5c09a`；blob SHA `c77496bfd93a71734fe4037d9ba3b0aa0715828e`。
+  - 修改 `sources/sources.csv`：初始G2更新commit `af4fe073543ef4deaeed5c6fda1c863cc3d5c09a`；最终精确条文定位补充commit `fbed396ae72c813b2be25d1b1e2207335e19e892`；当前blob SHA `d4e4c026faad0cf431246342b9db659a214360e2`。
   - 修改 `curriculum/nodes-02.csv`：commit `2f64d0d7da5e5a440f83efacaf2a1924bc99aac7`；blob SHA `8d9ab6c771e399d2f33c40d6d3e12cf6efd09b23`。
   - 新建 `sources/claim-ledgers/02-A.csv`：commit `927e38b576b9d73f47bff583cb2a614535695f0b`；blob SHA `70ae98086fafb5e249870b6f057c126e26501f88`。
-  - 新建 `reviews/02-A-source-review.md`：最终在`lesson/02-A`分支的最新修订commit `d37efc24c724bc0c2bb872844e3f8b6e1ef372b4`；blob SHA `954ca05ac5dee46708385f05f74e4bdd48d2133e`。
+  - 新建 `reviews/02-A-source-review.md`：最终在`lesson/02-A`分支的最新修订commit `8b6a9610d27432e5a443e70a0c23e232fa698435`；blob SHA `9b500d1aa6fdd39c5173b0637587b3193c7dd35f`。
   - 修改 `reviews/02-A-g1-readiness-check-20261116.md`：最初G2结果更新commit `00d0e16d0a4aa335c50b7185db2adc93c5cd8db6`；随后同步角色03名称的最终commit `a9fe98c34a43803500643aa948e06d19cd40871a`；当前blob SHA `dccb97b3baa38b335b1dfe8c1e783f7f64cce82f`。
   - 新建本交接单：`reviews/02-A-g2-handoff.md`；初始commit `cbfa36b47c4ceaa2ea3ad406f62c0c41207724ed`，角色名称同步commit `da246e71cc2e313b41364cdd59088ce593aba792`；当前SHA以GitHub回读为准。
 - **工具执行结果与操作纠正：**
