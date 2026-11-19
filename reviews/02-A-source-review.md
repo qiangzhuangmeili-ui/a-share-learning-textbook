@@ -181,7 +181,7 @@ G2通过仅表示02-A的核心事实与证据边界已可供G3使用；不代表
 
 ## 8. 下一阶段交接
 
-下一角色：**03教学蓝图设计员**。
+下一角色：**03教学设计师**（`prompts/roles/03_INSTRUCTIONAL_DESIGNER.md`，main blob SHA `7f9ed8ca216cb4104d589d4861dd5ee29e5bbcb0`）。
 
 仅允许：
 - 读取G0、G1和本G2证据审查；
