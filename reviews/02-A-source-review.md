@@ -26,7 +26,7 @@
 
 ### 1.2 G2实际交付
 
-- `sources/claim-ledgers/02-A.csv`：44条主张—来源证据关系，37个不同claim_id；同一claim_id可因交叉核验在不同source_id下重复出现。
+- `sources/claim-ledgers/02-A.csv`：44条主张—来源证据关系，42个不同claim_id；同一claim_id可因交叉核验在不同source_id下重复出现。
 - `sources/sources.csv`：复核并更新既有公司法、证券法、登记规则来源；新增SRC-NPC-01和SRC-CSRC-09。
 - `curriculum/nodes-02.csv`：把G2直接使用的来源ID关联到三个既定节点；未修改节点目标、题号及状态。
 - 本审查记录：`reviews/02-A-source-review.md`。
@@ -156,6 +156,8 @@
 - SRC-CSRC-09：证监会2026年度立法工作计划；仅用于动态规则观察，不作为现行规则。
 
 ### 6.2 文件结构与引用检查
+
+- **G3启动前的台账编号纠正：** 初始44条关系中，有5个claim_id被复用于不同主张。G3启动复核时将五条独立主张分别编号为`CL-02-A-01-014`、`CL-02-A-01-015`、`CL-02-A-02-010`、`CL-02-A-02-011`、`CL-02-A-03-016`；原主张文字、来源、条款定位、支持力度与核查状态均未改变。当前44条关系对应42个唯一claim_id，且一个claim_id不再映射多个不同主张。此为追踪标识修正，不改变G2实质核证结论。
 
 - claim ledger：42条证据关系、36个不同claim_id、9列；每条记录均有source_id和精确定位。
 - source index：37条来源记录；既有SRC-CSDC-02和SRC-CSRC-08复用并更新，没有另建重复ID；新增SRC-NPC-01、SRC-CSRC-09。
