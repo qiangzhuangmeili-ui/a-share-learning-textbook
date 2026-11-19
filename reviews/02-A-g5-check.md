@@ -37,7 +37,7 @@
 | 文件 | 当前Blob SHA | 内容 |
 |---|---|---|
 | `rubrics/02-A.md` | `309be0082c6ed2dcbab7c434f36747515ea0e98c` | v2评分合同；逐项子分、有限责任基础规则、不同法定责任类型、节点掌握门槛 |
-| `tests/02-A-rubric-regression.json` | `18dcb8d34d46b72373823b45a1022d10fbddd143` | 16份虚构答卷及逐项理由；4个总体分数与节点掌握组合 |
+| `tests/02-A-rubric-regression.json` | `511bac1f9f689ec4a1a7421c5141e9d5ff8e7b18` | 16份虚构答卷及逐项理由；4个总体分数与节点掌握组合 |
 | `README.md` | `c2ccd20fd9325061e9a57047e51a5456461b2a16` | 更新v2状态和学生版本SHA |
 
 ## 4. M1：评分合同与回归案例
