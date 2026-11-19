@@ -153,7 +153,7 @@ G1交付至少包括来源卡、`sources/sources.csv`增量、G1来源研究报�
 - `reviews/02-A-source-review.md`：三个稳定节点的逐项事实核查、法域/版本、适用边界、错误主张排除、G2结论及G3交接。
 - `sources/sources.csv`：重新读取并更新SRC-SAMR-02、SRC-TAX-01、SRC-CSRC-01、SRC-SAMR-01、SRC-SPC-01、SRC-CSRC-08、SRC-CSDC-02；新增SRC-NPC-01、SRC-CSRC-09。
 - `curriculum/nodes-02.csv`：关联G2实际使用的登记结算与现行法律来源；稳定节点字段、题号及planned状态未改变。
-- `reviews/02-A-g2-handoff.md`：交接03教学蓝图设计员。
+- `reviews/02-A-g2-handoff.md`：交接03教学设计师（`prompts/roles/03_INSTRUCTIONAL_DESIGNER.md`）。
 
 ### 10.2 主要核查结论
 
