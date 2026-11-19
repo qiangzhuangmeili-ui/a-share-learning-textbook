@@ -2,7 +2,7 @@
 
 - **对话角色/本次任务：** 05练习与自检卡设计师；创建学生版正式练习、自检卡、题目证据映射，以及独立私有教师评分合同和虚构回归材料。
 - **日期/课号/节点ID：** 2026-11-19；02-A；K-02-A-01、K-02-A-02、K-02-A-03。
-- **仓库/分支/关联Issue或PR：** 学生仓库`qiangzhuangmeili-ui/a-share-learning-textbook`；工作分支`lesson/02-A`；Issue #77；G4 PR #78已合并；G5后续学生侧PR尚待建立。
+- **仓库/分支/关联Issue或PR：** 学生仓库`qiangzhuangmeili-ui/a-share-learning-textbook`；工作分支`lesson/02-A`；Issue #77；G4 PR #78已合并；G5学生侧PR #79已建立（Open / Draft）：https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/79。
 - **教师资料库：** `qiangzhuangmeili-ui/a-share-learning-instructor-vault`（已安装仓库搜索结果标示为Private；库内README明确要求永久保持私有）。
 - **使用角色Prompt：** `prompts/roles/05_ASSESSMENT_DESIGNER.md`（main，SHA 8d94873c4b7040c5137bac1cccdf87d7f8cff3b1）。
 - **实际读取的关键输入：** `PROJECT_PLAN.md`（8877f16243e9e34e26df0918132cc415778d286c）；`README.md`（592d3089f0a71ea0dfb7862998a8a9af1398d226）；`docs/PROJECT_WORKFLOW.md`（9c9baebe518aa527d95372ecd98e059bde667093）；`docs/CONTENT_STANDARD.md`（3a3e47be1df8dd2d8f147c67dd2981d5ee037a8f）；`docs/SOURCE_POLICY.md`（4fed7b2841fe9034f953b455667c0907a05509ea）；`templates/ASSESSMENT_ITEM.md`（b90aeb09f0bee9b801f4b264f79176d723c00d2c）；`templates/SELF_CHECK_CARD.md`（94757ef9abcf7863292b1ed2a4582cfbcba4444f）；`templates/HANDOFF.md`（caaea651fb131f9c02a5214b39abdaa017573b88）；`blueprints/02-A-g3.md`（5f13c246549cb768565e342d33546d03d9ba1377）；`lessons/unit-02/02-A.md`（ef507d30f225945b514dc3916b0dcfb74fa0074a）；`curriculum/nodes-02.csv`（8d9ab6c771e399d2f33c40d6d3e12cf6efd09b23）；`reviews/02-A-g4-source-map.csv`（f5354a3f33fbcb7596fa78598e5fa8baae8c2912）；`sources/claim-ledgers/02-A.csv`（4dc307a70db5c11011fd98592aec66c70dda9530）；`sources/sources.csv`（d4e4c026faad0cf431246342b9db659a214360e2）；以及01-F G5题卡、题目和自查文件作为结构参考。
