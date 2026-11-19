@@ -13,7 +13,7 @@
   5. 本交接文件。
 - **教师Private库本轮修订文件：**
   1. `rubrics/02-A.md`，blob SHA `0690f78ff8e5372c77f3a1c3533c0aeca69f51a2`。
-  2. `tests/02-A-rubric-regression.json`，blob SHA `511bac1f9f689ec4a1a7421c5141e9d5ff8e7b18`。
+  2. `tests/02-A-rubric-regression.json`，blob SHA `d29e5a8f7e980c0ece32ab6ed8a2657983266382`。
   3. `README.md`索引，blob SHA `c2ccd20fd9325061e9a57047e51a5456461b2a16`。
 - **M1修订：** 原9份虚构答卷均逐项重新判分，每项有earned/max/rationale；新增7份边界答卷；4个组合profile验证32/40、31.5/40、总分达标但存在关键错误、40/40完整掌握。16个案例的评分轨迹、分项加总和expected_score静态一致。
 - **盲评限制：** 上述重评分由本轮作者完成，不能称为盲法独立评分。独立评估者必须重新逐项盲评，确认分值和理由。
