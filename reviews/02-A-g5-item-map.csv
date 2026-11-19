@@ -1,0 +1,4 @@
+item_id,aligned_node_ids,objective_verbs,item_type,response_format,estimated_minutes,critical_error_gate,source_claim_ids,source_ids,private_rubric_status
+Q-02-A-01,K-02-A-01,区分/解释/表示,compare;diagram,table_and_diagram,4,把公司财产说成股东直接共有；把公司债券持有人说成股东,CL-02-A-01-001;CL-02-A-01-002;CL-02-A-01-005;CL-02-A-01-012;CL-02-A-01-015,SRC-SAMR-02,pending_owner_private_location
+Q-02-A-02,K-02-A-02,计算/解释,calculation;apply,calculation_and_short_text,4,股份类别或分子分母错误；把数量比例解释成公司资产比例或所有具体权利比例,CL-02-A-02-001;CL-02-A-02-002;CL-02-A-02-006;CL-02-A-02-007;CL-02-A-02-009,SRC-SAMR-02,pending_owner_private_location
+Q-02-A-03,K-02-A-01;K-02-A-02;K-02-A-03,迁移/计算/辨析/解释,scenario_transfer;calculation;classification,scenario_analysis_and_calculation,10,混淆公司财产与股东持股；比例分母错误；将市值变化当作法定责任；绝对免责或当然连带责任结论,CL-02-A-01-001;CL-02-A-01-002;CL-02-A-01-005;CL-02-A-01-012;CL-02-A-02-001;CL-02-A-02-006;CL-02-A-03-001;CL-02-A-03-002;CL-02-A-03-004;CL-02-A-03-007;CL-02-A-03-016,SRC-SAMR-02,pending_owner_private_location
