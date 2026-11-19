@@ -54,8 +54,8 @@
   - 未创建`lessons/unit-02/02-A.md`，未创建学生答案或教师评分密钥；CI未执行，不宣称CI通过。
 - **任务门禁：** **G2-pass-with-explicit-exclusions。** 三个节点的核心主张有直接证据或被明确限定为合理推论；无证据/冲突主张已排除。该结论不等于律师法律意见，也不代表G3/G4已完成。
 - **下一角色、必读输入、仅允许完成的工作：**
-  - 下一角色：03教学蓝图设计员。
-  - 必读：本交接单、`blueprints/02-A-g0.md`、`sources/02-A-g1.md`、`sources/claim-ledgers/02-A.csv`、`reviews/02-A-source-review.md`、`curriculum/nodes-02.csv`、`docs/CONTENT_STANDARD.md`、`docs/GRAPH_SPEC.md`及03角色指令。
+  - 下一角色：03教学设计师（`prompts/roles/03_INSTRUCTIONAL_DESIGNER.md`，main blob SHA `7f9ed8ca216cb4104d589d4861dd5ee29e5bbcb0`）。
+  - 必读：本交接单、`blueprints/02-A-g0.md`、`sources/02-A-g1.md`、`sources/claim-ledgers/02-A.csv`、`reviews/02-A-source-review.md`、`curriculum/nodes-02.csv`、`docs/CONTENT_STANDARD.md`、`docs/GRAPH_SPEC.md`及`prompts/roles/03_INSTRUCTIONAL_DESIGNER.md`（main SHA `7f9ed8ca216cb4104d589d4861dd5ee29e5bbcb0`）。
   - 仅允许将已核实主张转化为教学目标、解释顺序、假设案例、示例结构、练习任务和图示规划；保留claim/source追踪，区分法条、推论和假设。
   - 不得改动G0稳定节点/题号，不得撰写最终学生正文，不得创建学生答案或教师评分密钥，不得合并或公开仓库。
 
