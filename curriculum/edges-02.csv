@@ -1,0 +1,5 @@
+source_id,target_id,relation,rationale,status
+K-01-C-01,K-02-A-01,related_to,01-C普通股权益属性是02-A解释股东身份、公司法人财产与股份权利关系的直接概念回顾；G0指定为建议回顾，不构成硬性解锁。,planned
+K-01-C-02,K-02-A-01,contrasts_with,01-C一般公司债券持有人的债权属性与02-A股东权益身份形成对照；仅用于概念辨析，不构成硬性先修。,planned
+K-02-A-01,K-02-A-02,requires,先识别股份及股东身份，再解释一股的数量含义和同类股份比例；requires为建议学习顺序，不阻止提前访问。,planned
+K-02-A-01,K-02-A-03,requires,理解股东与公司的基本关系，是解释股份有限公司股东责任边界的概念基础；requires为建议学习顺序，不阻止提前访问。,planned
