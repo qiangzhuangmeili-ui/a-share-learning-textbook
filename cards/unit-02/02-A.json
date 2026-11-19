@@ -1,0 +1,124 @@
+{
+  "status": "draft",
+  "lesson_id": "02-A",
+  "title": "股票代表什么：学生自检卡",
+  "audience": "student",
+  "version": "0.1.0",
+  "answer_key_status": "not_embedded",
+  "cards": [
+    {
+      "card_id": "CARD-02-A-01",
+      "node_id": "K-02-A-01",
+      "kind": "recall",
+      "difficulty": 1,
+      "front": "不看教材，用自己的话说明普通股股东与公司债券持有人的身份分别基于什么权利关系。各写一句，并指出二者不能互相替代的原因。",
+      "hint": "先分别回忆普通股和公司债券对应的权利性质，再说明持有人身份。",
+      "answer_ref": null,
+      "response_format": "short_text",
+      "estimated_minutes": 3,
+      "scoring_method": "teacher_assessed",
+      "feedback_strategy": "分别检查两种持有人的身份与权利关系；若将债券持有人说成股东，返回教材“股东和公司债券持有人，身份有什么不同？”段落后重答。",
+      "retry_link": "lessons/unit-02/02-A.md#node-K-02-A-01",
+      "source_ids": [
+        "SRC-SAMR-02"
+      ],
+      "rubric_ref": null
+    },
+    {
+      "card_id": "CARD-02-A-02",
+      "node_id": "K-02-A-01",
+      "kind": "compare",
+      "difficulty": 2,
+      "front": "某股份有限公司名下有仓库和生产设备，甲持有该公司普通股，乙持有该公司发行的公司债券。请分别标明公司财产、甲持有的对象和乙依据债券条款享有的权利，并解释甲为什么不能仅凭持股直接搬走一台设备。",
+      "hint": "先区分公司这个法律主体与两位投资者，再分别写出持有对象或权利关系。",
+      "answer_ref": null,
+      "response_format": "table_and_short_text",
+      "estimated_minutes": 4,
+      "scoring_method": "teacher_assessed",
+      "feedback_strategy": "检查主体、持有对象和权利关系是否分开；若把公司具体资产写成股东直接共有，返回教材“公司有自己的财产，股东持有的是股份”段落。",
+      "retry_link": "lessons/unit-02/02-A.md#node-K-02-A-01",
+      "source_ids": [
+        "SRC-SAMR-02"
+      ],
+      "rubric_ref": null
+    },
+    {
+      "card_id": "CARD-02-A-03",
+      "node_id": "K-02-A-02",
+      "kind": "recall",
+      "difficulty": 1,
+      "front": "写出在简化情境中计算同一类别股份数量比例所需的分子和分母，并说明为什么必须先确认股份类别。",
+      "hint": "回想比例公式中的两个数量分别代表什么，以及它们之间必须满足什么对应关系。",
+      "answer_ref": null,
+      "response_format": "short_text",
+      "estimated_minutes": 3,
+      "scoring_method": "teacher_assessed",
+      "feedback_strategy": "检查是否写明持有该类别股份数、该类别股份总数及同类条件；若用市值或面值代替股份数量，返回教材“算持股比例，先找准分母”段落。",
+      "retry_link": "lessons/unit-02/02-A.md#node-K-02-A-02",
+      "source_ids": [
+        "SRC-SAMR-02"
+      ],
+      "rubric_ref": null
+    },
+    {
+      "card_id": "CARD-02-A-04",
+      "node_id": "K-02-A-02",
+      "kind": "apply",
+      "difficulty": 2,
+      "front": "假设启辰科技股份有限公司只有一个类别的普通股，已发行普通股总数为960,000股，陈先生持有28,800股。请独立计算陈先生持有的同类股份数量比例，写出分子、分母和计算过程，并说明该比例不能直接解释成什么。",
+      "hint": "先核对两个数量是否属于同一股份类别，再代入比例公式；最后说明数量比例的含义边界。",
+      "answer_ref": null,
+      "response_format": "calculation_and_short_text",
+      "estimated_minutes": 4,
+      "scoring_method": "teacher_assessed",
+      "feedback_strategy": "分别检查股份类别、分子分母、计算过程和比例解释；若结果正确但解释成公司资产份额，返回教材“算持股比例，先找准分母”段落。",
+      "retry_link": "lessons/unit-02/02-A.md#node-K-02-A-02",
+      "source_ids": [
+        "SRC-SAMR-02"
+      ],
+      "rubric_ref": null
+    },
+    {
+      "card_id": "CARD-02-A-05",
+      "node_id": "K-02-A-03",
+      "kind": "compare",
+      "difficulty": 2,
+      "front": "某上市公司股票报价下跌，同时公司未能按公司债券条款如期付款。请分别说明这两件事属于什么性质的问题，以及为什么不能仅凭股价下跌就认定股东要替公司偿还债券。",
+      "hint": "把证券市场价格、公司作为债务人的履约义务和股东的法定责任分成三个层次。",
+      "answer_ref": null,
+      "response_format": "short_text",
+      "estimated_minutes": 4,
+      "scoring_method": "teacher_assessed",
+      "feedback_strategy": "检查是否区分市场价值变化与公司债务，并避免保本或绝对免责结论；若将股价下跌直接写成股东法定责任，返回教材“股价下跌和股东担责，是两码事”段落。",
+      "retry_link": "lessons/unit-02/02-A.md#node-K-02-A-03",
+      "source_ids": [
+        "SRC-SAMR-02"
+      ],
+      "rubric_ref": null
+    },
+    {
+      "card_id": "CARD-02-A-06",
+      "node_id": "K-02-A-03",
+      "related_node_ids": [
+        "K-02-A-01",
+        "K-02-A-02"
+      ],
+      "kind": "connect",
+      "difficulty": 3,
+      "front": "独立迁移：假设海岳装备股份有限公司只有一个类别的普通股，共900,000股，孙女士持有18,000股；钱先生持有公司债券。后来公司股票报价从每股9元降至每股6元，公司也未能按债券条款付款。另有未经完整核实的材料称，一名股东可能在公司成立后将部分出资转回个人账户。请在新情境中区分公司、股东和债券持有人的关系，计算孙女士的同类股份数量比例，计算两个报价下的估算持仓市值，并把价格变化、公司债务和待核实的股东行为分开说明。最后指出为什么不能在事实不全时直接断定股东承担或绝不承担公司全部债务。",
+      "hint": "按“先看持有什么—再算比例—最后判断责任”的顺序完成；对未核实的股东行为，只说明需要进一步查明的事实。",
+      "answer_ref": null,
+      "response_format": "scenario_analysis_and_calculation",
+      "estimated_minutes": 8,
+      "scoring_method": "teacher_assessed",
+      "feedback_strategy": "按身份关系、比例计算、市场价值变化和责任边界逐项自查；若只能复述青禾案例而不能处理新人物、新数字和新公司，回到对应节点重做。",
+      "retry_link": "lessons/unit-02/02-A.md#node-K-02-A-01",
+      "source_ids": [
+        "SRC-SAMR-02",
+        "SRC-SPC-01",
+        "SRC-NPC-01"
+      ],
+      "rubric_ref": null
+    }
+  ]
+}
