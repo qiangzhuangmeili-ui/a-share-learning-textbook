@@ -20,9 +20,9 @@
   - 修改 `sources/sources.csv`：commit `af4fe073543ef4deaeed5c6fda1c863cc3d5c09a`；blob SHA `c77496bfd93a71734fe4037d9ba3b0aa0715828e`。
   - 修改 `curriculum/nodes-02.csv`：commit `2f64d0d7da5e5a440f83efacaf2a1924bc99aac7`；blob SHA `8d9ab6c771e399d2f33c40d6d3e12cf6efd09b23`。
   - 新建 `sources/claim-ledgers/02-A.csv`：commit `927e38b576b9d73f47bff583cb2a614535695f0b`；blob SHA `70ae98086fafb5e249870b6f057c126e26501f88`。
-  - 新建 `reviews/02-A-source-review.md`：最终在`lesson/02-A`分支的commit `f703ff897380d0dd20a18c8d0048b16747403b07`；blob SHA `4c9f7d3d24768e5d343863ff039e675f97154c47`。
-  - 修改 `reviews/02-A-g1-readiness-check-20261116.md`：commit `00d0e16d0a4aa335c50b7185db2adc93c5cd8db6`；blob SHA `10568d88deba9a6df716ddf9234b6feb31bff487`。
-  - 新建本交接单：`reviews/02-A-g2-handoff.md`。
+  - 新建 `reviews/02-A-source-review.md`：最终在`lesson/02-A`分支的最新修订commit `d37efc24c724bc0c2bb872844e3f8b6e1ef372b4`；blob SHA `954ca05ac5dee46708385f05f74e4bdd48d2133e`。
+  - 修改 `reviews/02-A-g1-readiness-check-20261116.md`：最初G2结果更新commit `00d0e16d0a4aa335c50b7185db2adc93c5cd8db6`；随后同步角色03名称的最终commit `a9fe98c34a43803500643aa948e06d19cd40871a`；当前blob SHA `dccb97b3baa38b335b1dfe8c1e783f7f64cce82f`。
+  - 新建本交接单：`reviews/02-A-g2-handoff.md`；初始commit `cbfa36b47c4ceaa2ea3ad406f62c0c41207724ed`，角色名称同步commit `da246e71cc2e313b41364cdd59088ce593aba792`；当前SHA以GitHub回读为准。
 - **工具执行结果与操作纠正：**
   - 上述最终交付均写入既有`lesson/02-A`分支，没有新建堆叠PR。
   - 曾有一次创建`reviews/02-A-source-review.md`时漏传branch参数，文件短暂写入main；随即用删除提交撤销，并在`lesson/02-A`重新创建。main分支当前读取该路径返回NOT_FOUND；main树中没有该文件。main历史保留该次添加和撤销两个提交，未更改其他课程内容、未合并PR、未发布或公开仓库。
