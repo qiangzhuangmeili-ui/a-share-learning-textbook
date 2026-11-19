@@ -12,6 +12,9 @@
 
 - prompts/roles/03_INSTRUCTIONAL_DESIGNER.md（main）：7f9ed8ca216cb4104d589d4861dd5ee29e5bbcb0
 - prompts/roles/06_GRAPH_ARCHITECT.md（main）：39e80273a384298a4ebe66bd6d8af6739df24236
+- blueprints/02-A-g3.md（图谱复核后的当前版本）：1f1ab56ecfe936bfe8475ee5aa1b71d7273ffc3c
+- curriculum/edges-02.csv：d22194dc5cf34482940a02e8cd865e7c48470f4a
+- reviews/02-A-g3-graph-check.md：06785cbc1a552a1c93bda25378f98aa5736b91ef
 - blueprints/02-A-g0.md（lesson/02-A）：bef09dad0b1a9d21dbf2b0ba820f1dd525f6da15
 - sources/02-A-g1.md（lesson/02-A）：392759ed00ee908d66fe99ac31a1855d60680077
 - sources/claim-ledgers/02-A.csv（G3启动前修正后）：4dc307a70db5c11011fd98592aec66c70dda9530
