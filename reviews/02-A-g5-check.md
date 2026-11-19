@@ -148,6 +148,7 @@ CARD-02-A-06的`retry_links`现分别指向K-02-A-01、K-02-A-02、K-02-A-03的�
 | 16个案例的评分点加总与expected_score一致 | 通过 |
 | 16个案例的scoring_trace earned合计与expected_score一致 | 通过 |
 | 4个组合案例总分与expected_total_score一致 | 通过 |
+| GitHub Actions `Validate curriculum graph` | Success；但该run只执行`Validate unit-01 nodes and edges`，未测试02-A题目、卡片或评分合同 |
 | 学生文件未包含教师答案或rubric | 通过 |
 | 实际UI反馈门控 | 未执行 |
 | 独立盲法重新评分 | 待进行 |
