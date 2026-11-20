@@ -77,7 +77,7 @@
 - HTML：学习包首页、教材、课后练习、自检卡四页。
 - PDF：教材、课后练习、自检卡、完整学习材料四份。
 - SVG源图及浏览器预览截图、教材页面预览截图。
-- `manifest.json`：SHA-256 `a5c61ea388970b829b3ef05afcce7707eb082bb856078a967a1e7fe3f0c221d6`。
+- `manifest.json`：SHA-256 `86eb6a8dffb74b8f68c64658e60145ee50f5ae94cfc04214f4f4c78d31dac5ef`。
 - `pdf-build-manifest.json`：记录四份PDF页数、字节、SHA-256、字体流和Unicode映射检查。
 
 ## 8. 未执行项目与状态边界
