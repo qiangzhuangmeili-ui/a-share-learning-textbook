@@ -16,8 +16,8 @@
 | `reviews/02-A-g5-item-map.csv` | `aacf75abb3623779e258914fe22b198078f4c91d` | v4；Q3跨节点错误传播已显式映射 |
 
 教师评分合同与回归文件仅保存在独立Private教师库，不属于学生仓库文件：
-- `rubrics/02-A.md`：v4，SHA `491ea14e7661b04d9ff64b863ade3142aca4c7a4`。
-- `tests/02-A-rubric-regression.json`：19份虚构答卷、6个组合profile，SHA `f9587870f112ac3699b260b8c37d0d48bee9d408`。
+- `rubrics/02-A.md`：v4，SHA `30e6bb68c3c377cb3ad136233b3293cd92f95372`。
+- `tests/02-A-rubric-regression.json`：19份虚构答卷、6个组合profile，SHA `6e2b69c3cb7115cd5e333a6427171d5e5c448b93`。
 
 ## 2. v4本轮修订
 
