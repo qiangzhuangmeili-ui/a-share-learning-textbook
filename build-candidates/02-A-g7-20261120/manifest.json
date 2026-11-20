@@ -1,0 +1,299 @@
+{
+  "lesson_id": "02-A",
+  "title": "股票代表什么：从持有股票到股东身份",
+  "version": "v1.0.0-candidate",
+  "build_date": "2026-11-20",
+  "release_status": "G7-build-candidate / not-merged / private-only",
+  "base_commit": "b61f08db0e30c0cf9739f664e740cbc26d531bbd",
+  "builder": "temporary local G7 build script build_02a_g7.cjs (not part of student bundle)",
+  "node": "v24.19.0",
+  "dependencies": {
+    "markdown_it": "14.3.2",
+    "puppeteer": "25.13.0",
+    "pdf_lib": "installed"
+  },
+  "sources": {
+    "02-A.md": {
+      "git_blob_sha": "b4f03f5d1f8eac21c8baaa6ab6e22c72c9fd24aa",
+      "bytes": 24831,
+      "expected": "b4f03f5d1f8eac21c8baaa6ab6e22c72c9fd24aa",
+      "matches_expected": true
+    },
+    "assessment-02-A.md": {
+      "git_blob_sha": "eadf0d9fbd395f25754a86c5802b3918f597de5f",
+      "bytes": 4722,
+      "expected": "eadf0d9fbd395f25754a86c5802b3918f597de5f",
+      "matches_expected": true
+    },
+    "02-A.json": {
+      "git_blob_sha": "144e0215d8c0da4319e299cc4782226c154f997d",
+      "bytes": 12440,
+      "expected": "144e0215d8c0da4319e299cc4782226c154f997d",
+      "matches_expected": true
+    },
+    "02-A-equity-relations.svg": {
+      "git_blob_sha": "07ea9fee964e2cbbc516abcb10b4d92f04f22f63",
+      "bytes": 7129,
+      "expected": "07ea9fee964e2cbbc516abcb10b4d92f04f22f63",
+      "matches_expected": true
+    },
+    "nodes-02.csv": {
+      "git_blob_sha": "df89f7ee1a9ce81d102cedc99e96936e4fa6743e",
+      "bytes": 1219,
+      "expected": "df89f7ee1a9ce81d102cedc99e96936e4fa6743e",
+      "matches_expected": true
+    },
+    "edges-02.csv": {
+      "git_blob_sha": "d22194dc5cf34482940a02e8cd865e7c48470f4a",
+      "bytes": 807,
+      "expected": "d22194dc5cf34482940a02e8cd865e7c48470f4a",
+      "matches_expected": true
+    }
+  },
+  "graph": {
+    "nodeCount": 24,
+    "edgeCount": 39,
+    "requiresCount": 32,
+    "duplicateNodes": [],
+    "missingEndpoints": [],
+    "selfEdges": [],
+    "invalidTypes": [],
+    "requiresCycle": false,
+    "lessonNodes": [
+      "K-02-A-01",
+      "K-02-A-02",
+      "K-02-A-03"
+    ]
+  },
+  "anchors": {
+    "required_nodes": [
+      "node-K-02-A-01",
+      "node-K-02-A-02",
+      "node-K-02-A-03"
+    ],
+    "missing_nodes": [],
+    "required_questions": [
+      "Q-02-A-01",
+      "Q-02-A-02",
+      "Q-02-A-03"
+    ],
+    "missing_questions": []
+  },
+  "links": {
+    "issues": [],
+    "externalUrlCount": 3,
+    "internalLinkCount": 36,
+    "external_urls_live_checked": false
+  },
+  "answer_leak_scan": {
+    "patterns_checked": [
+      "instructor[-_]vault",
+      "rubric_ref",
+      "answer_ref",
+      "answer_key",
+      "scoring_trace",
+      "partial_credit_audit",
+      "synthetic_response",
+      "\\bKE-A[0-9-]+\\b",
+      "\\bCL-02-A-[0-9-]+\\b",
+      "\\bSRC-[A-Z0-9-]+\\b",
+      "\\bG[0-7]\\b",
+      "\\bPR\\s*#\\d+",
+      "\\bIssue\\s*#\\d+"
+    ],
+    "hits": []
+  },
+  "browser": {
+    "version": "Edg/157.0.4341.60",
+    "engine": "Microsoft Edge headless via Puppeteer"
+  },
+  "browser_pages": [
+    {
+      "file": "index.html",
+      "title": "02-A 学习包首页",
+      "h1_count": 1,
+      "text_length": 618,
+      "scroll_width": 1440,
+      "client_width": 1440,
+      "body_width": 1440,
+      "images": [],
+      "anchors": []
+    },
+    {
+      "file": "教材.html",
+      "title": "02-A 股票代表什么：从持有股票到股东身份",
+      "h1_count": 1,
+      "text_length": 8238,
+      "scroll_width": 1440,
+      "client_width": 1440,
+      "body_width": 1440,
+      "images": [
+        {
+          "alt": "一股股票背后的公司、股东与责任关系示意图。图中展示青禾公司拥有法人财产，林女士持有股份并依法享有股东权利，赵先生依公司债券条款享有债权请求；下方展示同类股份数量比例计算，以及公司和股东责任的基础区别与法定例外提示。",
+          "loaded": true,
+          "width": 1440
+        }
+      ],
+      "anchors": [
+        "node-K-02-A-01",
+        "node-K-02-A-02",
+        "node-K-02-A-03"
+      ]
+    },
+    {
+      "file": "课后练习.html",
+      "title": "02-A 课后练习与自检",
+      "h1_count": 1,
+      "text_length": 1689,
+      "scroll_width": 1440,
+      "client_width": 1440,
+      "body_width": 1440,
+      "images": [],
+      "anchors": [
+        "Q-02-A-01",
+        "Q-02-A-02",
+        "Q-02-A-03"
+      ]
+    },
+    {
+      "file": "self-check.html",
+      "title": "02-A 学生自检卡",
+      "h1_count": 1,
+      "text_length": 1549,
+      "scroll_width": 1440,
+      "client_width": 1440,
+      "body_width": 1440,
+      "images": [],
+      "anchors": [
+        "CARD-02-A-01",
+        "CARD-02-A-02",
+        "CARD-02-A-03",
+        "CARD-02-A-04",
+        "CARD-02-A-05",
+        "CARD-02-A-06"
+      ]
+    }
+  ],
+  "browser_preview": "assets/02-A-textbook-preview.png",
+  "browser_errors": [],
+  "svg_render": {
+    "title": "一股股票背后的公司、股东与责任关系",
+    "desc": "青禾食品股份有限公司的假设示意图。公司拥有独立法人财产；普通股股东持有股份并依法享有股东权利；公司债券持有人依债券条款享有债权请求。下方展示同类普通股数量比例计算，以及公司责任与股份有限公司股东有限责任的区别和法定例外提示。",
+    "viewBox": "0 0 1440 1020",
+    "renderedWidth": 1440,
+    "renderedHeight": 1020,
+    "textCount": 38,
+    "preview": "assets/02-A-equity-relations-preview.png",
+    "preview_bytes": 209342,
+    "preview_sha256": "771ebc89f2d59cc38a4154a6c2e6a9730d40f36eb66053d16f75e22199745dde"
+  },
+  "zip": {
+    "entries": [
+      "index.html",
+      "教材.html",
+      "课后练习.html",
+      "self-check.html",
+      "assets/02-A-equity-relations.svg",
+      "README.md"
+    ],
+    "entry_count": 6,
+    "utf8_filename_flag": true,
+    "crc32_per_entry": true,
+    "bytes": 65150,
+    "sha256": "e5194d3f312f07f180d628593961c98f92108bf5f04824fde7d0a394acb06842",
+    "extraction_test": "PowerShell Expand-Archive succeeded; all 6 entries extracted"
+  },
+  "pdfs": [
+    {
+      "file": "02-A-教材.pdf",
+      "bytes": 995297,
+      "sha256": "cc270062790d8a1bff03812f406b7251519448dc3a9db43113d1aa27672c4823",
+      "pages": 12,
+      "header_ok": true,
+      "eof_ok": true,
+      "embedded_font_stream": true,
+      "to_unicode_map": true
+    },
+    {
+      "file": "02-A-课后练习.pdf",
+      "bytes": 230744,
+      "sha256": "2952ebb5a4967cde38fe02b8b600296d0d6d816f57eae82373016e905273ad5a",
+      "pages": 2,
+      "header_ok": true,
+      "eof_ok": true,
+      "embedded_font_stream": true,
+      "to_unicode_map": true
+    },
+    {
+      "file": "02-A-自检卡.pdf",
+      "bytes": 182571,
+      "sha256": "64217cc6c075dfb49eab8a5c7785a20e70fdd2b844e5897ddb55a3590db868b5",
+      "pages": 3,
+      "header_ok": true,
+      "eof_ok": true,
+      "embedded_font_stream": true,
+      "to_unicode_map": true
+    },
+    {
+      "file": "02-A-完整学习材料.pdf",
+      "bytes": 1091469,
+      "sha256": "631fe5e60d56cd01be8c4ce293c2638df9c43e8f3e540c31e8d03953cccbc51d",
+      "pages": 17,
+      "header_ok": true,
+      "eof_ok": true,
+      "embedded_font_stream": true,
+      "to_unicode_map": true
+    }
+  ],
+  "output_files": {
+    "index.html": {
+      "bytes": 5193,
+      "sha256": "e6a1251bacb27ba1397f01a183c5cfb97fcb5eb9f70d63a20bac1077effbfbe2"
+    },
+    "教材.html": {
+      "bytes": 31283,
+      "sha256": "721d7f1798f122e8048ce1c43978f87a8a10d8b594d3f1ddb4275396ab88c577"
+    },
+    "课后练习.html": {
+      "bytes": 8181,
+      "sha256": "f2b9864a380a097ae838c8acb36a59a4f61782ae016083850a7fad5acf6ca72d"
+    },
+    "self-check.html": {
+      "bytes": 11900,
+      "sha256": "791d2563b5e5d2adb5806f7b6cda3c2c35f4453641059b0b37d6ef17953b2e42"
+    },
+    "README.md": {
+      "bytes": 798,
+      "sha256": "bdff618ce6757fc8b4dc405dc029a8d7d1ff3c896516673b17ddecb21e902679"
+    },
+    "02-A-网页学习包.zip": {
+      "bytes": 65150,
+      "sha256": "e5194d3f312f07f180d628593961c98f92108bf5f04824fde7d0a394acb06842"
+    },
+    "02-A-教材.pdf": {
+      "bytes": 995297,
+      "sha256": "cc270062790d8a1bff03812f406b7251519448dc3a9db43113d1aa27672c4823"
+    },
+    "02-A-课后练习.pdf": {
+      "bytes": 230744,
+      "sha256": "2952ebb5a4967cde38fe02b8b600296d0d6d816f57eae82373016e905273ad5a"
+    },
+    "02-A-自检卡.pdf": {
+      "bytes": 182571,
+      "sha256": "64217cc6c075dfb49eab8a5c7785a20e70fdd2b844e5897ddb55a3590db868b5"
+    },
+    "02-A-完整学习材料.pdf": {
+      "bytes": 1091469,
+      "sha256": "631fe5e60d56cd01be8c4ce293c2638df9c43e8f3e540c31e8d03953cccbc51d"
+    },
+    "assets/02-A-textbook-preview.png": {
+      "bytes": 120095,
+      "sha256": "a38b6a01c86f8d6d1f5cf9d3ebc8759016baf4b3d6db1f9990bd07d233b19a05"
+    },
+    "assets/02-A-equity-relations-preview.png": {
+      "bytes": 209342,
+      "sha256": "771ebc89f2d59cc38a4154a6c2e6a9730d40f36eb66053d16f75e22199745dde"
+    }
+  },
+  "build_candidate_path": "build-candidates/02-A-g7-20261120"
+}\n

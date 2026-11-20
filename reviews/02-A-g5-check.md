@@ -109,3 +109,16 @@ GitHub Actions的`Validate curriculum graph`工作流即使显示Success，也�
 5. 对不一致的评分点给出具体证据和建议，不直接沿用作者结论。
 
 **当前门禁：G5作者修订v4.1完成；G5独立盲评待进行；PR #79保持Open / Draft；G6/G7未启动。** 不得标记`rubric-independently-reviewed`，不得将作者静态验证描述为独立审核。
+
+
+## 8. 负责人决策与后续状态更新（2026-11-20）
+
+> 本节记录G5原始交接之后的负责人决定；上文“待独立盲评”“G6/G7未启动”等内容保留为当时的历史状态，不再代表当前项目状态。
+
+- 负责人已授予 `editor-approved`，允许进入G7。
+- 负责人决定不再安排19份虚构答卷逐份盲法重评分；接受现有19案/6 profile独立程序化一致性复核结果用于个人学习项目。
+- 此豁免不等于盲法独立重评分，不标记 `rubric-independently-reviewed`；不得将程序化复核改写成真人/盲法评估。
+- G6独立内容审查已于2026-11-20通过：96/100、Critical=0、Major=0；Minor m1—m4已完成diff复核。报告：`reviews/02-A-g6-independent-20261120.md`。
+- G7静态构建与本轮约定的技术验收已通过；候选输出：`build-candidates/02-A-g7-20261120/`。详见 `reviews/02-A-g7-build-report-20261120.md`。
+- 当前教材Blob SHA：`b4f03f5d1f8eac21c8baaa6ab6e22c72c9fd24aa`；节点表：`df89f7ee1a9ce81d102cedc99e96936e4fa6743e`；SVG：`07ea9fee964e2cbbc516abcb10b4d92f04f22f63`。
+- PR #79继续保持Open / Draft，未合并main；本次授权不自动包含合并或公开发布。

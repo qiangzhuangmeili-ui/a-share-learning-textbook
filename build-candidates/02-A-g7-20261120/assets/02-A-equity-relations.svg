@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1020" viewBox="0 0 1440 1020" role="img" aria-labelledby="svgTitle svgDesc">
+  <title id="svgTitle">一股股票背后的公司、股东与责任关系</title>
+  <desc id="svgDesc">青禾食品股份有限公司的假设示意图。公司拥有独立法人财产；普通股股东持有股份并依法享有股东权利；公司债券持有人依债券条款享有债权请求。下方展示同类普通股数量比例计算，以及公司责任与股份有限公司股东有限责任的区别和法定例外提示。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M1 1 L10 6 L1 11" fill="none" stroke="#526477" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <style>
+      .h1{font:700 34px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#14283d}
+      .sub{font:400 18px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#5a6b7c}
+      .panel{fill:#ffffff;stroke:#d8e0e8;stroke-width:2}
+      .pt{font:700 23px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#20374d}
+      .label{font:700 19px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#20374d}
+      .body{font:400 17px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#42566b}
+      .small{font:400 15px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#526477}
+      .number{font:700 28px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#176b57}
+      .line{fill:none;stroke:#526477;stroke-width:2.5;marker-end:url(#arrow)}
+      .pill{font:700 16px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#ffffff}
+    </style>
+  </defs>
+
+  <rect width="1440" height="1020" fill="#f4f7fa"/>
+  <text x="64" y="66" class="h1">一股股票背后的公司、股东与责任关系</text>
+  <text x="66" y="101" class="sub">贯穿案例：青禾食品股份有限公司（完全虚构；以下数字均为教学假设）</text>
+
+  <!-- relationship panel -->
+  <rect x="52" y="132" width="1336" height="360" rx="22" class="panel"/>
+  <text x="84" y="176" class="pt">一、先分清三种不同关系</text>
+
+  <rect x="505" y="202" width="430" height="88" rx="16" fill="#e9f0f7" stroke="#b9c9d8" stroke-width="2"/>
+  <text x="720" y="238" text-anchor="middle" class="label">青禾食品股份有限公司</text>
+  <text x="720" y="267" text-anchor="middle" class="body">独立法人主体 · 拥有自己的法人财产</text>
+
+  <path d="M610 290 C520 320 365 320 270 354" class="line"/>
+  <path d="M720 290 L720 354" class="line"/>
+  <path d="M830 290 C920 320 1075 320 1170 354" class="line"/>
+
+  <rect x="332" y="307" width="156" height="26" rx="6" fill="#ffffff" stroke="#e4ebf2" stroke-width="1"/>
+  <text x="410" y="325" text-anchor="middle" class="small">依法享有公司财产</text>
+  <rect x="600" y="307" width="240" height="26" rx="6" fill="#ffffff" stroke="#e4ebf2" stroke-width="1"/>
+  <text x="720" y="325" text-anchor="middle" class="small">发行股份 / 股票证明所持股份</text>
+  <rect x="910" y="307" width="240" height="26" rx="6" fill="#ffffff" stroke="#e4ebf2" stroke-width="1"/>
+  <text x="1030" y="325" text-anchor="middle" class="small">发行公司债券 / 约定还本付息</text>
+
+  <rect x="92" y="358" width="360" height="92" rx="14" fill="#f0f4f7" stroke="#c8d4df" stroke-width="2"/>
+  <text x="272" y="394" text-anchor="middle" class="label">公司财产</text>
+  <text x="272" y="423" text-anchor="middle" class="body">厂房 · 设备 · 经营资金</text>
+
+  <rect x="540" y="358" width="360" height="92" rx="14" fill="#eaf5f1" stroke="#b8d9cd" stroke-width="2"/>
+  <text x="720" y="394" text-anchor="middle" class="label">普通股股东：林女士</text>
+  <text x="720" y="423" text-anchor="middle" class="body">持有股份 · 依法享有股东权利</text>
+
+  <rect x="988" y="358" width="360" height="92" rx="14" fill="#fff5e9" stroke="#e9d1ad" stroke-width="2"/>
+  <text x="1168" y="394" text-anchor="middle" class="label">公司债券持有人：赵先生</text>
+  <text x="1168" y="423" text-anchor="middle" class="body">依债券条款享有债权请求</text>
+
+  <text x="720" y="475" text-anchor="middle" class="small">股东持有股份，不等于直接共有公司的某台机器、某间厂房或某笔账户资金。</text>
+
+  <!-- share ratio panel -->
+  <rect x="52" y="520" width="650" height="430" rx="22" class="panel"/>
+  <text x="84" y="565" class="pt">二、同一类别股份的数量比例</text>
+  <text x="88" y="612" class="body">假设公司只有一个类别的普通股：</text>
+  <text x="88" y="654" class="label">林女士持有</text>
+  <text x="580" y="654" text-anchor="end" class="number">20,000 股</text>
+  <line x1="88" y1="674" x2="618" y2="674" stroke="#dbe3ea" stroke-width="2"/>
+  <text x="88" y="712" class="label">该类别股份总数</text>
+  <text x="580" y="712" text-anchor="end" class="number">1,000,000 股</text>
+  <rect x="88" y="746" width="530" height="82" rx="14" fill="#eaf5f1"/>
+  <text x="353" y="779" text-anchor="middle" class="body">20,000 ÷ 1,000,000</text>
+  <text x="353" y="814" text-anchor="middle" class="number">= 2%</text>
+  <text x="88" y="866" class="small">这是明确假设下的同类股份数量比例。</text>
+  <text x="88" y="894" class="small">不表示林女士直接拥有公司2%的厂房或现金，</text>
+  <text x="88" y="922" class="small">也不能不看股份类别和规则就推断所有具体权利比例。</text>
+
+  <!-- liability panel -->
+  <rect x="738" y="520" width="650" height="430" rx="22" class="panel"/>
+  <text x="770" y="565" class="pt">三、公司责任与股东责任要分开</text>
+  <rect x="770" y="596" width="276" height="112" rx="14" fill="#edf2f7" stroke="#c8d4df" stroke-width="2"/>
+  <text x="908" y="632" text-anchor="middle" class="label">公司</text>
+  <text x="908" y="665" text-anchor="middle" class="body">以全部财产</text>
+  <text x="908" y="690" text-anchor="middle" class="body">对公司债务承担责任</text>
+
+  <rect x="1080" y="596" width="276" height="112" rx="14" fill="#eaf5f1" stroke="#b8d9cd" stroke-width="2"/>
+  <text x="1218" y="632" text-anchor="middle" class="label">股份有限公司股东</text>
+  <text x="1218" y="665" text-anchor="middle" class="body">以认购的股份为限</text>
+  <text x="1218" y="690" text-anchor="middle" class="body">对公司承担责任</text>
+
+  <rect x="770" y="734" width="586" height="150" rx="14" fill="#fff6eb" stroke="#e9d1ad" stroke-width="2"/>
+  <text x="796" y="770" class="label">有限责任不是绝对免责</text>
+  <text x="796" y="804" class="body">股东滥用权利、滥用公司独立地位逃避债务，</text>
+  <text x="796" y="834" class="body">或抽逃出资等情形，可能触发不同法定责任。</text>
+  <text x="796" y="864" class="small">须满足相应法律条件；不能概括为所有股东当然承担全部公司债务。</text>
+
+  <text x="720" y="990" text-anchor="middle" class="small">示意图只展示本课的基础关系，不替代具体公司章程、证券条款或法律适用判断。</text>
+</svg>
