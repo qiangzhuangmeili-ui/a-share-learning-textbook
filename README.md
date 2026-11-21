@@ -35,3 +35,11 @@
 
 
 第一单元发布状态（2026-10-30）：01-A至01-F均已有Private学生学习版归档；01-D、01-E、01-F本次完成正式学生版发布。01-G仍在课程设计阶段，未作为教材发布。
+
+
+## 第二单元发布状态（2026-11-21）
+
+- **02-A《股票代表什么：从持有股票到股东身份》v1.0.0**已由负责人实际使用并验收，PR [#79](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/79) 已合并至 `main`。
+- 合并提交：`0b4db634014afdf5c44ce5e9373ec31274d6e701`。
+- 正式Release：[02-A-v1.0.0](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/releases/tag/02-A-v1.0.0)，含完整学习材料PDF、教材PDF、课后练习PDF、自检卡PDF和网页ZIP。
+- 本仓库保持Private；Release仅对有权限的仓库协作者开放，不代表公开发布。
