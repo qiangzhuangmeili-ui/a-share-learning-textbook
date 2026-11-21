@@ -1,0 +1,209 @@
+{
+  "status": "draft",
+  "lesson_id": "02-A",
+  "title": "股票代表什么：学生自检卡",
+  "audience": "student",
+  "version": "0.1.0",
+  "answer_key_status": "not_embedded",
+  "cards": [
+    {
+      "card_id": "CARD-02-A-01",
+      "node_id": "K-02-A-01",
+      "kind": "recall",
+      "difficulty": 1,
+      "front": "不看教材，用自己的话说明普通股股东与公司债券持有人的身份分别基于什么权利关系。各写一句，并指出二者不能互相替代的原因。",
+      "hint": "先分别回忆普通股和公司债券对应的权利性质，再说明持有人身份。",
+      "answer_ref": null,
+      "response_format": "short_text",
+      "estimated_minutes": 3,
+      "scoring_method": "learner_self_check_against_criteria",
+      "feedback_strategy": "仅在学习者提交独立作答后呈现反馈。先按pass_criteria逐项检查；若有遗漏或错误，按common_errors返回对应节点重学，再用新人物或新数字重答。满足卡片标准只表示本次复习任务完成，不自动代表节点mastered。",
+      "retry_link": "lessons/unit-02/02-A.md#node-K-02-A-01",
+      "source_ids": [
+        "SRC-SAMR-02"
+      ],
+      "rubric_ref": null,
+      "feedback_release_condition": "after_independent_response_submitted",
+      "pass_criteria": [
+        "能分别说出普通股股东身份所依据的股份关系。",
+        "能说出公司债券持有人依据债券条款享有的权利关系。",
+        "能明确区分股东权益关系与债券债权请求，不把二者互换。"
+      ],
+      "common_errors": [
+        "把公司债券持有人说成股东",
+        "将债权请求与股东权利混为一谈"
+      ]
+    },
+    {
+      "card_id": "CARD-02-A-02",
+      "node_id": "K-02-A-01",
+      "kind": "compare",
+      "difficulty": 2,
+      "front": "某股份有限公司名下有仓库和生产设备，甲持有该公司普通股，乙持有该公司发行的公司债券。请分别标明公司财产、甲持有的对象和乙依据债券条款享有的权利，并解释甲为什么不能仅凭持股直接搬走一台设备。",
+      "hint": "先区分公司这个法律主体与两位投资者，再分别写出持有对象或权利关系。",
+      "answer_ref": null,
+      "response_format": "table_and_short_text",
+      "estimated_minutes": 4,
+      "scoring_method": "learner_self_check_against_criteria",
+      "feedback_strategy": "仅在学习者提交独立作答后呈现反馈。先按pass_criteria逐项检查；若有遗漏或错误，按common_errors返回对应节点重学，再用新人物或新数字重答。满足卡片标准只表示本次复习任务完成，不自动代表节点mastered。",
+      "retry_link": "lessons/unit-02/02-A.md#node-K-02-A-01",
+      "source_ids": [
+        "SRC-SAMR-02"
+      ],
+      "rubric_ref": null,
+      "feedback_release_condition": "after_independent_response_submitted",
+      "pass_criteria": [
+        "能分别标出公司财产、普通股股东持有的股份/股东权利、债券持有人的债权请求。",
+        "能说明公司具体资产由公司这一法律主体依法享有。",
+        "能解释仅凭持股不能直接取得公司某台设备。"
+      ],
+      "common_errors": [
+        "把公司名下设备说成股东按持股比例直接共有",
+        "只写结论而不能说明公司与股东是不同法律主体"
+      ]
+    },
+    {
+      "card_id": "CARD-02-A-03",
+      "node_id": "K-02-A-02",
+      "kind": "recall",
+      "difficulty": 1,
+      "front": "用一句话说明“一股”在股份有限公司中的数量含义，再写出在简化情境中计算同一类别股份数量比例所需的分子和分母，并说明为什么必须先确认股份类别。",
+      "hint": "回想比例公式中的两个数量分别代表什么，以及它们之间必须满足什么对应关系。",
+      "answer_ref": null,
+      "response_format": "short_text",
+      "estimated_minutes": 3,
+      "scoring_method": "learner_self_check_against_criteria",
+      "feedback_strategy": "仅在学习者提交独立作答后呈现反馈。先按pass_criteria逐项检查；若有遗漏或错误，按common_errors返回对应节点重学，再用新人物或新数字重答。满足卡片标准只表示本次复习任务完成，不自动代表节点mastered。",
+      "retry_link": "lessons/unit-02/02-A.md#node-K-02-A-02",
+      "source_ids": [
+        "SRC-SAMR-02"
+      ],
+      "rubric_ref": null,
+      "feedback_release_condition": "after_independent_response_submitted",
+      "pass_criteria": [
+        "能说明“一股”是股份数量单位，而不是资产或金额单位。",
+        "能分别指出持有该类别股份数与该类别股份总数。",
+        "能说明分子和分母必须属于题目指定的同一股份类别。"
+      ],
+      "common_errors": [
+        "把一股理解为一件资产或固定金额",
+        "用股票市值、面值或公司资产替代股份数量"
+      ]
+    },
+    {
+      "card_id": "CARD-02-A-04",
+      "node_id": "K-02-A-02",
+      "kind": "apply",
+      "difficulty": 2,
+      "front": "假设启辰科技股份有限公司只有一个类别的普通股，已发行普通股总数为960,000股，陈先生持有28,800股。请独立计算陈先生持有的同类股份数量比例，写出分子、分母和计算过程，并说明该比例不能直接解释成什么。",
+      "hint": "先核对两个数量是否属于同一股份类别，再代入比例公式；最后说明数量比例的含义边界。",
+      "answer_ref": null,
+      "response_format": "calculation_and_short_text",
+      "estimated_minutes": 4,
+      "scoring_method": "learner_self_check_against_criteria",
+      "feedback_strategy": "仅在学习者提交独立作答后呈现反馈。先按pass_criteria逐项检查；若有遗漏或错误，按common_errors返回对应节点重学，再用新人物或新数字重答。满足卡片标准只表示本次复习任务完成，不自动代表节点mastered。",
+      "retry_link": "lessons/unit-02/02-A.md#node-K-02-A-02",
+      "source_ids": [
+        "SRC-SAMR-02"
+      ],
+      "rubric_ref": null,
+      "feedback_release_condition": "after_independent_response_submitted",
+      "pass_criteria": [
+        "能确认题目给出的分子、分母属于同一股份类别。",
+        "能写出计算式并给出百分比结果。",
+        "能说明数量比例不等于公司具体资产份额。",
+        "能指出股份类别、章程或适用规则可能影响具体权利。"
+      ],
+      "common_errors": [
+        "分子与分母不是同一股份类别",
+        "把数量比例直接解释为公司资产或全部权利比例"
+      ]
+    },
+    {
+      "card_id": "CARD-02-A-05",
+      "node_id": "K-02-A-03",
+      "kind": "compare",
+      "difficulty": 2,
+      "front": "某上市公司股票报价下跌，同时公司未能按公司债券条款如期付款。请分别说明这两件事属于什么性质的问题，以及为什么不能仅凭股价下跌就认定股东要替公司偿还债券。",
+      "hint": "把证券市场价格、公司作为债务人的履约义务和股东的法定责任分成三个层次。",
+      "answer_ref": null,
+      "response_format": "short_text",
+      "estimated_minutes": 4,
+      "scoring_method": "learner_self_check_against_criteria",
+      "feedback_strategy": "仅在学习者提交独立作答后呈现反馈。先按pass_criteria逐项检查；若有遗漏或错误，按common_errors返回对应节点重学，再用新人物或新数字重答。满足卡片标准只表示本次复习任务完成，不自动代表节点mastered。",
+      "retry_link": "lessons/unit-02/02-A.md#node-K-02-A-03",
+      "source_ids": [
+        "SRC-SAMR-02"
+      ],
+      "rubric_ref": null,
+      "feedback_release_condition": "after_independent_response_submitted",
+      "pass_criteria": [
+        "能把股票报价变化归入市场价格/估值变化。",
+        "能把公司未按债券条款付款归入公司履约问题。",
+        "能区分公司债务与股东个人责任，不从股价变化直接推导股东责任。"
+      ],
+      "common_errors": [
+        "把股价下跌直接解释为股东法定债务",
+        "把公司债券违约直接解释为股东个人当然担责或绝对免责"
+      ]
+    },
+    {
+      "card_id": "CARD-02-A-06",
+      "node_id": "K-02-A-03",
+      "related_node_ids": [
+        "K-02-A-01",
+        "K-02-A-02"
+      ],
+      "kind": "connect",
+      "difficulty": 3,
+      "front": "独立迁移：假设海岳装备股份有限公司只有一个类别的普通股，共900,000股，孙女士持有18,000股；钱先生持有公司债券。后来公司股票报价从每股9元降至每股6元，公司也未能按债券条款付款。另有未经完整核实的材料称，一名股东可能在公司成立后将部分出资转回个人账户。请在新情境中区分公司、股东和债券持有人的关系，计算孙女士的同类股份数量比例，计算两个报价下的估算持仓市值，并把价格变化、公司债务和待核实的股东行为分开说明。最后解释股份有限公司股东有限责任的基础规则，并区分抽逃出资返还责任、滥用股东权利造成损失的赔偿责任，以及滥用公司独立地位逃避债务并严重损害债权人利益时可能涉及的连带责任。",
+      "hint": "先识别主体与持有对象，再完成数量和估值计算，最后分别判断基础责任规则、不同法定责任类型及尚需核实的事实。",
+      "answer_ref": null,
+      "response_format": "scenario_analysis_and_calculation",
+      "estimated_minutes": 10,
+      "scoring_method": "learner_self_check_against_criteria",
+      "feedback_strategy": "仅在学习者提交独立作答后呈现反馈。先按pass_criteria逐项检查；若有遗漏或错误，按common_errors返回对应节点重学，再用新人物或新数字重答。满足卡片标准只表示本次复习任务完成，不自动代表节点mastered。",
+      "retry_link": "lessons/unit-02/02-A.md#node-K-02-A-03",
+      "source_ids": [
+        "SRC-SAMR-02",
+        "SRC-SPC-01",
+        "SRC-NPC-01"
+      ],
+      "rubric_ref": null,
+      "feedback_release_condition": "after_independent_response_submitted",
+      "pass_criteria": [
+        "能分别识别公司、股东和公司债券持有人的关系。",
+        "能在新数字下写出同类股份分子、分母并计算比例。",
+        "能分别计算两个报价下的估算持仓价值，并说明其与法律责任的区别。",
+        "能说明股份有限公司股东以其认购的股份为限对公司承担责任的基础规则。",
+        "能区分抽逃出资的返还责任、滥用股东权利造成损失的赔偿责任，以及滥用公司独立地位逃避债务并严重损害债权人利益时的连带责任。",
+        "能指出事实不足时仍需核实的资金流、出资状态、交易依据或相关记录。"
+      ],
+      "common_errors": [
+        "把未核实的材料直接认定为违法抽逃出资",
+        "把有限责任写成绝对免责，或把法定例外混成同一种责任"
+      ],
+      "retry_links": [
+        {
+          "node_id": "K-02-A-01",
+          "label": "公司财产、股东与债券持有人",
+          "url": "lessons/unit-02/02-A.md#node-K-02-A-01"
+        },
+        {
+          "node_id": "K-02-A-02",
+          "label": "一股与同类股份数量比例",
+          "url": "lessons/unit-02/02-A.md#node-K-02-A-02"
+        },
+        {
+          "node_id": "K-02-A-03",
+          "label": "股东有限责任的基础规则与边界",
+          "url": "lessons/unit-02/02-A.md#node-K-02-A-03"
+        }
+      ]
+    }
+  ],
+  "practice_scope": "after_class_supplement",
+  "total_estimated_minutes": 28,
+  "time_note": "六张卡为课后补充复习，预计合计28分钟；不计入02-A正文60分钟课程（阅读约40分钟、课内回顾与练习约20分钟）。估时为设计估计，未经过真实学员计时。",
+  "feedback_policy": "每张卡必须先提交独立作答，之后才呈现反馈；pass_criteria用于学习者检查本次任务是否完成，不等于正式测评通过或节点mastered。JSON仅声明反馈时机，实际界面是否强制执行仍需前端实现与测试。"
+}

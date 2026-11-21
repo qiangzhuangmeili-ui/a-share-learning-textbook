@@ -1,4 +1,4 @@
 node_id,lesson_id,title,node_kind,objective,estimate_minutes,artifact,lesson_anchor,assessment_id,source_ids,status
-K-02-A-01,02-A,股票与股东身份,concept,解释持有普通股所代表的权益并在简化情境中区分股东身份与债权人身份且避免把股东权益说成直接拥有公司具体资产,15,股票权益关系图（股东与债权人关系）,lessons/unit-02/02-A.md#node-K-02-A-01,Q-02-A-01,SRC-SAMR-02;SRC-TAX-01;SRC-CSRC-01;SRC-SAMR-01;SRC-SZSE-02;SRC-CSDC-02;SRC-CSRC-08;SRC-NPC-01,planned
-K-02-A-02,02-A,一股股份与持股比例,concept,说明一股作为股份数量单位的直观含义并在明确同一股份类别和总股数分母的简化情境中计算解释持股比例,15,股票权益关系图（持股数量与比例小表）,lessons/unit-02/02-A.md#node-K-02-A-02,Q-02-A-02,SRC-SAMR-02;SRC-TAX-01;SRC-SZSE-02;SRC-CSDC-02;SRC-CSRC-08;SRC-NPC-01,planned
+K-02-A-01,02-A,股票与股东身份,concept,解释持有普通股所代表的权益并在简化情境中区分股东身份与债权人身份且避免把股东权益说成直接拥有公司具体资产,15,股票权益关系图（股东与债权人关系）,lessons/unit-02/02-A.md#node-K-02-A-01,Q-02-A-01,SRC-SAMR-02;SRC-TAX-01;SRC-CSRC-01;SRC-SAMR-01;SRC-CSDC-02;SRC-CSRC-08;SRC-NPC-01,planned
+K-02-A-02,02-A,一股股份与持股比例,concept,说明一股作为股份数量单位的直观含义并在明确同一股份类别和总股数分母的简化情境中计算解释持股比例,15,股票权益关系图（持股数量与比例小表）,lessons/unit-02/02-A.md#node-K-02-A-02,Q-02-A-02,SRC-SAMR-02;SRC-TAX-01;SRC-CSDC-02;SRC-CSRC-08;SRC-NPC-01,planned
 K-02-A-03,02-A,股东有限责任的概念边界,concept,解释股东有限责任的基础概念边界并区分股东责任问题与股票投资价值下跌且识别待核法律条件,15,股票权益关系图（有限责任边界提示）,lessons/unit-02/02-A.md#node-K-02-A-03,Q-02-A-03,SRC-SAMR-02;SRC-TAX-01;SRC-NPC-01;SRC-SPC-01,planned
