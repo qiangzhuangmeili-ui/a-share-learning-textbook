@@ -85,7 +85,11 @@ PR #71的02-B行规定：60分钟；标题“股东能做什么：权利、义�
 - G1资料采集、G2事实核验、G3教学蓝图、G4学生教材、G5学生练习/G6/G7均未开始或未通过；
 - 本轮未运行GitHub Actions，也未声称CI通过。
 
-## 8. PR与分支状态复核\n\nPR #82已创建，当前Open/Draft、未合并；PR base SHA为`eff6d915a0319c1509d3216099a0db23e41d849b`，head SHA为`b18ab52822334c36b599aba7a6a08f21c65328b5`。远端compare结果：ahead 5、behind 0，4个文件变更，无需追赶main。GitHub PR接口当前返回mergeable=false，未据此推断为冲突；本轮不尝试合并，后续如需合并必须先重新检查GitHub最终mergeability并取得明确授权。\n\n## 9. G0门禁判断
+## 8. PR与分支状态复核
+
+PR #82已创建，当前Open/Draft、未合并；PR base SHA为`eff6d915a0319c1509d3216099a0db23e41d849b`，分支当前head SHA为`719fa53eea743cf16fcf59a35fc75cc77186313d`。远端compare结果：ahead 7、behind 0，4个文件变更，无需追赶main。GitHub PR接口曾返回mergeable=false；本轮不尝试合并，也不将其解释为已解决的冲突。后续如需合并，必须重新检查GitHub最终mergeability并取得明确授权。
+
+## 9. G0门禁判断
 
 当前状态：`G0-editor-self-check-complete / owner-signoff-pending`。
 在负责人明确签收前，不启动G1正式资料采集，不撰写学生正文，不创建教师答案，不合并PR或发布。
