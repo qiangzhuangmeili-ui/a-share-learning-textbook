@@ -1,14 +1,14 @@
 # 02-B G0范围与立项核查记录｜2026-11-26
 
 - 课程：02-B《股东能做什么：权利、义务与治理基础》
-- 节点：K-02-B-01/02/03（候选）
-- 题号：Q-02-B-01/02/03（候选）
+- 节点：K-02-B-01/02/03（已批准）
+- 题号：Q-02-B-01/02/03（已批准）
 - 仓库：`qiangzhuangmeili-ui/a-share-learning-textbook`（Private）
 - 分支：`lesson/02-B`\n- 主PR：[ #82 ](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/82)，Open/Draft，base=`main`，head=`lesson/02-B`。
 - Issue：[ #81 ](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/81)
 - 历史审稿队列：[Issue #80](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/80)
 - 课程架构依据：[PR #71](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/71)，02-B行及单元02蓝图；PR仍Open/Draft，内容签收记录为2026-11-18。
-- 审查性质：00总编辑G0范围自检，不是独立G6审稿，不是法律专业意见，不是课程负责人签收。
+- 审查性质：00总编辑G0范围自检；课程负责人已另于2026-11-26正式签收，见`reviews/02-B-g0-signoff-20261126.md`。本记录不是独立G6审稿或法律专业意见。
 
 ## 1. 实际读取的基线文件与SHA
 
@@ -71,7 +71,7 @@ PR #71的02-B行规定：60分钟；标题“股东能做什么：权利、义�
 
 ## 6. CSV结构核验\n\n对分支上的`curriculum/nodes-02.csv`远端回读后进行字段级检查：6个节点行；每行11列；节点ID和assessment_id均无重复；新增3个02-B节点各15分钟，source_ids为空，status为planned。新增节点锚点与02-B预定正文路径一致。当前仓库的`validate_curriculum.py`只读取nodes-01/edges-01并断言21个01节点，因此本轮没有将其错误地报告为unit-02验证通过。\n\n检查摘要：`{"rows":6,"columnCounts":[11],"nodeIds":["K-02-A-01","K-02-A-02","K-02-A-03","K-02-B-01","K-02-B-02","K-02-B-03"],"assessmentIds":["Q-02-A-01","Q-02-A-02","Q-02-A-03","Q-02-B-01","Q-02-B-02","Q-02-B-03"],"duplicateNodeIds":[],"duplicateAssessmentIds":[],"newNodes":[{"id":"K-02-B-01","assessment":"Q-02-B-01","minutes":"15","sourceIds":"","status":"planned"},{"id":"K-02-B-02","assessment":"Q-02-B-02","minutes":"15","sourceIds":"","status":"planned"},{"id":"K-02-B-03","assessment":"Q-02-B-03","minutes":"15","sourceIds":"","status":"planned"}],"minutes":45}`。\n\n## 7. G0自检结论与待签收项
 
-**总编辑自检：完成。G0课程负责人签收：待办。**
+**总编辑自检：完成。G0课程负责人签收：PASS / APPROVED（2026-11-26）。**
 
 已完成：
 - 对齐PR #71已签收的02-B课程地图行；
@@ -93,3 +93,8 @@ PR #82已创建，当前Open/Draft、未合并。PR base SHA为`eff6d915a0319c15
 
 当前状态：`G0-editor-self-check-complete / owner-signoff-pending`。
 在负责人明确签收前，不启动G1正式资料采集，不撰写学生正文，不创建教师答案，不合并PR或发布。
+
+
+## 9. 课程负责人签收后的门禁更新｜2026-11-26
+
+课程负责人已明确批准G0，节点ID、题号、60分钟预算和课程边界冻结。G1来源研究已提交并通过G1自检（带明确排除项）；G2法律主张核证尚未开始。签收记录见`reviews/02-B-g0-signoff-20261126.md`，G1核查见`reviews/02-B-g1-check.md`。
