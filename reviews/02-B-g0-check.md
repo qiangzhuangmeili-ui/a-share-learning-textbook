@@ -19,12 +19,12 @@
 | `docs/CONTENT_STANDARD.md` | `3a3e47be1df8dd2d8f147c67dd2981d5ee037a8f` | 中文表达、读者版/编辑版分离 |
 | `docs/SOURCE_POLICY.md` | `4fed7b2841fe9034f953b455667c0907a05509ea` | 中国官方来源优先、精确定位和版权 |
 | `docs/HANDOFF_PROTOCOL.md` | `44090d51a18b9cfd82d342f740e53ea58038731e` | 跨阶段交接字段 |
-| `prompts/roles/00_COORDINATOR.md` | `<read-on-main>` | 总编辑职责与单阶段工作边界 |
-| `prompts/roles/01_SOURCE_RESEARCHER.md` | `<read-on-main>` | G1只采集来源、不写教材 |
-| `prompts/roles/02_FACT_CHECKER.md` | `<read-on-main>` | G2逐条claim/source核验 |
-| `prompts/roles/03_INSTRUCTIONAL_DESIGNER.md` | `<read-on-main>` | G3目标—证据—活动对齐 |
-| `prompts/roles/04_TEXTBOOK_AUTHOR.md` | `<read-on-main>` | G4仅依据已核证据写作 |
-| `prompts/roles/06_GRAPH_ARCHITECT.md` | `<read-on-main>` | G3图谱关系语义与DAG |
+| `prompts/roles/00_COORDINATOR.md` | `c23d0b5ae5a13751024d115b15e238316bffd46e` | 总编辑职责与单阶段工作边界 |
+| `prompts/roles/01_SOURCE_RESEARCHER.md` | `e5b877fdc56d9a1fef417a97a8f63e85c960b70e` | G1只采集来源、不写教材 |
+| `prompts/roles/02_FACT_CHECKER.md` | `ea6459e24e796d205780c193d6ae9c7fc4ef1a22` | G2逐条claim/source核验 |
+| `prompts/roles/03_INSTRUCTIONAL_DESIGNER.md` | `7f9ed8ca216cb4104d589d4861dd5ee29e5bbcb0` | G3目标—证据—活动对齐 |
+| `prompts/roles/04_TEXTBOOK_AUTHOR.md` | `d520211695a66314f4b95b3ca4d741d9807c01b1` | G4仅依据已核证据写作 |
+| `prompts/roles/06_GRAPH_ARCHITECT.md` | `39e80273a384298a4ebe66bd6d8af6739df24236` | G3图谱关系语义与DAG |
 | `curriculum/lesson-map-02-10.csv`（PR #71分支） | `53c58bc13dc0ecb341e12284dba7a717bd7b79a7` | 02-B标题、60分钟、主题、目标、产出和边界 |
 | `curriculum/phase-01-architecture.md`（PR #71分支） | `48d591fe2452a0a715e8cf56094ed4bcf6213748` | 单元02总体目标、知识清单和相邻课程边界 |
 | `curriculum/unit-dependencies-phase-01.csv`（PR #71分支） | `6a0d0ee3551be8513f275ee5ade52607dc39e843` | 单元级建议先修关系 |
@@ -33,7 +33,7 @@
 | `lessons/unit-02/02-A.md` | `b4f03f5d1f8eac21c8baaa6ab6e22c72c9fd24aa` | 直接承接前课概念和已发布表达风格 |
 | `finished-lessons/01-A/教材.md` | `15bd21468eba2d37bd0571d878f42052db1e6a5e` | 生活化导入、先例子后术语 |
 | `finished-lessons/01-F/教材.html` | `477b7f0a5db8daf3cb0baf2409de11551dda540a` | 情境对照、规范定义、关系边界和图示说明 |
-| `curriculum/nodes-02.csv`（main基线） | `df89f7ee1a9ce81d102cedc99e96936e4fa6743e` | 延续02-A节点表字段与ID规则 |
+| `curriculum/nodes-02.csv`（main基线） | `df89f7ee1a9ce81d102cedc99e96936e4fa6743e` | 延续02-A节点表字段与ID规则 |\n| `scripts/validate_curriculum.py` | `f2ee9f11a7fe4f6c5222b346b2eaad8a8f4252bd` | 确认现有脚本仅验证unit-01，不把它误报为unit-02校验 |
 | `curriculum/edges-02.csv`（main基线） | `d22194dc5cf34482940a02e8cd865e7c48470f4a` | 后续G3再增边，不在G0改动 |
 
 ## 2. 课程地图对齐
@@ -69,7 +69,7 @@ PR #71的02-B行规定：60分钟；标题“股东能做什么：权利、义�
 - `source_ids`留空，因为G1尚未启动；状态为`planned`，不代表学习者掌握状态。
 - `curriculum/edges-02.csv`本轮不修改。G3再由图谱角色根据目标与证据决定requires/related_to等边；不得仅因课程先后就自动添加硬性先修边。
 
-## 6. G0自检结论与待签收项
+## 6. CSV结构核验\n\n对分支上的`curriculum/nodes-02.csv`远端回读后进行字段级检查：6个节点行；每行11列；节点ID和assessment_id均无重复；新增3个02-B节点各15分钟，source_ids为空，status为planned。新增节点锚点与02-B预定正文路径一致。当前仓库的`validate_curriculum.py`只读取nodes-01/edges-01并断言21个01节点，因此本轮没有将其错误地报告为unit-02验证通过。\n\n检查摘要：`{"rows":6,"columnCounts":[11],"nodeIds":["K-02-A-01","K-02-A-02","K-02-A-03","K-02-B-01","K-02-B-02","K-02-B-03"],"assessmentIds":["Q-02-A-01","Q-02-A-02","Q-02-A-03","Q-02-B-01","Q-02-B-02","Q-02-B-03"],"duplicateNodeIds":[],"duplicateAssessmentIds":[],"newNodes":[{"id":"K-02-B-01","assessment":"Q-02-B-01","minutes":"15","sourceIds":"","status":"planned"},{"id":"K-02-B-02","assessment":"Q-02-B-02","minutes":"15","sourceIds":"","status":"planned"},{"id":"K-02-B-03","assessment":"Q-02-B-03","minutes":"15","sourceIds":"","status":"planned"}],"minutes":45}`。\n\n## 7. G0自检结论与待签收项
 
 **总编辑自检：完成。G0课程负责人签收：待办。**
 
@@ -85,7 +85,7 @@ PR #71的02-B行规定：60分钟；标题“股东能做什么：权利、义�
 - G1资料采集、G2事实核验、G3教学蓝图、G4学生教材、G5学生练习/G6/G7均未开始或未通过；
 - 本轮未运行GitHub Actions，也未声称CI通过。
 
-## 7. G0门禁判断
+## 8. G0门禁判断
 
 当前状态：`G0-editor-self-check-complete / owner-signoff-pending`。
 在负责人明确签收前，不启动G1正式资料采集，不撰写学生正文，不创建教师答案，不合并PR或发布。
