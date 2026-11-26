@@ -5,7 +5,7 @@
 - 题号：Q-02-B-01/02/03（保持稳定，不在学生正文显示机器ID）
 - 仓库/分支/Issue/PR：`qiangzhuangmeili-ui/a-share-learning-textbook`｜`lesson/02-B`｜Issue #81｜PR #82（Open/Draft）。
 - G3：课程负责人于2026-11-26批准，见`reviews/02-B-g3-signoff-20261126.md`。
-- 交付：`lessons/unit-02/02-B.md`及`figures/unit-02/02-B-shareholder-rights.svg`。
+- 交付：`lessons/unit-02/02-B.md`（最终作者稿SHA `9d1f593061f3d6fd11a18c5b98fb1127fa603ff4`）及`figures/unit-02/02-B-shareholder-rights.svg`（SHA `2267546d4a349f3322cee77e21db6eea0edda160`）。
 - 本记录是作者自查，不是G6独立审稿，不是持证法律专业人士意见，也不是真实学员试学结果。
 
 ## 1. 本轮实际读取输入
@@ -70,6 +70,18 @@
 - 尚未运行静态HTML/PDF构建、链接解析或G7安全/版权发布验收。
 - PR #82保持Draft/Open/未合并；仓库Private，不发布。
 
-## 6. 结论
+## 6. 提交后复读与结构校验
+
+- 学生正文复读确认存在且SHA为`9d1f593061f3d6fd11a18c5b98fb1127fa603ff4`，共11,794字符。
+- 原创SVG复读确认存在且SHA为`2267546d4a349f3322cee77e21db6eea0edda160`；SVG文件具有完整根元素包围。
+- 三个正文锚点与nodes-02.csv中的lesson_anchor逐一匹配：`node-K-02-B-01`、`node-K-02-B-02`、`node-K-02-B-03`。
+- 图示相对路径存在，Markdown提供完整文字替代说明。
+- 正文使用的[1]—[6]参考编号均有对应参考资料条目；第[7]项为公告样本目录说明。
+- 学生正文未出现内部claim_id/source_id、G0—G7、Issue/PR或AI角色等编辑工作术语。
+- 三个assessment_id仍为Q-02-B-01/02/03；三个节点估时仍为15分钟；未修改节点目标。
+- 新增6条图谱关系已标记approved；edges-02.csv总计10条，原有4条状态未因本次签收改变。
+- 以上为仓库内容和静态结构检查；未运行CI、HTML/PDF构建、自动链接检查或真实设备测试。
+
+## 7. 结论
 
 **G4作者稿已提交；作者自查通过；待G5补齐正式测评，再进入G6独立审稿。**
