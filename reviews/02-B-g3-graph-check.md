@@ -3,7 +3,7 @@
 - 角色：06_GRAPH_ARCHITECT（G3图谱建模复核）
 - 仓库/分支/Issue/PR：`qiangzhuangmeili-ui/a-share-learning-textbook` / `lesson/02-B` / #81 / #82。
 - 输入：`docs/GRAPH_SPEC.md`；`curriculum/nodes-01.csv`；`curriculum/edges-01.csv`；`curriculum/nodes-02.csv`；原有`curriculum/edges-02.csv`；G0/G2蓝图和核查记录。
-- 结论：**G3图谱子任务通过；6条新增边均为planned，等待课程负责人签收。**
+- 结论：**G3图谱子任务通过；6条新增边经负责人签收后更新为approved，等待课程负责人签收。**
 
 ## 1. 节点稳定性
 
@@ -53,4 +53,4 @@
 - G4后须验证三个lesson_anchor实际存在；G5后须验证Q-02-B-01/02/03实际题目文件存在。
 - 未运行GitHub Actions；不声称CI通过。
 
-**图谱子任务结论：PASS（planned edges pending owner signoff）。**
+**图谱子任务结论：PASS（6 new edges owner-approved）。**
