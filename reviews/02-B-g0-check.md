@@ -87,7 +87,7 @@ PR #71的02-B行规定：60分钟；标题“股东能做什么：权利、义�
 
 ## 8. PR与分支状态复核
 
-PR #82已创建，当前Open/Draft、未合并；PR base SHA为`eff6d915a0319c1509d3216099a0db23e41d849b`，分支当前head SHA为`719fa53eea743cf16fcf59a35fc75cc77186313d`。远端compare结果：ahead 7、behind 0，4个文件变更，无需追赶main。GitHub PR接口曾返回mergeable=false；本轮不尝试合并，也不将其解释为已解决的冲突。后续如需合并，必须重新检查GitHub最终mergeability并取得明确授权。
+PR #82已创建，当前Open/Draft、未合并。PR base SHA为`eff6d915a0319c1509d3216099a0db23e41d849b`。在分支快照`719fa53eea743cf16fcf59a35fc75cc77186313d`时，远端compare为ahead 7、behind 0，4个文件变更。此后仅新增本审查记录和交接记录的元数据修订提交，没有改变G0课程范围或节点内容。GitHub PR接口在创建时返回mergeable=false；本轮不尝试合并，也不将其解释为已解决的冲突。后续如需合并，必须重新检查GitHub最终mergeability并取得明确授权。
 
 ## 9. G0门禁判断
 
