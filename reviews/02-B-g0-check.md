@@ -4,7 +4,7 @@
 - 节点：K-02-B-01/02/03（候选）
 - 题号：Q-02-B-01/02/03（候选）
 - 仓库：`qiangzhuangmeili-ui/a-share-learning-textbook`（Private）
-- 分支：`lesson/02-B`
+- 分支：`lesson/02-B`\n- 主PR：[ #82 ](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/82)，Open/Draft，base=`main`，head=`lesson/02-B`。
 - Issue：[ #81 ](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/81)
 - 历史审稿队列：[Issue #80](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/80)
 - 课程架构依据：[PR #71](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/71)，02-B行及单元02蓝图；PR仍Open/Draft，内容签收记录为2026-11-18。
@@ -85,7 +85,7 @@ PR #71的02-B行规定：60分钟；标题“股东能做什么：权利、义�
 - G1资料采集、G2事实核验、G3教学蓝图、G4学生教材、G5学生练习/G6/G7均未开始或未通过；
 - 本轮未运行GitHub Actions，也未声称CI通过。
 
-## 8. G0门禁判断
+## 8. PR与分支状态复核\n\nPR #82已创建，当前Open/Draft、未合并；PR base SHA为`eff6d915a0319c1509d3216099a0db23e41d849b`，head SHA为`b18ab52822334c36b599aba7a6a08f21c65328b5`。远端compare结果：ahead 5、behind 0，4个文件变更，无需追赶main。GitHub PR接口当前返回mergeable=false，未据此推断为冲突；本轮不尝试合并，后续如需合并必须先重新检查GitHub最终mergeability并取得明确授权。\n\n## 9. G0门禁判断
 
 当前状态：`G0-editor-self-check-complete / owner-signoff-pending`。
 在负责人明确签收前，不启动G1正式资料采集，不撰写学生正文，不创建教师答案，不合并PR或发布。
