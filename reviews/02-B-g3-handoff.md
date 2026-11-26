@@ -1,0 +1,23 @@
+# 02-B G3交接单｜2026-11-26
+
+- 角色：03_INSTRUCTIONAL_DESIGNER + 06_GRAPH_ARCHITECT → 课程负责人
+- 日期/课程/节点：2026-11-26｜02-B｜K-02-B-01/02/03
+- 题号：Q-02-B-01/02/03（G0已批准冻结）
+- 仓库/分支/Issue/PR：`qiangzhuangmeili-ui/a-share-learning-textbook`｜`lesson/02-B`｜Issue #81｜PR #82（Open/Draft）。
+- G0：负责人批准。
+- G1：source-collection-pass-with-explicit-exclusions。
+- G2：G2-pass-with-explicit-exclusions。
+- G3内部自查：通过；G3负责人签收：待办。
+- 本轮实际交付：
+  1. `blueprints/02-B-g3.md`：教学蓝图、段落计划、情境、误解纠正、完整示例/引导/独立应用、自检及7/30天复习。
+  2. `curriculum/edges-02.csv`：保留原4条边并新增6条planned边。
+  3. `reviews/02-B-g3-graph-check.md`：图谱结构与DAG检查。
+  4. `reviews/02-B-g3-check.md`：教学设计自查。
+  5. `reviews/02-B-g3-handoff.md`：本交接单。
+- 实际读取的关键输入与SHA见`reviews/02-B-g3-check.md`第1节。
+- 图谱检查：nodes-01 21 + nodes-02 6 = 27个节点；edges-01 35 + edges-02 10 = 45条边；边端点全部存在；requires边无环；新增6条边均为planned。
+- 教学安排：5分钟导入/先修激活 + 3×15分钟节点 + 10分钟整合回顾 = 60分钟。所有时间为设计估计。
+- G2关键限制：累积投票制强制门槛跨规则文字差异，学生正文不写统一百分比；分红细节交02-C；信息查阅条件不写成无限制；普通股东与控股股东/实际控制人特殊义务分开。
+- 未完成/阻断：课程负责人签收G3蓝图与候选边；G4正文、G5练习、G6、G7均未开始；lesson_anchor尚未实际解析；CI未执行。
+- 下一角色：课程负责人审阅G3范围、教学流程、三节点的目标—活动—证据映射、案例和图谱边。签收后交04_TEXTBOOK_AUTHOR按G3蓝图撰写学生正文；不得改变G0节点ID/题号/预算，不得写教师答案。
+- 操作限制：PR #82保持Draft；不合并、不公开、不发布；仓库保持Private；学生和教师资料分离。
