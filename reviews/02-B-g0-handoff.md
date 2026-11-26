@@ -2,7 +2,7 @@
 
 - 对话角色/本次任务：00项目总编辑与调度｜02-B G0范围冻结、自检与双队列分离
 - 日期/课号/节点ID：2026-11-26｜02-B｜K-02-B-01/02/03（候选，等待负责人签收）
-- 仓库/分支/关联Issue或PR：`qiangzhuangmeili-ui/a-share-learning-textbook`｜`lesson/02-B`｜Issue #81｜PR待创建
+- 仓库/分支/关联Issue或PR：`qiangzhuangmeili-ui/a-share-learning-textbook`｜`lesson/02-B`｜Issue #81｜PR #82（Open/Draft）
 - 历史审稿分流：Issue #80；本Issue不承接历史PR合并或发布。
 - 已读取的关键文件与SHA：详见`reviews/02-B-g0-check.md`第1节。
 - 本轮实际创建/修改文件：
