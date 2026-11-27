@@ -6,14 +6,10 @@
 **法规与来源核对截止：** 2026-11-26
 
 ## 学习入口
-- index.html：教材静态网页
-- assessment.html：课后练习网页
-- self-check.html：六张自检卡网页
-- 02-B-textbook.pdf：教材PDF
-- 02-B-assessment.pdf：课后练习PDF
-- 02-B-self-check-cards.pdf：自检卡PDF
-- 02-B-complete-study-material.pdf：完整学习资料PDF
-- 02-B-网页学习包.zip：完整学生包
+- 构建后生成 index.html（教材）、assessment.html（课后练习）、self-check.html（六张自检卡）。
+- 生成 02-B-textbook.pdf、02-B-assessment.pdf、02-B-self-check-cards.pdf、02-B-complete-study-material.pdf。
+- 完整学生包为 02-B-网页学习包.zip。
+- 本PR分支目前跟踪构建器、README、Changelog、构建清单和哈希；HTML/PDF/ZIP二进制构建产物作为本次G7交付附件提供，尚未上传为GitHub Release资产。可按下方命令在仓库内重建。
 
 ## 学习安排
 - 正文课程建议约60分钟。
@@ -38,6 +34,12 @@
 - 课程正文与SVG为项目教材内容；SVG在构建时保持原件不变。
 - 官方法规、交易所规则、公告和服务入口仅提供超链接及来源元数据，不将第三方文件复制进本包。
 - 来源登记中的授权/许可状态尚未逐项取得明确授权结论；本候选包保持Private。任何公开分发前，须完成逐项许可核查或确认仅链接使用的适用条件。
+
+## 本地重建
+```bash
+python -m pip install -r tools/requirements-g7.txt
+python tools/build_02B_static.py --root . --out finished-lessons/02-B
+```
 
 ## G7状态
 本目录为G7静态构建候选，不代表发布批准。学生PR #82与教师PR #4保持Draft/Open；本候选未进入main、未公开部署、未创建release tag。
