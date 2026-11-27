@@ -1,0 +1,219 @@
+{
+  "status": "draft",
+  "lesson_id": "02-B",
+  "title": "股东权利与公司治理：学生自检卡",
+  "audience": "student",
+  "version": "0.1.0",
+  "answer_key_status": "not_embedded",
+  "cards": [
+    {
+      "card_id": "CARD-02-B-01",
+      "node_id": "K-02-B-01",
+      "kind": "recall",
+      "difficulty": 1,
+      "front": "不看教材，写出本课介绍的三类常见股东权利。每一类各写出一个典型场景，并说明它主要指向什么对象。",
+      "hint": "先回忆股东参与公司治理、了解公司信息和依法取得经济利益这三类不同关系，再分别考虑权利的对象。",
+      "answer_ref": null,
+      "response_format": "table_and_short_text",
+      "estimated_minutes": 3,
+      "scoring_method": "learner_self_check_against_criteria",
+      "feedback_strategy": "仅在学习者提交独立作答后呈现反馈。先按pass_criteria逐项检查；若有遗漏或错误，按common_errors返回对应节点重学，再用新人物或新情境重答。满足卡片标准只表示本次复习任务完成，不自动代表节点mastered。",
+      "retry_link": "lessons/unit-02/02-B.md#node-K-02-B-01",
+      "source_ids": [
+        "SRC-SAMR-02",
+        "SRC-CSRC-11"
+      ],
+      "rubric_ref": null,
+      "feedback_release_condition": "after_independent_response_submitted",
+      "pass_criteria": [
+        "能区分三类股东权利，没有把它们混为一种笼统的控制权。",
+        "每一类都给出一个与该权利相符的典型场景。",
+        "能说明三类权利各自指向的对象，而不只写权利名称。"
+      ],
+      "common_errors": [
+        "把股东身份说成对公司具体资产的直接所有权",
+        "把资产收益权说成固定现金分红保证",
+        "只写权利名称，没有说明权利对象"
+      ]
+    },
+    {
+      "card_id": "CARD-02-B-02",
+      "node_id": "K-02-B-01",
+      "kind": "compare",
+      "difficulty": 2,
+      "front": "比较以下四项请求：参加股东会投票；查阅财务会计报告并提出建议；询问公司是否会分红；要求经理按个人指令改变日常生产安排。请说明它们分别涉及什么权利或边界，以及各自指向什么对象。",
+      "hint": "逐项问自己：这是参与重大治理、获取信息与监督、依法取得经济利益，还是把股东权利误解为直接经营指挥权？",
+      "answer_ref": null,
+      "response_format": "comparison_table",
+      "estimated_minutes": 3,
+      "scoring_method": "learner_self_check_against_criteria",
+      "feedback_strategy": "仅在学习者提交独立作答后呈现反馈。先按pass_criteria逐项检查；若有遗漏或错误，按common_errors返回对应节点重学，再用新人物或新情境重答。满足卡片标准只表示本次复习任务完成，不自动代表节点mastered。",
+      "retry_link": "lessons/unit-02/02-B.md#node-K-02-B-01",
+      "source_ids": [
+        "SRC-SAMR-02",
+        "SRC-CSRC-11"
+      ],
+      "rubric_ref": null,
+      "feedback_release_condition": "after_independent_response_submitted",
+      "pass_criteria": [
+        "能把三类权利请求分别对应到适当类别及对象。",
+        "能指出直接指挥经理安排日常经营不属于普通股东个人可以直接行使的权利。",
+        "能说明经济利益权利受法律、章程和决策程序约束。"
+      ],
+      "common_errors": [
+        "把提出建议或质询与直接命令经理混为一谈",
+        "把公司经营收益等同于个人必然收到现金分红"
+      ]
+    },
+    {
+      "card_id": "CARD-02-B-03",
+      "node_id": "K-02-B-02",
+      "kind": "recall",
+      "difficulty": 1,
+      "front": "不看教材，说明股东会在股份有限公司治理中的地位，并用自己的话区分股东会、董事会和经理的职责。再写出“一股一票”需要注意的一项例外。",
+      "hint": "分别从重大事项决策、经营决策和日常经营管理三个层面回忆职责分工；表决规则要同时考虑股份类别和公司持有本公司股份等情况。",
+      "answer_ref": null,
+      "response_format": "short_text",
+      "estimated_minutes": 3,
+      "scoring_method": "learner_self_check_against_criteria",
+      "feedback_strategy": "仅在学习者提交独立作答后呈现反馈。先按pass_criteria逐项检查；若有遗漏或错误，按common_errors返回对应节点重学，再用新人物或新情境重答。满足卡片标准只表示本次复习任务完成，不自动代表节点mastered。",
+      "retry_link": "lessons/unit-02/02-B.md#node-K-02-B-02",
+      "source_ids": [
+        "SRC-SAMR-02",
+        "SRC-CSRC-11"
+      ],
+      "rubric_ref": null,
+      "feedback_release_condition": "after_independent_response_submitted",
+      "pass_criteria": [
+        "能说明股东会由全体股东组成并作为公司权力机构。",
+        "能区分股东会、董事会和经理的基本职责。",
+        "能说明一股一票是一般规则，并指出至少一项法定例外或限制。"
+      ],
+      "common_errors": [
+        "把股东会说成公司日常业务部门",
+        "认为普通股东个人可以直接任命经理或下达经营指令",
+        "认为所有股份类别在所有事项上都必然一股一票"
+      ]
+    },
+    {
+      "card_id": "CARD-02-B-04",
+      "node_id": "K-02-B-02",
+      "kind": "apply",
+      "difficulty": 2,
+      "front": "假设云岭电子股份有限公司的股权登记日为2027年1月8日，股东会于1月16日召开。通知写明可以现场参会或网络投票，并允许按要求委托代理人。某投资者在登记日收盘后登记在股东名册中。请判断其参会资格应依据什么信息，并列出选择参与渠道或委托代理时还需要查看的材料。",
+      "hint": "先区分股权登记日和会议召开日，再从通知中寻找参与渠道、身份核验和代理授权要求。",
+      "answer_ref": null,
+      "response_format": "scenario_analysis",
+      "estimated_minutes": 4,
+      "scoring_method": "learner_self_check_against_criteria",
+      "feedback_strategy": "仅在学习者提交独立作答后呈现反馈。先按pass_criteria逐项检查；若有遗漏或错误，按common_errors返回对应节点重学，再用新人物或新情境重答。满足卡片标准只表示本次复习任务完成，不自动代表节点mastered。",
+      "retry_link": "lessons/unit-02/02-B.md#node-K-02-B-02",
+      "source_ids": [
+        "SRC-CSRC-10",
+        "SRC-SAMR-02"
+      ],
+      "rubric_ref": null,
+      "feedback_release_condition": "after_independent_response_submitted",
+      "pass_criteria": [
+        "能用股权登记日登记在册这一信息判断会议出席资格。",
+        "能区分会议召开日与股权登记日的作用。",
+        "能从通知中识别现场、网络投票和代理出席渠道。",
+        "能指出代理授权范围、期限和身份核验材料需要按通知核对。"
+      ],
+      "common_errors": [
+        "只依据会议召开日是否持股判断出席资格",
+        "把一家公司的网络投票时间或平台直接套用到其他公司"
+      ]
+    },
+    {
+      "card_id": "CARD-02-B-05",
+      "node_id": "K-02-B-03",
+      "kind": "compare",
+      "difficulty": 2,
+      "front": "把公司章程、股东名册、股东会会议记录、董事会会议决议、监事会会议决议、财务会计报告，与会计账簿、会计凭证分成两组。说明两组资料在查阅或复制权利及适用条件上有什么区别。",
+      "hint": "不要只看资料名称；先回忆法律列举的常规资料清单，再单独检查会计账簿和会计凭证的额外条件。",
+      "answer_ref": null,
+      "response_format": "classification_table_and_short_text",
+      "estimated_minutes": 4,
+      "scoring_method": "learner_self_check_against_criteria",
+      "feedback_strategy": "仅在学习者提交独立作答后呈现反馈。先按pass_criteria逐项检查；若有遗漏或错误，按common_errors返回对应节点重学，再用新人物或新情境重答。满足卡片标准只表示本次复习任务完成，不自动代表节点mastered。",
+      "retry_link": "lessons/unit-02/02-B.md#node-K-02-B-03",
+      "source_ids": [
+        "SRC-SAMR-02",
+        "SRC-CSRC-11"
+      ],
+      "rubric_ref": null,
+      "feedback_release_condition": "after_independent_response_submitted",
+      "pass_criteria": [
+        "能正确区分法律列举的六类常规资料与会计账簿、会计凭证。",
+        "能说明两组资料的查阅或复制范围不同。",
+        "能说明会计账簿和会计凭证另有持股期限、比例、书面请求和目的说明等条件。",
+        "没有把额外持股条件错误套用到全部六类常规资料。"
+      ],
+      "common_errors": [
+        "把董事会会议决议写成董事会会议记录",
+        "把180日和3%条件套用到所有法定可查阅资料",
+        "认为股东可以无条件查看所有内部资料"
+      ]
+    },
+    {
+      "card_id": "CARD-02-B-06",
+      "node_id": "K-02-B-03",
+      "related_node_ids": [
+        "K-02-B-01",
+        "K-02-B-02"
+      ],
+      "kind": "connect",
+      "difficulty": 3,
+      "front": "独立迁移：假设云川医药股份有限公司有一名普通个人股东、一名控股股东，以及一名因工作职责知悉公司未公开重大信息的员工。三人分别提出资料请求、要求经理按个人意见安排经营、以及在信息披露前买卖公司股票的想法。请区分各人的权利或义务边界，并写出判断时需要核对的法律、章程或程序条件。",
+      "hint": "先识别每个人的身份和所掌握的信息，再分别分析一般股东义务、控制地位相关义务和未公开重大信息知情义务；不要把一种身份的规则套到所有人身上。",
+      "answer_ref": null,
+      "response_format": "scenario_analysis_and_reasoning",
+      "estimated_minutes": 5,
+      "scoring_method": "learner_self_check_against_criteria",
+      "feedback_strategy": "仅在学习者提交独立作答后呈现反馈。先按pass_criteria逐项检查；若有遗漏或错误，按common_errors返回对应节点重学，再用新人物或新情境重答。满足卡片标准只表示本次复习任务完成，不自动代表节点mastered。",
+      "retry_link": "lessons/unit-02/02-B.md#node-K-02-B-03",
+      "source_ids": [
+        "SRC-SAMR-02",
+        "SRC-CSRC-11",
+        "SRC-SZSE-09",
+        "SRC-SZSE-10"
+      ],
+      "rubric_ref": null,
+      "feedback_release_condition": "after_independent_response_submitted",
+      "pass_criteria": [
+        "能区分普通股东、控股股东和知悉未公开重大信息人员的身份差异。",
+        "能说明股东应遵守法律和公司章程、依法行使权利且不得滥用权利。",
+        "能指出控制股东不得绕过法定公司治理程序行事。",
+        "能说明知悉未公开重大信息的相关人员需要遵守保密及不得利用该信息交易等义务。",
+        "能说明具体结论仍需结合适用规则、公司章程和事实条件判断。"
+      ],
+      "common_errors": [
+        "把控股股东或内幕信息知情人员的额外义务全部套给普通股东",
+        "认为控股股东可以凌驾于公司治理程序之上",
+        "认为所有普通股东都当然知悉内幕信息，或忽略实际知情人员的义务"
+      ],
+      "retry_links": [
+        {
+          "node_id": "K-02-B-01",
+          "label": "股东权利类别与权利对象",
+          "url": "lessons/unit-02/02-B.md#node-K-02-B-01"
+        },
+        {
+          "node_id": "K-02-B-02",
+          "label": "股东会与表决权",
+          "url": "lessons/unit-02/02-B.md#node-K-02-B-02"
+        },
+        {
+          "node_id": "K-02-B-03",
+          "label": "权利条件与义务边界",
+          "url": "lessons/unit-02/02-B.md#node-K-02-B-03"
+        }
+      ]
+    }
+  ],
+  "practice_scope": "after_class_supplement",
+  "total_estimated_minutes": 22,
+  "time_note": "六张自检卡为课后补充复习，预计合计22分钟，不计入02-B正文60分钟课程。估时为教学设计估计，尚未经过真实学员计时。",
+  "feedback_policy": "每张卡必须先提交独立作答，之后才呈现pass_criteria和对应反馈；卡片不包含标准答案。JSON仅声明反馈时机，实际界面是否强制执行仍需前端实现与测试。自检卡完成次数或自评不能自动产生节点mastered。"
+}
