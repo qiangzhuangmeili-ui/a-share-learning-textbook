@@ -2,7 +2,7 @@
 
 - 日期：2026-11-27
 - 版本：v1.0.0（G7 private build candidate）
-- 当前门禁：**G7-static-build-validated / release-pending-owner-approval**
+- 当前门禁：**G7-static-build-validated / release-pending-license-and-owner-approval**
 - 仓库/分支：qiangzhuangmeili-ui/a-share-learning-textbook / lesson/02-B
 - 学生PR：#82（Open / Draft / 未合并）
 - 教师PR：qiangzhuangmeili-ui/a-share-learning-instructor-vault #4（Open / Draft / 未合并 / Private）
@@ -18,7 +18,7 @@ G6独立定向复审报告 reviews/02-B-g6-targeted-rereview-20261127.md，Blob 
 
 两项Minor保留：
 - Minor-R1：静态单页Q3存在轻微同题线索，G6认定为非阻断；后续分步呈题可消除。
-- Minor-R2：教师回归样例目前是作者人工推演，尚未完成独立盲法重评分或程序化JSON回归；不阻断G6，但仍是后续改进项。
+- Minor-R2：教师回归样例目前是作者人工推演，尚未完成独立盲法重评分；不阻断G6。按用户要求，不安排程序化JSON回归或GitHub程序测试。
 
 ## 2. 冻结输入版本
 
@@ -149,16 +149,3 @@ G2来源核验截止日期仍为2026-11-26；本次复核只确认链接可定�
 - finished-lessons/02-B跟踪README、Changelog、BUILD-MANIFEST和哈希；HTML/PDF/ZIP构建产物作为本次对话交付附件提供，尚未作为二进制文件提交到GitHub，也未创建GitHub Release。
 - README已说明如何在仓库根目录重建静态包。
 - 本项目不再配置或运行GitHub Actions/CI及GitHub自动化程序测试；人工交付检查不描述为CI或程序测试结果。
-## 10. 构建脚本、二进制交付与CI复核补充
-
-- 仓库内已提交构建器：tools/build_02B_static.py（Blob SHA：22a25a69a83494b01cec5163f7668c0d5472219d）。
-- 依赖锁定文件：tools/requirements-g7.txt（Blob SHA：3f67346b0ef7c80baa86a3d8081d6d18eb678a0f）。
-- finished-lessons/02-B当前提交README、Changelog、BUILD-MANIFEST和BUILD-HASHES；HTML/PDF/ZIP构建产物作为本次对话交付附件提供，尚未作为二进制文件提交到GitHub，也未创建GitHub Release。
-- README已说明如何在仓库根目录重建静态包。构建器生成完整HTML/PDF/ZIP及图谱快照；提交候选仍保持Private。
-
-**最新CI复核：** 在后续G7记录提交后，GitHub Actions再次触发：
-- Run ID：45946881479（run number 748）。
-- Job：structure，结论仍为completed/failure。
-- steps字段为null，job logs端点返回BlobNotFound，未获得可读执行日志。
-- 该结果不能证明脚本或图谱校验本身失败，也不能判定为runner故障；根因未明。
-- 本地构建和静态检查通过不等于GitHub Actions通过。CI仍列为待排查项。
