@@ -149,3 +149,18 @@ PR #82与教师PR #4继续保持Draft/Open/未合并；两个仓库继续Private
 - 若计划公开发布，先完成34条图谱来源中涉及本课的许可状态审计；本课13个直接来源只链接、不复制。
 - 经负责人明确批准后，再合并学生PR；教师PR继续按私有权限单独处理。
 - 只有在正式发布动作完成后，才记录 G7-released。
+
+
+## 10. 构建脚本、二进制交付与CI复核补充
+
+- 仓库内已提交构建器：tools/build_02B_static.py（Blob SHA：22a25a69a83494b01cec5163f7668c0d5472219d）。
+- 依赖锁定文件：tools/requirements-g7.txt（Blob SHA：3f67346b0ef7c80baa86a3d8081d6d18eb678a0f）。
+- finished-lessons/02-B当前提交README、Changelog、BUILD-MANIFEST和BUILD-HASHES；HTML/PDF/ZIP构建产物作为本次对话交付附件提供，尚未作为二进制文件提交到GitHub，也未创建GitHub Release。
+- README已说明如何在仓库根目录重建静态包。构建器生成完整HTML/PDF/ZIP及图谱快照；提交候选仍保持Private。
+
+**最新CI复核：** 在后续G7记录提交后，GitHub Actions再次触发：
+- Run ID：45946881479（run number 748）。
+- Job：structure，结论仍为completed/failure。
+- steps字段为null，job logs端点返回BlobNotFound，未获得可读执行日志。
+- 该结果不能证明脚本或图谱校验本身失败，也不能判定为runner故障；根因未明。
+- 本地构建和静态检查通过不等于GitHub Actions通过。CI仍列为待排查项。
