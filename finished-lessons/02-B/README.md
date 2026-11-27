@@ -41,5 +41,10 @@ python -m pip install -r tools/requirements-g7.txt
 python tools/build_02B_static.py --root . --out finished-lessons/02-B
 ```
 
+## G7工作方式
+- 本项目不配置、不运行GitHub Actions/CI、单元测试、集成测试或其他GitHub自动化程序测试。
+- G7由本地构建生成静态产物，并人工核对页面可读性、图片、链接/锚点、图谱快照、学生/教师隔离、版权与发布授权。
+- 人工交付核对不表述为CI或程序测试通过。
+
 ## G7状态
 本目录为G7静态构建候选，不代表发布批准。学生PR #82与教师PR #4保持Draft/Open；本候选未进入main、未公开部署、未创建release tag。
