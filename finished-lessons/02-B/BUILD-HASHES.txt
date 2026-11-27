@@ -1,0 +1,5 @@
+02-B G7 build hashes
+version=v1.0.0
+zip_sha256=c1a15e01f359b6a4330dbfaa5dd6291c4f09df4508d283fe12a6f99abbfa719c
+manifest_sha256=2b1c843a1d82f83512f9d31287cad04578b0194fee3e9c18bc0ac1fed0be4100
+zip_bytes=464599
