@@ -1,0 +1,21 @@
+# 02-B G5交接单｜2026-11-27
+
+- 对话角色/本次任务：05_ASSESSMENT_DESIGNER；完成02-B正式学生练习、自检卡和私有教师评分合同初稿。
+- 日期/课号/节点ID：2026-11-27｜02-B｜K-02-B-01/02/03。
+- 学生仓库/分支/Issue/PR：qiangzhuangmeili-ui/a-share-learning-textbook｜lesson/02-B｜Issue #81｜PR #82（Open/Draft，未合并）。
+- 教师仓库/分支/PR：qiangzhuangmeili-ui/a-share-learning-instructor-vault（已核实Private）｜lesson/02-B-g5-private-rubric｜PR #4（Open/Draft，未合并）。
+- 实际已读取文件及SHA：见reviews/02-B-g5-check.md第1节。关键输入包括G5角色prompt 8d94873c4b7040c5137bac1cccdf87d7f8cff3b1、G0蓝图e1cedcbb748f8a9e11191b3f312ab95d47905a00、G3蓝图b6d799da8ae0aacfdfbe2649c831d18925d3deb2、G2 claim ledger e6733b579d577391f8b88976d00fa7d9fa8c61b9、G2 source review 76d565b6bbdda9254c72a26f6a923a7a31c0f61b、当前教材21518bfa896a04f8314277c9921f55df223260a0，以及02-A学生练习/卡片结构样例。
+- 本次实际创建/修改文件（学生仓库）：
+  - assessment/unit-02/02-B.md：69ad52648351dfb64e16816bc37e35db555a92ee。
+  - cards/unit-02/02-B.json：dbbaf1330e18ce6df0610858caa546bec1efa5ce。
+  - reviews/02-B-g5-item-map.csv：d6a4c9ea0affec92e66db49315dc2c5130603741。
+  - reviews/02-B-g5-check.md：本交接配套自查报告。
+  - reviews/02-B-g5-handoff.md：本交接单。
+- 本次实际创建/修改文件（教师Private仓库）：
+  - rubrics/02-B.md：e7d96b59cdca3358815f4075ddac68d38bd33252，包含三道正式题的教师参考答案、逐项评分、关键错误与节点掌握规则。
+- 工具执行结果：学生文件写入lesson/02-B并复读；教师评分合同写入独立Private仓库分支并复读；教师PR #4已建立为Draft/Open。没有合并任何PR，没有公开仓库或发布教材。
+- 已证实事实及来源编号：item-map的claim/source映射均能在sources/claim-ledgers/02-B.csv与sources/sources.csv中找到；主要涉及CL-02-B-01-001/002/003/004/006、CL-02-B-02-001/002/003/004/005/006/009/010、CL-02-B-03-001/002/004/005/006/009/010。累积投票门槛仍按G2标记blocked处理，不设跨板块统一门槛。
+- 未核问题/假设/阻断错误：8/10每题、24/30整体为初始设计门槛，尚未真实学员校准；未进行独立评分者一致性审查；尚未测试前端反馈门控；G6法律/教学/语言/评分独立审稿未开始；G7未开始。
+- 校验及结果：三题与三节点一一映射；15分钟正式练习符合60分钟预算；六张卡覆盖recall/compare/apply/connect，22分钟课后补充；card_id唯一；answer_ref/rubric_ref均为空；重学锚点有效；source_claim_ids/source_ids均有效；三题评分点加总各10分；学生仓库无教师答案文件。
+- 任务门禁：G5作者交付完成；独立审阅待进行。不得标记rubric-independently-reviewed、G6-pass或learner-validated。
+- 下一角色、必读输入、仅允许完成的工作：07_INDEPENDENT_REVIEWER执行G6独立审稿。须读取当前教材、学生练习、卡片、item map、G0/G3蓝图、G2 claim ledger/source review及Private教师评分合同；检查题目、评分合同、关键错误、法律事实、中文可读性和图文对应。独立审稿与作者上下文分离；不得合并、公开或发布。
