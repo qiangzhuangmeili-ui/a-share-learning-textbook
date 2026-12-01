@@ -1,7 +1,7 @@
 # 02-B｜股东能做什么：权利、义务与治理基础
 
 **版本：** v1.0.0（G7静态构建候选）  
-**状态：** 2026-12-01获负责人批准进行私有发布；仓库保持Private。合并至main后构成正式源码基线；GitHub Release页面及二进制资产上传仍待完成。  
+**状态：** 2026-12-01已完成私有发布（GitHub Release `02-B-v1.0.0`）；仓库保持Private，不公开部署。学生PR #82与流程调整PR #83已合并至main。  
 **构建日期：** 2026-11-27  
 **法规与来源核对截止：** 2026-11-26
 
@@ -9,7 +9,7 @@
 - 构建后生成 index.html（教材）、assessment.html（课后练习）、self-check.html（六张自检卡）。
 - 生成 02-B-textbook.pdf、02-B-assessment.pdf、02-B-self-check-cards.pdf、02-B-complete-study-material.pdf。
 - 完整学生包为 02-B-网页学习包.zip。
-- 本PR分支目前跟踪构建器、README、Changelog、构建清单和哈希；HTML/PDF/ZIP二进制构建产物作为本次G7交付附件提供，尚未上传为GitHub Release资产。可按下方命令在仓库内重建。
+- HTML/PDF/ZIP二进制构建产物已上传至[私有GitHub Release `02-B-v1.0.0`](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/releases/tag/02-B-v1.0.0)。ZIP资产文件名为`02-B-web-study-package.zip`（显示标签：Web study package），其SHA-256与原始中文文件名ZIP一致。可按下方命令在仓库内重建。
 
 ## 学习安排
 - 正文课程建议约60分钟。
@@ -47,4 +47,4 @@ python tools/build_02B_static.py --root . --out finished-lessons/02-B
 - 人工交付核对不表述为CI或程序测试通过。
 
 ## G7状态
-本目录为02-B v1.0.0私有发布记录。学生PR #82经负责人于2026-12-01明确批准合并；项目仓库继续保持Private。教师PR #4仍留在独立Private教师仓库，不合并进学生仓库。由于来源license字段仍为“未确定”，本次仅限私有分发；任何公开分发前须另行完成许可审计。HTML/PDF/ZIP二进制已作为本项目对话附件交付，但本次尚未上传为GitHub Release资产。
+本目录为02-B v1.0.0私有发布记录。学生PR #82经负责人于2026-12-01明确批准合并；项目仓库继续保持Private。教师PR #4仍留在独立Private教师仓库，不合并进学生仓库。由于来源license字段仍为“未确定”，本次仅限私有分发；任何公开分发前须另行完成许可审计。HTML/PDF/ZIP二进制已上传至私有GitHub Release `02-B-v1.0.0`；五项资产SHA-256均与G7构建清单一致。
