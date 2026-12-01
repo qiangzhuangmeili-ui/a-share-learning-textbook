@@ -32,7 +32,7 @@ G7本地构建日期：2026-11-27。构建产物及SHA如下：
 - 自检卡PDF：`d48ce69e4bcf5e494564325b61ff62119a7e3bbdf7993266fecd9a76d499bc02`
 - 构建清单：`finished-lessons/02-B/BUILD-MANIFEST.json`
 
-本次对话已提供上述ZIP和PDF下载附件。**这些二进制文件尚未上传为GitHub Release资产；本记录不声称已经创建GitHub Release或release tag。** 主PR合并使课程源文件和审查记录进入Private的main分支，但不等同于创建GitHub Release。
+本次对话已提供上述ZIP和PDF下载附件。**2026-12-01已完成GitHub Release `02-B-v1.0.0`及tag创建。** 五项二进制资产均已上传，GitHub返回的SHA-256与本记录和构建清单一致。Release地址：https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/releases/tag/02-B-v1.0.0 。ZIP资产在GitHub上使用ASCII文件名`02-B-web-study-package.zip`（显示标签：Web study package），文件内容哈希与原始`02-B-网页学习包.zip`一致。
 
 ## 版权与发布范围
 
@@ -53,8 +53,9 @@ G7本地构建日期：2026-11-27。构建产物及SHA如下：
 - 这些项目不配置、不运行、不重跑，也不作为G6/G7门槛。
 - 静态教材产物的人工交付核对保留；不得把人工核对描述为程序测试通过。
 
-## 未完成的发布尾项
+## Release最终状态
 
-- GitHub Release页面、tag及二进制资产上传尚未完成；当前可下载副本由本项目对话附件交付。
+- GitHub Release：`02-B-v1.0.0`，已发布；tag指向合并提交`106bc3efc57dc91a65073c82cc355673db1157c0`。
+- 五项资产全部上传，SHA-256与G7构建清单一致；Issue #84在完成核验后关闭。
 - 来源license字段仍未确定；公开发布被禁止，直至完成许可审计。
 - 真人学员试学、真实计时、评分者一致性研究、移动真机及读屏器测试尚未开展；按项目规则列为后续真实使用/平台专项，不反向阻断本次内容通过。
