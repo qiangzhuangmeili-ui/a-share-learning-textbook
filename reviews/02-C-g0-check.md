@@ -3,6 +3,8 @@
 - 课程：02-C《公司赚了钱，为什么不一定分红》
 - Issue：[ #85 ](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/85)
 - 分支：lesson/02-C
+- 主PR：[ #86 ](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/86)，Open/Draft，base=main，head=lesson/02-C。
+- G0提交head：4cdc47460ebb2fcf0ff5919bee0d811777b1476d。
 - 仓库：qiangzhuangmeili-ui/a-share-learning-textbook（Private）
 - 审查角色：00项目总编辑/G0范围自检
 - 状态：G0-proposed / owner-signoff-pending；不是G1、G2、G6或G7通过记录。
