@@ -10,7 +10,7 @@
 - `reviews/02-C-source-review.md`：独立事实核查报告。
 - `reviews/02-C-g2-check.md`：本自检记录。
 - `reviews/02-C-g2-handoff.md`：G2→G3交接。
-- `sources/sources.csv`：G2来源状态更新并新增3个来源ID。
+- `sources/sources.csv`：G2来源状态更新并新增4个来源ID。
 - `sources/02-C-g1.md`：更正证监会2025年第5号公告附件1-1修改项目序号。
 
 ## 2. 证据核查覆盖
