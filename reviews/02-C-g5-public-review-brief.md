@@ -23,10 +23,10 @@
 9. `figures/unit-02/02-C-profit-cash-dividend.svg`
 10. `assessment/unit-02/02-C.md`
 11. `cards/unit-02/02-C.json`
-12. `sources/sources.csv)
-13. `sources/claim-ledgers/02-C.csv)
-14. `curriculum/nodes-02.csv)
-15. 本目录下的 `02-C-g5-assessment-contract-summary.md)。
+12. `sources/sources.csv`
+13. `sources/claim-ledgers/02-C.csv`
+14. `curriculum/nodes-02.csv`
+15. 本目录下的 `02-C-g5-assessment-contract-summary.md`。
 
 若`curriculum/edges-02.csv`存在，也请检查K-02-C-01/02/03涉及的requires/related边；若该路径不存在，应说明实际发现的边文件路径，不得虚构。
 
