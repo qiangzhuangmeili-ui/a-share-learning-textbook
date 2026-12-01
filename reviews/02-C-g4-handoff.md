@@ -28,7 +28,7 @@
   - 创建 `reviews/02-C-g4-handoff.md`
   - 修改 `docs/WORK_QUEUE.md`
 - **本轮文件当前blob SHA：** `lessons/unit-02/02-C.md` a6f313ba3c71ed8e434bd83e51440cde2bb30479；`figures/unit-02/02-C-profit-cash-dividend.svg` 9bcfa4f1d2255e549a3e4541d9f5213ecc1fd192；`reviews/02-C-g3-acceptance.md` c0ce34b4bae85ba0439559e7af89838b5274af6。
-- **本轮编辑文件当前blob SHA：** `reviews/02-C-g4-claim-map.md` 478cbfdf7ab6b8a8008f4bcc2551ee35e1df20d4（本轮映射更新后SHA待回读补齐）；`reviews/02-C-g4-check.md` 1a594f8211d3f1d734fdac1681c06af4c6c17c11（本轮自检更新后SHA待回读补齐）；`reviews/02-C-g4-handoff.md` 本文件；`docs/WORK_QUEUE.md` db59ad490d7d70e0fd7b94158e8a53ff6d7932c1。
+- **本轮编辑文件当前blob SHA：** `reviews/02-C-g4-claim-map.md` 1bb82d398c14b034a0385f0c4c8551cedfeff906；`reviews/02-C-g4-check.md` 28bcfff4510690f0e9c42da9a310f2bb333b8136（本轮锚点/时长核对更新后SHA待回读补齐）；`reviews/02-C-g4-handoff.md` 本文件；`docs/WORK_QUEUE.md` db59ad490d7d70e0fd7b94158e8a53ff6d7932c1。
 - **工具执行结果：** 学生正文、原创SVG、G3验收记录、claim map、自检、交接和队列更新均已写入lesson/02-C分支；PR #86保持Open/Draft，未合并、未发布。
 - **已证实事实及来源编号：** G2 claim ledger共35条。学生正文主线映射CLM-02-C-001至015、022、031至033；板块差异CLM-019至030、032仅作边界提示；个案CLM-016至018仅作选学观察。
 - **未核问题/假设/阻断错误：**
