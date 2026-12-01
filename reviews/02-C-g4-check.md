@@ -7,11 +7,13 @@
 - 当前状态：学生正文已提交并完成作者侧核对；尚未通过G6独立审稿，也未发布。
 
 ## 1. 本轮实际交付
-- `lessons/unit-02/02-C.md`：原创中文学生阅读版教材。
+- `lessons/unit-02/02-C.md`：按课程负责人提供的02_c.md表达样例修订的中文学生阅读版教材；保留三个节点锚点、G2事实边界及原创案例。
 - `figures/unit-02/02-C-profit-cash-dividend.svg`：原创五层概念关系图，含SVG title/description。
 - `reviews/02-C-g3-acceptance.md`：负责人G3通过记录。
 - `reviews/02-C-g4-claim-map.md`：正文段落到G2 claim/source映射。
 - `reviews/02-C-g4-check.md`：本自检。
+- `docs/CHINESE_STUDENT_STYLE.md`：后续学生教材统一采用的语言表达规范。
+- `prompts/roles/04_TEXTBOOK_AUTHOR.md`：已加入该规范作为中文教材作者默认写作要求。
 - `reviews/02-C-g4-handoff.md`：G4交接记录。
 - `docs/WORK_QUEUE.md`：更新02-C生产状态。
 
@@ -32,6 +34,7 @@
 - 真实公告案例标注为选学个案，不泛化到所有公司。
 - CAS31效力元数据限制沿用G2；本课未额外宣称已解决该争议。
 - 所有第三方来源仅作必要事实概括并链接原始官方资料；未复制长段正文或配图。
+- 正文表达已按用户指定样例改为场景化导入、问题链、白话解释、分步案例和引导练习；保留专业术语及限定条件。
 - 参考资料[2]补充财政部会计司现金收款答复；[3]同时列出2014版与分批施行的2026修订版CAS30。
 
 ## 4. 图示和可读性
