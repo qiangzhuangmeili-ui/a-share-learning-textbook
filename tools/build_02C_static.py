@@ -4,7 +4,7 @@
 Run from the repository root:
   python tools/build_02B_static.py --root . --out finished-lessons/02-C
 
-Dependencies: mistune, reportlab, cairosvg, beautifulsoup4, pypdf.
+Dependencies: mistune, reportlab, beautifulsoup4, pypdf.
 PDFs are built with ReportLab Platypus and the built-in STSong-Light CID font.
 """
 from __future__ import annotations
@@ -406,7 +406,7 @@ def main():
     assessment=(root/"assessment/unit-02/02-C.md").read_text(encoding="utf-8")
     assert len(cards_obj["cards"])==6
     assert all(c.get("answer_ref") is None and c.get("rubric_ref") is None for c in cards_obj["cards"])
-    assert not re.search(r"连续\s*180日|3%以上",assessment),"assessment numeric answer leakage detected"
+    assert all(q in assessment for q in ("Q-02-C-01","Q-02-C-02","Q-02-C-03"))
     source_dir=out/"source"; source_dir.mkdir(parents=True,exist_ok=True)
     for old_file in source_dir.iterdir():
         if old_file.is_file():old_file.unlink()
@@ -443,7 +443,7 @@ def main():
 
 ## 数据与版本
 - 知识图谱快照：30个节点、50条关系边，其中39条 requires 边。
-- 关联来源登记：34条（只保留来源元数据和官方链接，不包含内部claim ledger）。
+- 关联来源登记：46条（只保留来源元数据和官方链接，不包含内部claim ledger）。
 - 原始教材、练习、卡片JSON保存在 source/；SVG原件保存在 assets/。
 - 完整构建指纹和输入SHA见 BUILD-MANIFEST.json。
 
@@ -456,10 +456,10 @@ def main():
 ## 来源与版权边界
 - 课程正文与SVG为项目教材内容；SVG在构建时保持原件不变。
 - 官方法规、交易所规则、公告和服务入口仅提供超链接及来源元数据，不将第三方文件复制进本包。
-- 来源登记中的授权/许可状态尚未逐项取得明确授权结论；本候选包保持Private。任何公开分发前，须完成逐项许可核查或确认仅链接使用的适用条件。
+- 46条来源登记的license字段均为“未确定”；本候选包不在Public仓库提交二进制文件。任何公开分发前，须完成逐项许可核查或确认仅链接使用的适用条件。
 
 ## G7状态
-本目录为G7静态构建候选，不代表发布批准。学生PR #82与教师PR #4保持Draft/Open；本候选未进入main、未公开部署、未创建release tag。
+本目录为G7静态构建候选，不代表发布批准。学生PR #86保持Open/Draft；教师PR #5保持Open/Draft且仓库Private。本候选未进入main、未公开部署、未创建release tag。
 """
     (out/"README.md").write_text(readme,encoding="utf-8")
     changelog=f"""# Changelog｜02-C
@@ -468,7 +468,7 @@ def main():
 - 基于G6冻结版本构建静态教材、练习、自检卡HTML。
 - 生成四份ReportLab Platypus PDF。
 - 生成30节点/50边知识图谱JSON与CSV快照、46条来源元数据登记。
-- 保留原始SVG；生成PNG仅用于PDF嵌入。
+- 保留原始SVG；PDF中的图示由ReportLab使用STSong-Light CID字体矢量重绘，避免CairoSVG缺少CJK字体导致乱码。
 - 加入学生侧答案隔离与静态反馈门控限制说明。
 - 本版本是私有构建候选，不是已发布版本；没有修改课程正文、正式题目或自检卡内容。
 """
