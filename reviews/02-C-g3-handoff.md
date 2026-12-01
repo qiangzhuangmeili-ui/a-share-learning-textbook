@@ -1,0 +1,40 @@
+# 02-C G3→G4交接记录｜2026-12-01
+
+- **对话角色/本次任务：** 03教学设计师 + 06知识图谱建模师；完成02-C G3教学蓝图与知识图谱设计。
+- **日期/课号/节点ID：** 2026-12-01；02-C；K-02-C-01、K-02-C-02、K-02-C-03。
+- **仓库/分支/关联Issue或PR：** qiangzhuangmeili-ui/a-share-learning-textbook；lesson/02-C；Issue #85；PR #86（Open/Draft；Private）。
+- **实际已读取文件及SHA：**
+  - `prompts/roles/03_INSTRUCTIONAL_DESIGNER.md`：7f9ed8ca216cb4104d589d4861dd5ee29e5bbcb0
+  - `prompts/roles/06_GRAPH_ARCHITECT.md`：39e80273a384298a4ebe66bd6d8af6739df24236
+  - `docs/CONTENT_STANDARD.md`：3a3e47be1df8dd2d8f147c67dd2981d5ee037a8f
+  - `docs/GRAPH_SPEC.md`：c17d171a8267b0cb8a7a95bba0859608d102dfad
+  - `docs/SOURCE_POLICY.md`：4fed7b2841fe9034f953b455667c0907a05509ea
+  - `blueprints/02-C-g0.md`：dedaf6645a4fd095d03c5d66183cf3843649fc16
+  - `reviews/02-C-g2-handoff.md`：7d2a9623a0c28523b46eaaee3827046b03dd039f
+  - `lessons/unit-02/02-B.md`：f40ee9fad00179e2c0ab3461992c04e4123737e9
+  - `curriculum/nodes-02.csv`：c33c28b29556776e96a249b66bb3bae3269ec514
+  - `curriculum/edges-02.csv`：33daebee6b59c32072fba27f724547b72e92a971
+  - `docs/WORK_QUEUE.md`：ecf38ab0f08c18d635a5f7f712a790be0491c014
+  - `sources/claim-ledgers/02-C.csv`：aa62e17ea4953b969264031825c368a812336959
+  - `reviews/02-C-source-review.md`：59e00a876cfe7260464d88dc6902bae874555cf5
+  - `sources/sources.csv`：74cb6aed82a9eb4916028997e49c153f4b725c43
+- **本次实际创建/修改文件：**
+  - 创建 `blueprints/02-C-g3.md`
+  - 创建 `reviews/02-C-g3-graph.md`
+  - 创建 `reviews/02-C-g3-check.md`
+  - 创建 `reviews/02-C-g3-handoff.md`
+  - 修改 `curriculum/nodes-02.csv`：只补充三个02-C节点的G2来源ID
+  - 修改 `curriculum/edges-02.csv`：新增5条关系边
+  - 修改 `docs/WORK_QUEUE.md`：G3交付完成、待负责人验收
+- **本轮创建文件的当前blob SHA：** `blueprints/02-C-g3.md` 7fd42aa783ea946d3175108f444645e3e0c7b217；`reviews/02-C-g3-graph.md` a3da43395c385044fc25ee038fc8a1edfbe65566；`reviews/02-C-g3-check.md` a9d49a88dac134ba1b370925cb8e4739bbe53691。
+- **本轮修改文件的当前blob SHA：** `curriculum/nodes-02.csv` 3ae9e4d416169bf9bc19f0369f70d6cafd2494a2；`curriculum/edges-02.csv` c6b724675f6fbefbc992e064948c2d57ebb41164；`docs/WORK_QUEUE.md` 8b17ab27f879ebcc028ddc60283391c35b38c488。
+- **工具执行结果：** 上述文件均已写入lesson/02-C分支并回读复核；PR #86仍Open/Draft，未合并、未发布。
+- **已证实事实及来源编号：** G2 claim ledger共35条；G3主线主要映射CLM-02-C-001至015、022、031；个案CLM-016至018作为选学；板块差异CLM-019至030、032只作编辑边界提示。
+- **未核问题/假设/阻断错误：**
+  - “禾川食品”所有数据均为假设，不是现实公司事实。
+  - CAS31状态冲突和上交所DOCX/北交所页面访问限制沿用G2限定。
+  - 若G4纳入具体板块规则，发布前须复核当时现行版本。
+  - G3未创建学生正文、正式题目、答案或rubric。
+- **校验命令及结果：** 不运行CI/程序测试。提交后人工核对CSV列数、nodes-01/02合计30个节点唯一、edges-02共15条且端点完整、requires 9条无环、source_id均存在、60分钟预算；锚点解析留待G4学生正文创建后验证。
+- **任务门禁：** G3设计交付完成，待负责人验收；未宣称G3已获最终签收。
+- **下一角色、必读输入、仅允许完成的工作：** 04中文教材作者；必读本G3蓝图、G0范围、G2 claim ledger、G2来源审查、G3图谱审查、CONTENT_STANDARD和SOURCE_POLICY。仅创建`lessons/unit-02/02-C.md`及所需原创图示/纯文字替代说明；保持三个稳定锚点与三个题号；逐段按claim_id/source_id映射。不得创建G5答案/rubric，不得修改稳定node_id，不得合并PR或发布。

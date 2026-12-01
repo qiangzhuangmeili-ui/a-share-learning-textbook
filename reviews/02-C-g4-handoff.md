@@ -1,0 +1,45 @@
+# 02-C G4→G5交接记录｜2026-12-01
+
+- **对话角色/本次任务：** 04中文教材作者；依据已验收G3蓝图与G2 claim ledger完成02-C学生正文。
+- **日期/课号/节点ID：** 2026-12-01；02-C；K-02-C-01、K-02-C-02、K-02-C-03。
+- **仓库/分支/关联Issue或PR：** qiangzhuangmeili-ui/a-share-learning-textbook；lesson/02-C；Issue #85；PR #86（Open/Draft；Private）。
+- **实际已读取文件及SHA：**
+  - `README.md`：c969ea013f53b5b8740a4d89c6a678c09211c7c4
+  - `PROJECT_PLAN.md`：f8b8a5b35bcd1a0f2ebe3d675ad3f0345c713a97
+  - `prompts/roles/04_TEXTBOOK_AUTHOR.md`：d520211695a66314f4b95b3ca4d741d9807c01b1
+  - `templates/HANDOFF.md`：caaea651fb131f9c02a5214b39abdaa017573b88
+  - `docs/CONTENT_STANDARD.md`：3a3e47be1df8dd2d8f147c67dd2981d5ee037a8f
+  - `docs/SOURCE_POLICY.md`：4fed7b2841fe9034f953b455667c0907a05509ea
+  - `blueprints/02-C-g0.md`：dedaf6645a4fd095d03c5d66183cf3843649fc16
+  - `blueprints/02-C-g3.md`：7fd42aa783ea946d3175108f444645e3e0c7b217
+  - `reviews/02-C-g2-handoff.md`：7d2a9623a0c28523b46eaaee3827046b03dd039f
+  - `reviews/02-C-g3-acceptance.md`：c0ce34b4bae85ba0439559e7af89838b5274af6
+  - `reviews/02-C-source-review.md`：59e00a876cfe7260464d88dc6902bae874555cf5
+  - `sources/claim-ledgers/02-C.csv`：aa62e17ea4953b969264031825c368a812336959
+  - `sources/sources.csv`：74cb6aed82a9eb4916028997e49c153f4b725c43
+  - `curriculum/nodes-02.csv`：3ae9e4d416169bf9bc19f0369f70d6cafd2494a2
+  - `lessons/unit-02/02-B.md`：f40ee9fad00179e2c0ab3461992c04e4123737e9
+- **本次实际创建/修改文件：**
+  - 创建 `lessons/unit-02/02-C.md`
+  - 创建 `figures/unit-02/02-C-profit-cash-dividend.svg`
+  - 创建 `reviews/02-C-g3-acceptance.md`
+  - 创建 `reviews/02-C-g4-claim-map.md`
+  - 创建 `reviews/02-C-g4-check.md`
+  - 创建 `docs/CHINESE_STUDENT_STYLE.md`（后续学生教材表达规范）
+  - 修改 `prompts/roles/04_TEXTBOOK_AUTHOR.md`（默认引用上述表达规范）
+  - 创建 `reviews/02-C-g4-handoff.md`
+  - 修改 `docs/WORK_QUEUE.md`
+- **本轮文件当前blob SHA：** `lessons/unit-02/02-C.md` c86c1c51079d3e62f9ab0b68b07cfef81252abb8；`figures/unit-02/02-C-profit-cash-dividend.svg` 9bcfa4f1d2255e549a3e4541d9f5213ecc1fd192；`reviews/02-C-g3-acceptance.md` c0ce34b4bae85ba0439559e7af89838b5274af6。
+- **本轮编辑文件当前blob SHA：** `reviews/02-C-g4-claim-map.md` 7269f858ca7b837b893cc2f91d51aabdefb85bf9；`reviews/02-C-g4-check.md` 6fb9f72a6f5509671a54d488d831a43e4e7bd48f；`docs/CHINESE_STUDENT_STYLE.md` 5d2fbd937c940f3c4c471af37fe7bc49459550ca；`prompts/roles/04_TEXTBOOK_AUTHOR.md` b9d1234e72429b7e4f32bf7f31f5f9f94c629041；`reviews/02-C-g4-handoff.md` 本文件；`docs/WORK_QUEUE.md` db59ad490d7d70e0fd7b94158e8a53ff6d7932c1。
+- **工具执行结果：** 学生正文、原创SVG、G3验收记录、claim map、自检、交接和队列更新均已写入lesson/02-C分支；PR #86保持Open/Draft，未合并、未发布。
+- **已证实事实及来源编号：** G2 claim ledger共35条。学生正文主线映射CLM-02-C-001至015、022、031至033；板块差异CLM-019至030、032仅作边界提示；个案CLM-016至018仅作选学观察。
+- **未核问题/假设/阻断错误：**
+  - 禾川食品全部经营、现金和利润分配数据均为假设。
+  - 现金流演算是简化教学示例，不是完整现金流量表编制公式。
+  - CAS31效力元数据冲突沿用G2 qualified-status；未作新的效力判断。
+  - 上交所2026年DOCX附件和北交所规则页访问限制沿用G2报告；学生正文未依赖未核具体阈值。
+  - 真实学员试读、实际计时、手机/读屏器专项测试尚未开展。
+- **校验命令及结果：** 不运行CI/程序测试。作者侧人工核对三个稳定锚点、三个正式题号、60分钟预算、claim/source映射、案例算术、SVG title/desc与文字替代、无现金余额到可分配利润直接箭头；提交后回读确认。
+- **语言表达变更：** 负责人提供的`02_c.md`作为表达样例；学生正文已按其场景化导入、问题链、口语化解释、分步案例和引导练习方式修订。原有专业术语、G2事实限定、节点锚点及引用体系保留。已新增`docs/CHINESE_STUDENT_STYLE.md`并更新04作者角色提示，供后续课程沿用。
+- **任务门禁：** G4学生教材正文已提交，待课程负责人验收及G6独立审稿；不代表G6通过或G7发布。
+- **下一角色、必读输入、仅允许完成的工作：** 05练习与自检卡设计员；必读本G3蓝图、G4学生正文、G2 claim ledger、G2来源审查、G4 claim map、CONTENT_STANDARD及项目测评规范。仅创建三个节点对应的学生练习/自检卡和正式题目；不在学生版泄漏答案，教师答案与rubric继续留在独立Private教师仓库；不得修改G3冻结的节点ID/题号，不得合并PR或发布。
