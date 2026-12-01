@@ -28,13 +28,13 @@
 
 ## 3. 图谱与数据核对（以实际更新后的CSV复核结果为准）
 - 保留02-C三个节点的稳定ID、node_kind、assessment_id、estimate_minutes和lesson_anchor。
-- 每个02-C节点均有G2 source_id映射。
+- 每个02-C节点均有G2 source_id映射，且所有source_id均存在于67条记录的sources/sources.csv。
 - 新增5条边：2条requires、3条related_to。
 - 新边均为planned；不改变既有边状态。
-- 所有边端点必须存在、不得自指；requires子图必须无环。
+- 合并nodes-01.csv与nodes-02.csv后共30个唯一节点；edges-02.csv共15条边，所有端点均存在、无自指边；requires共9条且子图无环。
 - 所有source_id必须在sources/sources.csv存在。
 - 课程锚点指向的02-C学生正文尚未创建，留待G4后验证。
-- 正式题号已在节点数据中保留，但G5题目/答案尚未创建。
+- 正式题号已在节点数据中保留，三个02-C节点均分别映射Q-02-C-01/02/03；G5题目/答案尚未创建。
 
 ## 4. 阶段边界
 - 未创建学生正文、正式题目、答案或rubric。
