@@ -13,6 +13,7 @@
   - `blueprints/02-C-g0.md`：dedaf6645a4fd095d03c5d66183cf3843649fc16
   - `blueprints/02-C-g3.md`：7fd42aa783ea946d3175108f444645e3e0c7b217
   - `reviews/02-C-g2-handoff.md`：7d2a9623a0c28523b46eaaee3827046b03dd039f
+  - `reviews/02-C-g3-acceptance.md`：c0ce34b4bae85ba0439559e7af89838b5274af6
   - `reviews/02-C-source-review.md`：59e00a876cfe7260464d88dc6902bae874555cf5
   - `sources/claim-ledgers/02-C.csv`：aa62e17ea4953b969264031825c368a812336959
   - `sources/sources.csv`：74cb6aed82a9eb4916028997e49c153f4b725c43
@@ -26,8 +27,10 @@
   - 创建 `reviews/02-C-g4-check.md`
   - 创建 `reviews/02-C-g4-handoff.md`
   - 修改 `docs/WORK_QUEUE.md`
-- **工具执行结果：** 文件写入后回读复核；精确blob SHA在本交接记录最终提交版本中补齐。PR #86保持Open/Draft，未合并、未发布。
-- **已证实事实及来源编号：** G2 claim ledger共35条。学生正文主线映射CLM-02-C-001至015、022、031、033；板块差异CLM-019至030、032仅作边界提示；个案CLM-016至018仅作选学观察。
+- **本轮文件当前blob SHA：** `lessons/unit-02/02-C.md` a6f313ba3c71ed8e434bd83e51440cde2bb30479；`figures/unit-02/02-C-profit-cash-dividend.svg` 9bcfa4f1d2255e549a3e4541d9f5213ecc1fd192；`reviews/02-C-g3-acceptance.md` c0ce34b4bae85ba0439559e7af89838b5274af6。
+- **本轮编辑文件当前blob SHA：** `reviews/02-C-g4-claim-map.md` 478cbfdf7ab6b8a8008f4bcc2551ee35e1df20d4（本轮映射更新后SHA待回读补齐）；`reviews/02-C-g4-check.md` 1a594f8211d3f1d734fdac1681c06af4c6c17c11（本轮自检更新后SHA待回读补齐）；`reviews/02-C-g4-handoff.md` 本文件；`docs/WORK_QUEUE.md` db59ad490d7d70e0fd7b94158e8a53ff6d7932c1。
+- **工具执行结果：** 学生正文、原创SVG、G3验收记录、claim map、自检、交接和队列更新均已写入lesson/02-C分支；PR #86保持Open/Draft，未合并、未发布。
+- **已证实事实及来源编号：** G2 claim ledger共35条。学生正文主线映射CLM-02-C-001至015、022、031至033；板块差异CLM-019至030、032仅作边界提示；个案CLM-016至018仅作选学观察。
 - **未核问题/假设/阻断错误：**
   - 禾川食品全部经营、现金和利润分配数据均为假设。
   - 现金流演算是简化教学示例，不是完整现金流量表编制公式。
