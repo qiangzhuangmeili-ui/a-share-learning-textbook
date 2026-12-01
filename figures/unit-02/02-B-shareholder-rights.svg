@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">股东权利的三个方面及行使边界</title>
+  <desc id="desc">股东依法享有参与公司治理、获取信息与监督、依法取得经济利益三类常见权利。行使时需要核对法律、公司章程、股权登记日和会议通知，以及股份类别和持股条件。</desc>
+  <defs>
+    <style>
+      .title{font:700 34px "Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#1f2937}
+      .subtitle{font:20px "Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#475569}
+      .head{font:700 25px "Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#0f172a}
+      .body{font:20px "Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#334155}
+      .small{font:18px "Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#475569}
+      .box{fill:#ffffff;stroke:#94a3b8;stroke-width:2}
+      .pill{fill:#f1f5f9;stroke:#cbd5e1;stroke-width:1.5}
+      .line{stroke:#64748b;stroke-width:3;fill:none}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1200" height="760" fill="#ffffff"/>
+  <text x="600" y="62" text-anchor="middle" class="title">股东权利：三个方面，四类核对事项</text>
+  <text x="600" y="100" text-anchor="middle" class="subtitle">权利有对象、有渠道，也有法律和程序边界</text>
+
+  <rect x="390" y="130" width="420" height="76" rx="16" class="pill"/>
+  <text x="600" y="177" text-anchor="middle" class="head">股东依法享有的权利</text>
+  <path d="M600 206 V238 M205 238 H995 M205 238 V270 M600 238 V270 M995 238 V270" class="line"/>
+
+  <rect x="55" y="270" width="300" height="230" rx="18" class="box"/>
+  <text x="205" y="318" text-anchor="middle" class="head">参与公司治理</text>
+  <text x="205" y="366" text-anchor="middle" class="body">依法参加股东会</text>
+  <text x="205" y="404" text-anchor="middle" class="body">对议案行使表决权</text>
+  <text x="205" y="442" text-anchor="middle" class="body">参与相关人员选举</text>
+  <text x="205" y="478" text-anchor="middle" class="small">不等于直接经营公司</text>
+
+  <rect x="450" y="270" width="300" height="230" rx="18" class="box"/>
+  <text x="600" y="318" text-anchor="middle" class="head">获取信息与监督</text>
+  <text x="600" y="366" text-anchor="middle" class="body">查阅法定范围内资料</text>
+  <text x="600" y="404" text-anchor="middle" class="body">提出建议或质询</text>
+  <text x="600" y="442" text-anchor="middle" class="body">了解依法披露的信息</text>
+  <text x="600" y="478" text-anchor="middle" class="small">不等于无限制查阅</text>
+
+  <rect x="845" y="270" width="300" height="230" rx="18" class="box"/>
+  <text x="995" y="318" text-anchor="middle" class="head">依法取得经济利益</text>
+  <text x="995" y="366" text-anchor="middle" class="body">依法享有资产收益权</text>
+  <text x="995" y="404" text-anchor="middle" class="body">按法定条件和程序实现</text>
+  <text x="995" y="442" text-anchor="middle" class="body">结合公司具体情况判断</text>
+  <text x="995" y="478" text-anchor="middle" class="small">不等于固定分红保证</text>
+
+  <path d="M600 500 V535" class="line"/>
+  <rect x="55" y="535" width="1090" height="165" rx="18" class="pill"/>
+  <text x="600" y="578" text-anchor="middle" class="head">行使具体权利前，依次核对</text>
+  <rect x="85" y="610" width="235" height="60" rx="12" class="box"/>
+  <rect x="350" y="610" width="235" height="60" rx="12" class="box"/>
+  <rect x="615" y="610" width="235" height="60" rx="12" class="box"/>
+  <rect x="880" y="610" width="235" height="60" rx="12" class="box"/>
+  <text x="202" y="648" text-anchor="middle" class="body">适用法律与监管规则</text>
+  <text x="467" y="648" text-anchor="middle" class="body">公司章程</text>
+  <text x="732" y="648" text-anchor="middle" class="body">登记日与会议通知</text>
+  <text x="997" y="648" text-anchor="middle" class="body">股份类别与持股条件</text>
+  <text x="600" y="738" text-anchor="middle" class="small">股东身份赋予依法行使权利的资格，不赋予对公司财产和日常经营的直接支配权。</text>
+</svg>

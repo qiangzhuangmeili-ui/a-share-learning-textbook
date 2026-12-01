@@ -1,0 +1,97 @@
+{
+  "lesson_id": "02-B",
+  "version": "1.0.0",
+  "build_date": "2026-11-27",
+  "status": "private-g7-build-candidate-not-released",
+  "source_cutoff": "2026-11-26",
+  "g6": {
+    "status": "G6-content-pass",
+    "score": 98,
+    "critical": 0,
+    "major": 0,
+    "minor": 2,
+    "review_blob_sha": "75ccd211f1df5a1fe892b85684cb6b72cc942112"
+  },
+  "source_git_blob_shas": {
+    "lessons/unit-02/02-B.md": "f40ee9fad00179e2c0ab3461992c04e4123737e9",
+    "assessment/unit-02/02-B.md": "eb4f68d1e9525353fa3db271c19fb898a2cbb307",
+    "cards/unit-02/02-B.json": "2a3aa96d63b18b9633864eeae3e4041d3cf80a02",
+    "figures/unit-02/02-B-shareholder-rights.svg": "2267546d4a349f3322cee77e21db6eea0edda160",
+    "curriculum/nodes-02.csv": "a5fdcded0d6c53351befdc376b4cb8eacc9ec83f",
+    "curriculum/edges-02.csv": "33daebee6b59c32072fba27f724547b72e92a971",
+    "reviews/02-B-g5-item-map.csv": "a4b6c733fb4f392c60c60aff918c4cf7fc8b513f",
+    "reviews/02-B-g6-targeted-rereview-20261127.md": "75ccd211f1df5a1fe892b85684cb6b72cc942112",
+    "curriculum/nodes-01.csv": "ef484b9e63c20ba872b70686226ec64d7a78cdb2",
+    "curriculum/edges-01.csv": "6fdaab5bf4bffa77b0e42ed8049464a8a75f5832",
+    "sources/sources.csv": "00289a00dacffcfa0e041b011dc9657e986e0f6e"
+  },
+  "graph": {
+    "nodes": 27,
+    "edges": 45,
+    "requires_edges": 37,
+    "source_records": 34
+  },
+  "html": {
+    "local_links": "pass",
+    "lesson_anchors": 3,
+    "assessment_anchors": 3,
+    "cards": 6,
+    "image_alt": "pass"
+  },
+  "pdf": {
+    "02-B-assessment.pdf": {
+      "pages": 3,
+      "text_pages": 3,
+      "bytes": 10483
+    },
+    "02-B-complete-study-material.pdf": {
+      "pages": 14,
+      "text_pages": 14,
+      "bytes": 175305
+    },
+    "02-B-self-check-cards.pdf": {
+      "pages": 2,
+      "text_pages": 2,
+      "bytes": 8093
+    },
+    "02-B-textbook.pdf": {
+      "pages": 9,
+      "text_pages": 9,
+      "bytes": 160872
+    }
+  },
+  "student_answer_isolation": {
+    "cards": 6,
+    "answer_ref_null": true,
+    "rubric_ref_null": true,
+    "teacher_answer_files": 0
+  },
+  "hashes_sha256": {
+    "02-B-assessment.pdf": "666218215a9510b1e98dbe63603c455e9232ffbe133e1d10269bc2bd1f0211fa",
+    "02-B-complete-study-material.pdf": "946e1e01799f542d0d85ff55ed99c2b69641e765b06e87845c16efe4f1373594",
+    "02-B-self-check-cards.pdf": "d48ce69e4bcf5e494564325b61ff62119a7e3bbdf7993266fecd9a76d499bc02",
+    "02-B-textbook.pdf": "b4f24de41af3e6c1518d13d4bcef90ff4c400aec119ad45a0af8f09cbbf7dbb4",
+    "CHANGELOG.md": "6b4880570f60889a70a3ab1ac157726b95558c3bc76571c427c33b0ea4db059c",
+    "README.md": "36ebfb5ab5b0c3f499d65b4229a29c778de1ec9d65ddc7d13594153d9560d7b4",
+    "assessment.html": "0347587926bb20231251ee7c1dcbea691f5397ea56e46e8bf34d2c16529eb00e",
+    "assets/02-B-shareholder-rights.png": "836f556da89eada3aa6f77ebdafc7a00851f2e2b73609bff9deb7212bdfcfb0f",
+    "assets/02-B-shareholder-rights.svg": "912cdbf89b777fe4cf8c2f6838d8fe4b8fa7bc35397fef169a6ee06637ff9750",
+    "data/edges-01.csv": "e09987f7cfcd3afb094f377ec1c5740b459c0c8cdbf1acaa541b4dc837680295",
+    "data/edges-02.csv": "da34d47260e66d78820f3f6337cf5b245a9d724f316ddf26789def944b3d0919",
+    "data/graph.json": "ea49f495a73f5dd694fb513be5123f88c750e884106822a0b526edb2f3ca150d",
+    "data/nodes-01.csv": "93f7155e6c1264a1686bf33b9aabe7200743e63e57642fbff2353ac5cd9aed90",
+    "data/nodes-02.csv": "7d5cd9a35cd32ea827d2c14ade1a5f3498665b77cf87a3e29582ccd51772ae69",
+    "data/source-registry.csv": "11d456076618e03c04da52844d3c1a4618a09fc390a07e462786a1e31e28209b",
+    "index.html": "523bde0eba6d1c46c9f7945a9c14a29fb1fba090de03283fed7bef217421d721",
+    "self-check.html": "99272e9ab4bbb2c7dc089d2860f446f0257f0d7f280ef3c15de517672ba36de5",
+    "source/assessment-02-B.md": "9e410fd09e0a1a34a16788a6181a70a99c92d0f5e1adcf597fd9ed3e5c4b63ef",
+    "source/cards-02-B.json": "60c5c129651608910bdbd04c5189ba0feb66f468ae4e15951c17b6c829b2e19d",
+    "source/lesson-02-B.md": "13fce9ffeaf0543be08ba39fd7021089a03ebc580ecf55522e62577dd0aa5f8c",
+    "styles.css": "71ba91035f295ed391bb18088dd44af5d21231a075bef8d17cdd7c6935d8d45a"
+  },
+  "known_limits": [
+    "静态HTML不具备提交后反馈门控执行能力",
+    "sources.csv原始license字段未确定；本包只链接官方来源、不再分发第三方文件",
+    "真实学员试学、计时、读屏器和移动真机测试未在本次构建中执行"
+  ]
+}
