@@ -25,9 +25,11 @@
   - 创建 `reviews/02-C-g3-acceptance.md`
   - 创建 `reviews/02-C-g4-claim-map.md`
   - 创建 `reviews/02-C-g4-check.md`
+  - 创建 `docs/CHINESE_STUDENT_STYLE.md`（后续学生教材表达规范）
+  - 修改 `prompts/roles/04_TEXTBOOK_AUTHOR.md`（默认引用上述表达规范）
   - 创建 `reviews/02-C-g4-handoff.md`
   - 修改 `docs/WORK_QUEUE.md`
-- **本轮文件当前blob SHA：** `lessons/unit-02/02-C.md` a6f313ba3c71ed8e434bd83e51440cde2bb30479；`figures/unit-02/02-C-profit-cash-dividend.svg` 9bcfa4f1d2255e549a3e4541d9f5213ecc1fd192；`reviews/02-C-g3-acceptance.md` c0ce34b4bae85ba0439559e7af89838b5274af6。
+- **本轮文件当前blob SHA：** `lessons/unit-02/02-C.md` c86c1c51079d3e62f9ab0b68b07cfef81252abb8；`figures/unit-02/02-C-profit-cash-dividend.svg` 9bcfa4f1d2255e549a3e4541d9f5213ecc1fd192；`reviews/02-C-g3-acceptance.md` c0ce34b4bae85ba0439559e7af89838b5274af6。
 - **本轮编辑文件当前blob SHA：** `reviews/02-C-g4-claim-map.md` 1bb82d398c14b034a0385f0c4c8551cedfeff906；`reviews/02-C-g4-check.md` ef8cb411830e045339e2f31b91e23cf336afeabd；`reviews/02-C-g4-handoff.md` 本文件；`docs/WORK_QUEUE.md` db59ad490d7d70e0fd7b94158e8a53ff6d7932c1。
 - **工具执行结果：** 学生正文、原创SVG、G3验收记录、claim map、自检、交接和队列更新均已写入lesson/02-C分支；PR #86保持Open/Draft，未合并、未发布。
 - **已证实事实及来源编号：** G2 claim ledger共35条。学生正文主线映射CLM-02-C-001至015、022、031至033；板块差异CLM-019至030、032仅作边界提示；个案CLM-016至018仅作选学观察。
@@ -38,5 +40,6 @@
   - 上交所2026年DOCX附件和北交所规则页访问限制沿用G2报告；学生正文未依赖未核具体阈值。
   - 真实学员试读、实际计时、手机/读屏器专项测试尚未开展。
 - **校验命令及结果：** 不运行CI/程序测试。作者侧人工核对三个稳定锚点、三个正式题号、60分钟预算、claim/source映射、案例算术、SVG title/desc与文字替代、无现金余额到可分配利润直接箭头；提交后回读确认。
+- **语言表达变更：** 负责人提供的`02_c.md`作为表达样例；学生正文已按其场景化导入、问题链、口语化解释、分步案例和引导练习方式修订。原有专业术语、G2事实限定、节点锚点及引用体系保留。已新增`docs/CHINESE_STUDENT_STYLE.md`并更新04作者角色提示，供后续课程沿用。
 - **任务门禁：** G4学生教材正文已提交，待课程负责人验收及G6独立审稿；不代表G6通过或G7发布。
 - **下一角色、必读输入、仅允许完成的工作：** 05练习与自检卡设计员；必读本G3蓝图、G4学生正文、G2 claim ledger、G2来源审查、G4 claim map、CONTENT_STANDARD及项目测评规范。仅创建三个节点对应的学生练习/自检卡和正式题目；不在学生版泄漏答案，教师答案与rubric继续留在独立Private教师仓库；不得修改G3冻结的节点ID/题号，不得合并PR或发布。
