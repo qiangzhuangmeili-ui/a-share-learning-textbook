@@ -16,7 +16,7 @@
   - `curriculum/edges-02.csv`：33daebee6b59c32072fba27f724547b72e92a971
   - `docs/WORK_QUEUE.md`：ecf38ab0f08c18d635a5f7f712a790be0491c014
   - `sources/claim-ledgers/02-C.csv`：aa62e17ea4953b969264031825c368a812336959
-  - `reviews/02-C-source-review.md`：a044593466a0702d88b502a7e1a5070c8dffa42b
+  - `reviews/02-C-source-review.md`：59e00a876cfe7260464d88dc6902bae874555cf5
   - `sources/sources.csv`：74cb6aed82a9eb4916028997e49c153f4b725c43
 - **本次实际创建/修改文件：**
   - 创建 `blueprints/02-C-g3.md`
@@ -26,7 +26,7 @@
   - 修改 `curriculum/nodes-02.csv`：只补充三个02-C节点的G2来源ID
   - 修改 `curriculum/edges-02.csv`：新增5条关系边
   - 修改 `docs/WORK_QUEUE.md`：G3交付完成、待负责人验收
-- **本轮创建文件的当前blob SHA：** `blueprints/02-C-g3.md` f29f839eb92f9d3f4f70f2120f4fa3d6607c1ccf；`reviews/02-C-g3-graph.md` 529446300b6bcccbdc3841fe7028da216638a82d；`reviews/02-C-g3-check.md` 4bbc8f54300ae5d141499f215912f35f1c98d3c5；`reviews/02-C-g3-handoff.md` 0ec520d8b3479a22c94a0c42be4dd05c68d81f2d。
+- **本轮创建文件的当前blob SHA：** `blueprints/02-C-g3.md` 7fd42aa783ea946d3175108f444645e3e0c7b217；`reviews/02-C-g3-graph.md` a3da43395c385044fc25ee038fc8a1edfbe65566；`reviews/02-C-g3-check.md` a9d49a88dac134ba1b370925cb8e4739bbe53691。
 - **本轮修改文件的当前blob SHA：** `curriculum/nodes-02.csv` 3ae9e4d416169bf9bc19f0369f70d6cafd2494a2；`curriculum/edges-02.csv` c6b724675f6fbefbc992e064948c2d57ebb41164；`docs/WORK_QUEUE.md` 8b17ab27f879ebcc028ddc60283391c35b38c488。
 - **工具执行结果：** 上述文件均已写入lesson/02-C分支并回读复核；PR #86仍Open/Draft，未合并、未发布。
 - **已证实事实及来源编号：** G2 claim ledger共35条；G3主线主要映射CLM-02-C-001至015、022、031；个案CLM-016至018作为选学；板块差异CLM-019至030、032只作编辑边界提示。
