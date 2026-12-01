@@ -63,8 +63,8 @@
   <text x="1070" y="600" text-anchor="middle" class="small">投资支出 · 偿还债务 · 营运资金</text>
   <text x="1070" y="635" text-anchor="middle" class="small">未来现金流预测 · 融资安排</text>
   <text x="1070" y="670" text-anchor="middle" class="small">用于评估资金安排，不替代法律核对</text>
-  <path d="M1170 240 L1170 455" class="dashed"/>
-  <text x="1188" y="365" class="label">资金状况参考</text>
+  <path d="M1170 240 L1170 260 L1370 260 L1370 455 L1260 455" class="dashed"/>
+  <text x="1340" y="435" text-anchor="end" class="label">资金状况参考</text>
   <path d="M700 240 L700 430 L790 520" class="dashed"/>
   <text x="730" y="420" class="label">经营现金流预测</text>
 
@@ -79,17 +79,17 @@
   <path d="M430 906 L525 906" class="arrow"/>
   <path d="M865 906 L960 906" class="arrow"/>
 
-  <path d="M335 695 L335 770 L265 795" class="arrow"/>
-  <text x="350" y="755" class="label">可分配条件核对</text>
+  <path d="M335 695 L335 755 L265 780" class="arrow"/>
+  <text x="350" y="735" class="label">可分配条件核对</text>
   <path d="M1070 695 L1070 760 L430 760 L430 795" class="dashed"/>
   <text x="755" y="748" text-anchor="middle" class="label">资金安排影响方案讨论</text>
 
-  <path d="M1135 955 L1135 1000 L520 1000 L520 1015" class="arrow"/>
-  <path d="M1135 1000 L930 1000 L930 1015" class="arrow"/>
-  <rect x="330" y="1015" width="380" height="105" class="sub"/>
-  <rect x="740" y="1015" width="380" height="105" class="sub"/>
-  <text x="520" y="1060" text-anchor="middle" class="title">现金分红</text>
-  <text x="520" y="1093" text-anchor="middle" class="small">依法向股东分配现金</text>
-  <text x="930" y="1060" text-anchor="middle" class="title">利润留存</text>
-  <text x="930" y="1093" text-anchor="middle" class="small">未分配部分留在公司权益中</text>
+  <path d="M1135 955 L1135 995 L520 995 L520 1010" class="arrow"/>
+  <path d="M1135 995 L930 995 L930 1010" class="arrow"/>
+  <rect x="330" y="1030" width="380" height="105" class="sub"/>
+  <rect x="740" y="1030" width="380" height="105" class="sub"/>
+  <text x="520" y="1075" text-anchor="middle" class="title">现金分红</text>
+  <text x="520" y="1108" text-anchor="middle" class="small">依法向股东分配现金</text>
+  <text x="930" y="1075" text-anchor="middle" class="title">利润留存</text>
+  <text x="930" y="1108" text-anchor="middle" class="small">未分配部分留在公司权益中</text>
 </svg>
