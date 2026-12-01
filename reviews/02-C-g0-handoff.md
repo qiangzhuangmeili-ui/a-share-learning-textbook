@@ -2,7 +2,7 @@
 
 - **对话角色/本次任务：** 00项目总编辑；核实项目状态并完成02-C G0范围立项。
 - **日期/课号/节点ID：** 2026-12-01；02-C；K-02-C-01/02/03（候选）。
-- **仓库/分支/关联Issue或PR：** qiangzhuangmeili-ui/a-share-learning-textbook；lesson/02-C；Issue #85；主PR创建后补记。
+- **仓库/分支/关联Issue或PR：** qiangzhuangmeili-ui/a-share-learning-textbook；lesson/02-C；Issue #85；[PR #86](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/86)，Open/Draft，base=main，head=4cdc47460ebb2fcf0ff5919bee0d811777b1476d。
 - **本次实际读取文件及SHA：**
   - PROJECT_PLAN.md：f8b8a5b35bcd1a0f2ebe3d675ad3f0345c713a97
   - docs/PROJECT_WORKFLOW.md：3773b8eb75878b3d21ef149bb2cf6ac39c70afb5
