@@ -147,7 +147,7 @@
 - `reviews/02-C-source-review.md`：本独立事实核查报告。
 - `reviews/02-C-g2-check.md`：文件与证据核查自检。
 - `reviews/02-C-g2-handoff.md`：交接给G3教学与图谱设计。
-- `sources/sources.csv`：更新G2核查状态并新增3个官方来源ID。
+- `sources/sources.csv`：更新G2核查状态并新增4个官方来源ID。
 - G1来源卡更正附件项目序号。
 
 **G2结论：** 核心教学主张均有可回查证据；需要保留的限定项已在claim ledger逐条标注。允许进入G3，但G3不得把板块特定披露阈值写成普遍法律义务，也不得把80/40/20写成净利润派息率。
