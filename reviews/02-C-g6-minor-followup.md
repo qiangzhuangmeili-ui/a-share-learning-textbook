@@ -29,8 +29,8 @@
 | M-06 | 学生正式练习、私有rubric与回归样例 | Q3第4问明确提示法定执行期限；教师回归样例按新评分合同重新逐项核对并更新分项、题分及组合profile |
 
 私有教师侧文件SHA：
-- `rubrics/02-C.md`：`8357707e80ed03cd2735098aaeb3cea2074dcead`
-- `tests/02-C-rubric-regression.json`：`c69d41459214fb891e8f0f2e907e665dad84ca28`
+- `rubrics/02-C.md`：`9714ae88185aebe2dbde53a85b247ded0730b7a8`
+- `tests/02-C-rubric-regression.json`：`4f4cbfc35455f6e0a2fe96bd202e5e7f37100919`
 - 私有跟进记录：`reviews/02-C-g6-minor-followup.md`
 - Private PR：[#5](https://github.com/qiangzhuangmeili-ui/a-share-learning-instructor-vault/pull/5)
 
