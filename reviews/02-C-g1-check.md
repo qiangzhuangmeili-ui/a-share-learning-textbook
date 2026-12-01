@@ -14,7 +14,7 @@
 
 ## 2. G1实际文件
 - `sources/02-C-g1.md`：来源卡、来源映射、版本风险、访问限制和G2核验清单。
-- `sources/sources.csv`：新增11个唯一来源ID，并补充现有沪深规则的利润分配章节定位。
+- `sources/sources.csv`：新增13个唯一来源ID，并补充现有沪深规则的利润分配章节定位。
 - `reviews/02-C-g1-check.md`：本核查记录。
 - `reviews/02-C-g1-handoff.md`：交接给G2事实核查角色。
 - G0文件及课程管理台账同步更新了签收和阶段状态。
