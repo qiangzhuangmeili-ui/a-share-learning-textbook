@@ -30,7 +30,7 @@
 |---:|---|---|---|---|
 | 1 | 02-A 股票代表什么：从持有股票到股东身份 | Private v1.0.0已发布 | 不重开常规内容审稿 | [PR #79](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/79) |
 | 2 | 02-B 股东能做什么：权利、义务与治理基础 | Private v1.0.0已发布 | 不重开常规内容审稿；教师Vault复审属于A队列 | [Issue #81](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/81) |
-| 3 | **02-C 公司赚了钱，为什么不一定分红** | **G0已批准；G1来源收集通过；G2事实核查通过（附范围限制）；G3教学蓝图与图谱设计已提交，待负责人验收；PR #86 Open/Draft** | 负责人验收G3后，启动04中文教材作者撰写学生版正文；沿用三个稳定节点/正式题号与G2 claim ledger，不创建G5答案/rubric | [Issue #85](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/85) · [PR #86](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/86) |
+| 3 | **02-C 公司赚了钱，为什么不一定分红** | **G0已批准；G1来源收集通过；G2事实核查通过（附范围限制）；G3于2026-12-01获负责人验收通过；G4学生正文与原创图示已提交，待负责人验收/G6独立审稿；PR #86 Open/Draft** | 负责人验收G4后进入05练习与自检卡设计；保持三个稳定节点/正式题号，教师答案与rubric继续隔离 | [Issue #85](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/85) · [PR #86](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/86) |
 | 4 | 02-D 股价变化与价格收益 | 尚未立项 | 02-C完成后按课程地图立项 | 待创建 |
 | 5 | 02-E 含分红的总回报 | 尚未立项 | 02-D完成后按课程地图立项 | 待创建 |
 | 6 | 02-F 增发、稀释与拆股 | 尚未立项 | 02-E完成后按课程地图立项 | 待创建 |
