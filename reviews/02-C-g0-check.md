@@ -7,7 +7,7 @@
 - G0提交head：4cdc47460ebb2fcf0ff5919bee0d811777b1476d。
 - 仓库：qiangzhuangmeili-ui/a-share-learning-textbook（Private）
 - 审查角色：00项目总编辑/G0范围自检
-- 状态：G0-proposed / owner-signoff-pending；不是G1、G2、G6或G7通过记录。
+- 状态：G0-approved / owner-signed-2026-12-01；不是G2、G6或G7通过记录。
 
 ## 1. 实际读取的基线与版本
 
@@ -89,3 +89,7 @@ PR #71已签收架构版本的02-C行规定：
 - 未合并PR、未改变Private可见性、未发布教材。
 
 本记录是00总编辑的G0范围自检，不是独立审稿、法律意见或课程负责人签收。
+
+## 7. 负责人签收补记
+
+2026-12-01，课程负责人明确批准G0范围。三个节点ID、三个正式题号、60分钟预算和课程边界冻结。G1来源研究已完成，G1结果与排除项见sources/02-C-g1.md及reviews/02-C-g1-check.md。
