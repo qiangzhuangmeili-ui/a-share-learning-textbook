@@ -342,10 +342,10 @@ def build_html(root,out,cards_obj):
     lhtml=md_html(lesson); ahtml=md_html(assessment)
     lhtml=re.sub(r'<a href="(https?://[^"]+)"',r'<a href="\1" target="_blank" rel="noopener noreferrer"',lhtml)
     ahtml=re.sub(r'<a href="(https?://[^"]+)"',r'<a href="\1" target="_blank" rel="noopener noreferrer"',ahtml)
-    nav='<header class="site-header"><div class="header-inner"><a class="brand" href="index.html">02-C｜公司盈利与现金分红</a><nav><a href="index.html">教材</a><a href="assessment.html">课后练习</a><a href="self-check.html">六张自检卡</a></nav></div></header>'
+    nav='<header class="site-header"><div class="header-inner"><a class="brand" href="index.html">02-C｜公司盈利与现金分红</a><nav><a href="index.html">教材</a><a href="assessment.html">正式练习</a><a href="self-check.html">六张自检卡</a></nav></div></header>'
     footer=f'<footer>02-C 私有学生版构建候选 v{VERSION}｜法规核对截至 {SOURCE_CUTOFF}｜非公开发布版本</footer>'
     def page(title,body):
-        return f"""<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="description" content="A股学习课程02-C：股东权利、义务与公司治理基础"><title>{html.escape(title)}</title><link rel="stylesheet" href="styles.css"></head><body>{nav}<main><p class="kicker">A股学习课程｜02-C｜版本 v{VERSION}</p>{body}</main>{footer}</body></html>"""
+        return f"""<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="description" content="A股学习课程02-C：公司盈利、现金流、可分配利润与现金分红"><title>{html.escape(title)}</title><link rel="stylesheet" href="styles.css"></head><body>{nav}<main><p class="kicker">A股学习课程｜02-C｜版本 v{VERSION}</p>{body}</main>{footer}</body></html>"""
     (out/"index.html").write_text(page("02-C 公司赚了钱，为什么不一定分红",lhtml),encoding="utf-8")
     (out/"assessment.html").write_text(page("02-C 正式练习",ahtml),encoding="utf-8")
     cards_html=[]
