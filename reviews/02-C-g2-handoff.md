@@ -5,6 +5,7 @@
 - **仓库/分支/Issue/PR：** qiangzhuangmeili-ui/a-share-learning-textbook；lesson/02-C；Issue #85；PR #86（Open/Draft；仓库Private）。
 - **G2交付文件：** `sources/claim-ledgers/02-C.csv`；`reviews/02-C-source-review.md`；`reviews/02-C-g2-check.md`；本交接记录。
 - **核查结论：** G2-pass-with-scope-restrictions；35条claim均有source_id和原文定位；核心节点无阻断性缺证据。
+- **G2新增来源ID：** SRC-SSE-13、SRC-SSE-14、SRC-SSE-15、SRC-CSRC-15。
 - **重要纠错：**
   1. 证监会2025年第5号公告修改《现金分红指引》的项目为附件1-1第59项，不是第58项。
   2. 80/40/20比例分母为现金股利+股票股利，不是净利润。
