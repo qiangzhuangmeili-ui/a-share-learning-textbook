@@ -14,5 +14,12 @@
 - 官方来源仅以链接和元数据形式列示；未将第三方法规PDF或网页全文复制进学生包。
 - sources.csv中的license字段仍未逐项确定，因此本次范围仅限Private分发；公开分发仍待许可审计。
 - 教师答案与评分合同继续留在独立Private教师仓库。
-- 本地HTML/PDF/ZIP作为对话附件交付；GitHub Release资产上传仍待完成。
+- HTML/PDF/ZIP五项资产已上传至私有GitHub Release `02-B-v1.0.0`，GitHub返回的SHA-256与G7构建清单完全一致。
 - 不配置、不运行GitHub Actions/CI或单元、集成及自动化程序测试。
+
+
+## 2026-12-01 — v1.0.0 私有GitHub Release发布完成
+- Release/tag：[`02-B-v1.0.0`](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/releases/tag/02-B-v1.0.0)。
+- 五项学生版资产已上传并核验；ZIP在GitHub上使用ASCII文件名`02-B-web-study-package.zip`，显示标签为`Web study package`。
+- 仓库保持Private；本次仅限私有分发，不公开仓库或公网部署。
+- Issue #84在资产核验与Release发布完成后关闭。
