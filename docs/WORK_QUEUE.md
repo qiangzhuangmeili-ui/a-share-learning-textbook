@@ -30,7 +30,7 @@
 |---:|---|---|---|---|
 | 1 | 02-A 股票代表什么：从持有股票到股东身份 | Private v1.0.0已发布 | 不重开常规内容审稿 | [PR #79](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/79) |
 | 2 | 02-B 股东能做什么：权利、义务与治理基础 | Private v1.0.0已发布 | 不重开常规内容审稿；教师Vault复审属于A队列 | [Issue #81](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/81) |
-| 3 | **02-C 公司赚了钱，为什么不一定分红** | **G0—G5已完成；G6独立AI审稿92/100、Critical=0、Major=0、Minor=7，已取得G6-content-pass；M-01—M-07已按定向diff修订并记录；PR #86 Open/Draft；editor-approved待负责人确认；G7未开始** | 负责人审阅G6报告及Minor跟进记录，明确是否批准editor-approved；批准后进入G7静态构建与人工交付核对；教师答案与rubric继续隔离 | [Issue #85](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/85) · [PR #86](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/86) · [G6 Minor跟进](reviews/02-C-g6-minor-followup.md) |
+| 3 | **02-C 公司赚了钱，为什么不一定分红** | **G0—G5已完成；G6独立AI审稿92/100、Critical=0、Major=0、Minor=7，已取得G6-content-pass；M-01—M-07已按定向diff修订；负责人于2026-12-01批准editor-approved；G7静态构建与人工交付验收进行中；PR #86 Open/Draft** | 完成G7本地HTML/PDF/图谱快照构建及人工交付核对；许可状态未明确前不公开发行；教师答案与rubric继续隔离 | [Issue #85](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/85) · [PR #86](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/86) · [G6 Minor跟进](reviews/02-C-g6-minor-followup.md) |
 | 4 | 02-D 股价变化与价格收益 | 尚未立项 | 02-C完成后按课程地图立项 | 待创建 |
 | 5 | 02-E 含分红的总回报 | 尚未立项 | 02-D完成后按课程地图立项 | 待创建 |
 | 6 | 02-F 增发、稀释与拆股 | 尚未立项 | 02-E完成后按课程地图立项 | 待创建 |
