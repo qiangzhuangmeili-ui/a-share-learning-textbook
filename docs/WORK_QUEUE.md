@@ -30,7 +30,7 @@
 |---:|---|---|---|---|
 | 1 | 02-A 股票代表什么：从持有股票到股东身份 | Private v1.0.0已发布 | 不重开常规内容审稿 | [PR #79](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/79) |
 | 2 | 02-B 股东能做什么：权利、义务与治理基础 | Private v1.0.0已发布 | 不重开常规内容审稿；教师Vault复审属于A队列 | [Issue #81](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/81) |
-| 3 | **02-C 公司赚了钱，为什么不一定分红** | **G0已于2026-12-01获负责人批准；G1来源收集通过（带明确排除项）；PR #86 Open/Draft；G2待启动** | 由02事实核查员先解决CAS31效力、2025现金分红指引合并文本、上交所DOCX附件及各板块比例口径，再建立claim ledger | [Issue #85](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/85) · [PR #86](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/86) |
+| 3 | **02-C 公司赚了钱，为什么不一定分红** | **G0已于2026-12-01获负责人批准；G1来源收集通过；G2事实核查通过（带范围限制）；PR #86 Open/Draft；G3待启动** | 由03教学与图谱设计员依据G0冻结范围和G2 claim ledger设计60分钟教学蓝图；保留CAS31状态、板块差异和80/40/20公式证据等级限定 | [Issue #85](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/85) · [PR #86](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/86) |
 | 4 | 02-D 股价变化与价格收益 | 尚未立项 | 02-C完成后按课程地图立项 | 待创建 |
 | 5 | 02-E 含分红的总回报 | 尚未立项 | 02-D完成后按课程地图立项 | 待创建 |
 | 6 | 02-F 增发、稀释与拆股 | 尚未立项 | 02-E完成后按课程地图立项 | 待创建 |
