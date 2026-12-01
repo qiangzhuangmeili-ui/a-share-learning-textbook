@@ -63,7 +63,7 @@
   <text x="1070" y="600" text-anchor="middle" class="small">投资支出 · 偿还债务 · 营运资金</text>
   <text x="1070" y="635" text-anchor="middle" class="small">未来现金流预测 · 融资安排</text>
   <text x="1070" y="670" text-anchor="middle" class="small">用于评估资金安排，不替代法律核对</text>
-  <path d="M1170 240 L1170 260 L1370 260 L1370 455 L1260 455" class="dashed"/>
+  <path d="M1170 240 L1170 260 L1370 260 L1370 445 L1260 445 L1260 455" class="dashed"/>
   <text x="1340" y="435" text-anchor="end" class="label">资金状况参考</text>
   <path d="M700 240 L700 430 L790 520" class="dashed"/>
   <text x="730" y="420" class="label">经营现金流预测</text>
