@@ -26,7 +26,8 @@
 - 每条claim恰有9列。
 - 所有source_id均存在于sources/sources.csv。
 - 来源索引每条source记录恰有11列。
-- 新增来源ID：SRC-SSE-13、SRC-SSE-14、SRC-CSRC-15，各唯一一次。
+- 新增来源ID：SRC-SSE-13、SRC-SSE-14、SRC-SSE-15、SRC-CSRC-15，各唯一一次。
+- 80/40/20分母公式标记为解释口径并以发行人章程披露样本交叉印证；不宣称是证监会指引正文逐字定义。
 - 未修改知识节点ID、正式题号或edges文件。
 
 ## 4. 限制与阻断项
