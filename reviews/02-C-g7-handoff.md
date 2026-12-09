@@ -58,7 +58,7 @@
 - 20条来源使用范围审计：完成。
 - 发行授权：已取得。
 - PR #86：已于2026-12-09合并至main，merge SHA `cdf049c2b07ce9b0bd3d1382edb2cad27868eca6`。
-- 最终本地学生资料包：`02-C-学生学习资料包-v1.0.0.zip`，100,156 bytes，SHA-256 `492d821a26c319418b95d4db2bdae2664bee2ed8076b9a7f4d469753132a73c5`；4份PDF共34页，4处北交所旧URL链接注释已替换。
+- 最终本地学生资料包：`02-C-学生学习资料包-v1.0.0.zip`，112,229 bytes，SHA-256 `92ab70f6fd56c05483cfb78df7e33d42131c28c39e78886804275dd9e965b931`；4份PDF共34页，4处北交所旧URL链接注释已替换。
 - GitHub正式Release tag与二进制资产：尚未创建/上传/回读；当前已完成的是main分支源码和审计记录公开归档，不得误称为GitHub Release。
 - 因此当前不得标记 `G7-released`；PR合并已完成；只有在Release tag及PDF/ZIP资产上传并核对SHA-256后，才能更新为正式发行。
 
