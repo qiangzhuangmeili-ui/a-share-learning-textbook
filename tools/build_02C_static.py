@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Reproducible private G7 static package builder for lesson 02-C.
+"""Reproducible public student-release static package builder for lesson 02-C.
 
 Run from the repository root:
-  python tools/build_02B_static.py --root . --out finished-lessons/02-C
+  python tools/build_02C_static.py --root . --out finished-lessons/02-C
 
 Dependencies: mistune, reportlab, beautifulsoup4, pypdf.
 PDFs are built with ReportLab Platypus and the built-in STSong-Light CID font.
@@ -27,11 +27,11 @@ from reportlab.platypus import (
 )
 
 VERSION = "1.0.0"
-BUILD_DATE = "2026-12-01"
-SOURCE_CUTOFF = "2026-12-01"
+BUILD_DATE = "2026-12-09"
+SOURCE_CUTOFF = "2026-12-09"
 G6_REVIEW_SHA = "715ccc562a5aca0f5de9c18a2a553dd0fc71a0e4"
 SOURCE_GIT_BLOBS = {
-    "lessons/unit-02/02-C.md": "68b53cd6b292d758c1aa7661509dd22a24f84688",
+    "lessons/unit-02/02-C.md": "78a735970fb9793818dbab968fe278d48ab176b3",
     "assessment/unit-02/02-C.md": "1b76ef468f6d76b9792264dcf46757b81526c554",
     "cards/unit-02/02-C.json": "e4c158d8343ea1f47e9ca5fdb2664d66e5607b79",
     "figures/unit-02/02-C-profit-cash-dividend.svg": "0bb1ba4b3f9f513099ae018e413bb4973cdefe73",
@@ -39,8 +39,8 @@ SOURCE_GIT_BLOBS = {
     "curriculum/nodes-02.csv": "c404c1a983edd931acb5450913955d261566c5d9",
     "curriculum/edges-01.csv": "6fdaab5bf4bffa77b0e42ed8049464a8a75f5832",
     "curriculum/edges-02.csv": "c6b724675f6fbefbc992e064948c2d57ebb41164",
-    "sources/sources.csv": "3d99704560823b3cf70382a085c8bea9536a0e66",
-    "sources/claim-ledgers/02-C.csv": "aa62e17ea4953b969264031825c368a812336959",
+    "sources/sources.csv": "b24376d005aa61897790740c724133b6413841e8",
+    "sources/claim-ledgers/02-C.csv": "571a41e6ab30bcd686b33c672f1386e0e6a53880",
     "reviews/02-C-g6-independent-review.md": G6_REVIEW_SHA,
     "reviews/02-C-g6-minor-followup.md": "c976ec47865c3777b636394c103f310caa48d549",
     "reviews/02-C-editor-approval.md": "f7438b41e44373e93afa6f703a1f3ec8ce26562c"
@@ -266,7 +266,7 @@ def page_decor(canvas, doc):
     canvas.saveState()
     canvas.setFont("STSong-Light",8); canvas.setFillColor(colors.HexColor("#64748b"))
     canvas.drawString(42,A4[1]-30,"02-C｜公司赚了钱，为什么不一定分红")
-    canvas.drawRightString(A4[0]-42,24,f"私有学生版构建候选｜第 {doc.page} 页")
+    canvas.drawRightString(A4[0]-42,24,f"学生版 v{VERSION}｜第 {doc.page} 页")
     canvas.setStrokeColor(colors.HexColor("#dbe2ea")); canvas.line(42,A4[1]-37,A4[0]-42,A4[1]-37)
     canvas.restoreState()
 
@@ -328,8 +328,19 @@ def build_graph(root,out):
     selected=[r for r in source_rows if r["source_id"] in needed]
     found={r["source_id"] for r in selected}
     assert needed==found,f"unresolved source IDs: {sorted(needed-found)}"
-    write_csv(out/"data/source-registry.csv",selected,["source_id","title","publisher","url","published_date","accessed_date","jurisdiction","locator","license","verification_status","remarks"])
-    return {"nodes":len(nodes),"edges":len(edges),"requires_edges":req_count,"source_records":len(selected)}
+    fields=["source_id","title","publisher","url","published_date","accessed_date","jurisdiction","locator","license","verification_status","remarks"]
+    write_csv(out/"data/source-registry.csv",selected,fields)
+    claim_rows=read_csv(root/"sources/claim-ledgers/02-C.csv")
+    lesson_needed=set()
+    for claim in claim_rows: lesson_needed.update(filter(None,claim.get("source_id","").split(";")))
+    lesson_selected=[r for r in source_rows if r["source_id"] in lesson_needed]
+    lesson_found={r["source_id"] for r in lesson_selected}
+    assert lesson_needed==lesson_found,f"unresolved 02-C claim source IDs: {sorted(lesson_needed-lesson_found)}"
+    assert len(lesson_selected)==20
+    write_csv(out/"data/source-registry-02-C.csv",lesson_selected,fields)
+    audit=root/"reviews/02-C-source-audit.md"
+    if audit.exists(): (out/"SOURCE-AUDIT.md").write_bytes(audit.read_bytes())
+    return {"nodes":len(nodes),"edges":len(edges),"requires_edges":req_count,"source_records":len(selected),"lesson_claim_source_records":len(lesson_selected)}
 
 def build_html(root,out,cards_obj):
     md_html=mistune.create_markdown(plugins=["table"],escape=False)
@@ -343,16 +354,16 @@ def build_html(root,out,cards_obj):
     lhtml=re.sub(r'<a href="(https?://[^"]+)"',r'<a href="\1" target="_blank" rel="noopener noreferrer"',lhtml)
     ahtml=re.sub(r'<a href="(https?://[^"]+)"',r'<a href="\1" target="_blank" rel="noopener noreferrer"',ahtml)
     nav='<header class="site-header"><div class="header-inner"><a class="brand" href="index.html">02-C｜公司盈利与现金分红</a><nav><a href="index.html">教材</a><a href="assessment.html">正式练习</a><a href="self-check.html">六张自检卡</a></nav></div></header>'
-    footer=f'<footer>02-C 私有学生版构建候选 v{VERSION}｜法规核对截至 {SOURCE_CUTOFF}｜非公开发布版本</footer>'
+    footer=f'<footer>02-C 学生版 v{VERSION}｜法规与来源核对截至 {SOURCE_CUTOFF}</footer>'
     def page(title,body):
-        return f"""<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="description" content="A股学习课程02-C：公司盈利、现金流、可分配利润与现金分红"><title>{html.escape(title)}</title><link rel="stylesheet" href="styles.css"></head><body>{nav}<main><p class="kicker">A股学习课程｜02-C｜版本 v{VERSION}</p>{body}</main>{footer}</body></html>"""
+        return f"""<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="index,follow"><meta name="description" content="A股学习课程02-C：公司盈利、现金流、可分配利润与现金分红"><title>{html.escape(title)}</title><link rel="stylesheet" href="styles.css"></head><body>{nav}<main><p class="kicker">A股学习课程｜02-C｜版本 v{VERSION}</p>{body}</main>{footer}</body></html>"""
     (out/"index.html").write_text(page("02-C 公司赚了钱，为什么不一定分红",lhtml),encoding="utf-8")
     (out/"assessment.html").write_text(page("02-C 正式练习",ahtml),encoding="utf-8")
     cards_html=[]
     for card in cards_obj["cards"]:
         criteria="".join(f"<li>{html.escape(x)}</li>" for x in card.get("pass_criteria",[]))
         errors="".join(f"<li>{html.escape(x)}</li>" for x in card.get("common_errors",[]))
-        cards_html.append(f"""<section class="card" id="{html.escape(card["card_id"])}"><p class="card-meta">{html.escape(card["card_id"])}｜{html.escape(card["node_id"])}｜难度 {card["difficulty"]}｜预计 {card["estimated_minutes"]} 分钟</p><h2>{html.escape(card["kind"])}</h2><p class="card-front">{html.escape(card["front"])}</p><details><summary>查看提示</summary><p>{html.escape(card["hint"])}</p></details><details><summary>完成独立作答后展开自检标准</summary><ul>{criteria}</ul><p><b>常见错误</b></p><ul>{errors}</ul></details><p class="card-meta"><a href="index.html#node-{html.escape(card["node_id"])}">回到对应知识节点</a></p></section>""")
+        cards_html.append(f"""<section class="card" id="{html.escape(card["card_id"])}"><p class="card-meta">{html.escape(card["card_id"])}｜{html.escape(card["node_id"])}｜难度 {card["difficulty"]}｜预计 {card["estimated_minutes"]} 分钟</p><h2>{html.escape({"recall":"回忆卡","apply":"应用卡","compare":"比较卡","connect":"综合迁移卡"}.get(card["kind"],card["kind"]))}</h2><p class="card-front">{html.escape(card["front"])}</p><details><summary>查看提示</summary><p>{html.escape(card["hint"])}</p></details><details><summary>完成独立作答后展开自检标准</summary><ul>{criteria}</ul><p><b>常见错误</b></p><ul>{errors}</ul></details><p class="card-meta"><a href="index.html#node-{html.escape(card["node_id"])}">回到对应知识节点</a></p></section>""")
     card_body='<h1>02-C 六张学生自检卡</h1><div class="callout"><b>使用规则：</b>先独立作答，再展开自检标准。静态网页不能技术性强制提交后才显示反馈；本页不含教师参考答案或评分密钥，正式提交后反馈门控仍需由学习平台实现。</div>'+''.join(cards_html)
     (out/"self-check.html").write_text(page("02-C 六张学生自检卡",card_body),encoding="utf-8")
     (out/"styles.css").write_text(CSS.strip()+"\n",encoding="utf-8")
@@ -422,7 +433,7 @@ def main():
     readme=f"""# 02-C｜公司赚了钱，为什么不一定分红
 
 **版本：** v{VERSION}（G7静态构建候选）  
-**状态：** 私有学生版候选；未发布、未合并、未标记 G7-released。  
+**状态：** 学生版 v{VERSION} 公开发行候选；正式GitHub Release状态以tag及资产回读为准。  
 **构建日期：** {BUILD_DATE}  
 **法规与来源核对截止：** {SOURCE_CUTOFF}
 
@@ -443,7 +454,7 @@ def main():
 
 ## 数据与版本
 - 知识图谱快照：30个节点、50条关系边，其中39条 requires 边。
-- 关联来源登记：46条（只保留来源元数据和官方链接，不包含内部claim ledger）。
+- 完整单元图谱来源登记：46条；本课claim ledger直接引用来源：20条（见 data/source-registry-02-C.csv）。
 - 原始教材、练习、卡片JSON保存在 source/；SVG原件保存在 assets/。
 - 完整构建指纹和输入SHA见 BUILD-MANIFEST.json。
 
@@ -454,23 +465,23 @@ def main():
 - 静态HTML无法强制实现“提交后才释放反馈”；自检标准默认折叠，真实提交与反馈门控仍需学习平台实现和测试。
 
 ## 来源与版权边界
-- 课程正文与SVG为项目教材内容；SVG在构建时保持原件不变。
-- 官方法规、交易所规则、公告和服务入口仅提供超链接及来源元数据，不将第三方文件复制进本包。
-- 46条来源登记的license字段均为“未确定”；本候选包不在Public仓库提交二进制文件。任何公开分发前，须完成逐项许可核查或确认仅链接使用的适用条件。
+- 官方法规、交易所规则、公告和服务入口仅提供超链接、必要事实性引注及来源元数据，不将第三方原文、PDF、图片、图表或附件复制进本包。
+- 本课20条claim ledger来源已完成逐项使用范围审计；未取得转载许可，不主张第三方作品授权。详见 SOURCE-AUDIT.md。
+- 完整单元图谱来源登记46条；本课直接引用来源20条，分别见 data/source-registry.csv 与 data/source-registry-02-C.csv。
 
 ## G7状态
-本目录为G7静态构建候选，不代表发布批准。学生PR #86保持Open/Draft；教师PR #5保持Open/Draft且仓库Private。本候选未进入main、未公开部署、未创建release tag。
+本目录为学生版 v{VERSION} 公开发行候选。学生PR #86待完成合并与Release资产归档；教师PR #5及教师仓库继续Private。静态HTML本身不等于已部署网站。
 """
     (out/"README.md").write_text(readme,encoding="utf-8")
     changelog=f"""# Changelog｜02-C
 
-## v{VERSION} — {BUILD_DATE}（G7 build candidate）
+## v{VERSION} — {BUILD_DATE}（public student release candidate）
 - 基于G6冻结版本构建静态教材、练习、自检卡HTML。
 - 生成四份ReportLab Platypus PDF。
 - 生成30节点/50边知识图谱JSON与CSV快照、46条来源元数据登记。
 - 保留原始SVG；PDF中的图示由ReportLab使用STSong-Light CID字体矢量重绘，避免CairoSVG缺少CJK字体导致乱码。
 - 加入学生侧答案隔离与静态反馈门控限制说明。
-- 本版本是私有构建候选，不是已发布版本；没有修改课程正文、正式题目或自检卡内容。
+- 完成20条claim ledger来源的使用范围审计；将北交所规则改为稳定官方PDF链接；更新CAS31官方目录交叉核验记录。课程正文、正式题目和自检卡的教学内容未作实质修改。
 """
     (out/"CHANGELOG.md").write_text(changelog,encoding="utf-8")
     html_validation=validate_html(out); pdf_validation=validate_pdfs(out)
@@ -485,16 +496,16 @@ def main():
         if p.is_file() and p.name not in {"BUILD-MANIFEST.json","BUILD-HASHES.txt","02-C-网页学习包.zip"}:
             hashes[str(p.relative_to(out))]=sha256(p)
     manifest={
-        "lesson_id":"02-C","version":VERSION,"build_date":BUILD_DATE,"status":"private-g7-build-candidate-not-released",
+        "lesson_id":"02-C","version":VERSION,"build_date":BUILD_DATE,"status":"public-student-release-candidate",
         "source_cutoff":SOURCE_CUTOFF,
         "editor_approved":True,
         "g6":{"status":"G6-content-pass","score":92,"critical":0,"major":0,"minor":7,"review_blob_sha":G6_REVIEW_SHA,
               "minor_followup_blob_sha":"c976ec47865c3777b636394c103f310caa48d549",
               "owner_approval_blob_sha":"f7438b41e44373e93afa6f703a1f3ec8ce26562c"},
         "source_git_blob_shas":SOURCE_GIT_BLOBS,"graph":graph_stats,"html":html_validation,"pdf":pdf_validation,
-        "student_answer_isolation":{"cards":6,"answer_ref_null":True,"rubric_ref_null":True,"teacher_answer_files":0},
+        "student_answer_isolation":{"cards":6,"answer_ref_null":True,"rubric_ref_null":True,"teacher_answer_files":0},\n        "source_reuse_audit":{"claim_ledger_source_records":20,"third_party_source_files_reproduced":0,"third_party_images_or_figures_reproduced":0,"reuse_permission_claimed":False,"method":"original educational prose, necessary factual references and source hyperlinks only"},\n        "owner_release_authorized":True,
         "hashes_sha256":hashes,
-        "known_limits":["静态HTML不具备提交后反馈门控执行能力","46条图谱来源license字段均为未确定；本包仅链接官方来源，不再分发第三方文件","SRC-BSE-03官方规则页直接打开存在重定向循环，发布前需取得稳定官方副本或再次核验","SRC-MOF-01/CAS31第三方失效日期与财政部官方目录及2026版CAS30交叉引用存在元数据冲突，保留限定","真实学员试学、计时、读屏器和移动真机测试未在本次构建中执行","本项目不配置、不运行CI/GitHub Actions或自动化程序测试"]
+        "known_limits":["静态HTML不具备提交后反馈门控执行能力","完整图谱46条来源登记含其他课程来源；02-C本课20条claim ledger来源已完成使用范围审计，未复制第三方作品","SRC-BSE-03旧HTML索引页有重定向问题，已替换为北交所官方稳定PDF链接","SRC-MOF-01旧目录页本次网页抓取未成功；财政部官方目录及2026版CAS30第3条交叉核验仍列示CAS31，未发现官方废止公告","真实学员试学、计时、读屏器和移动真机测试未在本次构建中执行","本项目不配置、不运行CI/GitHub Actions或自动化程序测试"]
     }
     (out/"BUILD-MANIFEST.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     zip_path=out/"02-C-网页学习包.zip"
