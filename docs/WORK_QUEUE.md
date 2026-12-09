@@ -1,6 +1,6 @@
 # WORK_QUEUE｜历史审稿收尾与新课生产双队列
 
-> 更新日期：2026-12-01。此文件是编辑管理台账，不是学生教材。历史审稿/安全/发布事项与新课编写分别管理；台账不替代原Issue、PR、审稿报告或G7记录。**主教材仓库目前按负责人明确授权临时Public，供外部AI审稿；整本教材完成后由负责人改回Private。教师答案仓库继续Private。**
+ > 更新日期：2026-12-09。此文件是编辑管理台账，不是学生教材。历史审稿/安全/发布事项与新课编写分别管理；台账不替代原Issue、PR、审稿报告或G7记录。**主教材仓库目前按负责人明确授权临时Public，供外部AI审稿；整本教材完成后由负责人改回Private。教师答案仓库继续Private。**
 
 ## A队列：既有教材审稿、历史安全与发布收尾
 
@@ -30,7 +30,7 @@
 |---:|---|---|---|---|
 | 1 | 02-A 股票代表什么：从持有股票到股东身份 | Private v1.0.0已发布 | 不重开常规内容审稿 | [PR #79](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/79) |
 | 2 | 02-B 股东能做什么：权利、义务与治理基础 | Private v1.0.0已发布 | 不重开常规内容审稿；教师Vault复审属于A队列 | [Issue #81](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/81) |
-| 3 | **02-C 公司赚了钱，为什么不一定分红** | **G0—G5完成；G6 92/100、Critical=0、Major=0、Minor=7，已取得G6-content-pass；负责人批准editor-approved；G7本地v1.0.0静态构建已生成，3个HTML页面、4份PDF共34页，人工版面核对和本地ZIP完整性检查完成；学生答案隔离核对通过；PR #86 Open/Draft。G7整体仍阻断：46条来源license未确定，发行授权未取得。** | 完成46条来源的许可/仅链接条件逐项核查；复核SRC-BSE-03官方规则页及SRC-MOF-01/CAS31元数据；另行取得发行授权。阻断解除前只保留本地构建候选，不提交二进制发行包、不合并、不创建Release、不部署；教师答案与rubric继续隔离 | [Issue #85](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/85) · [PR #86](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/86) · [G6 Minor跟进](reviews/02-C-g6-minor-followup.md) · [G7交接](reviews/02-C-g7-handoff.md) |
+| 3 | **02-C 公司赚了钱，为什么不一定分红** | **G0—G5完成；G6 92/100、Critical=0、Major=0、Minor=7；负责人已批准editor-approved并于2026-12-09明确授权公开发行。G7本地静态构建及34页PDF人工版面核对已完成；20条claim ledger来源完成公开使用范围审计；SRC-BSE-03已替换为稳定官方PDF；SRC-MOF-01已用财政部目录及2026版CAS30交叉复核。学生/教师隔离通过；PR #86仍Open/Draft。正式Release资产仍待上传。** | 完成PDF/ZIP发行资产最终重打包、GitHub Release tag与资产上传/回读SHA-256；随后更新main索引与G7状态。真实学员/设备测试不冒充已通过；教师答案与rubric继续Private | [Issue #85](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/85) · [PR #86](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/86) · [来源审计](reviews/02-C-source-audit.md) · [发行授权](reviews/02-C-release-authorization.md) · [G7交接](reviews/02-C-g7-handoff.md) |
 | 4 | 02-D 股价变化与价格收益 | 尚未立项 | 02-C完成后按课程地图立项 | 待创建 |
 | 5 | 02-E 含分红的总回报 | 尚未立项 | 02-D完成后按课程地图立项 | 待创建 |
 | 6 | 02-F 增发、稀释与拆股 | 尚未立项 | 02-E完成后按课程地图立项 | 待创建 |
@@ -39,9 +39,9 @@
 ## 操作与安全纪律
 
 1. A队列历史审稿事项与B队列新课生产不互相覆盖；启动02-C不关闭任何旧Issue/PR。
-2. 不擅自合并PR或发布教材。主教材仓库当前Public是负责人明确授权的临时状态，供外部AI审稿；整本教材完成后由负责人改回Private，不由协作者或AI自行切换。Public访问不等于正式发布。
+2. 不擅自合并PR或发布教材。主教材仓库当前Public是负责人明确授权的状态；02-C另有2026-12-09公开发行授权。其他课程仍按各自G0—G7门禁处理；仓库Public不自动授权其他课程发行。整本教材完成后是否改回Private由负责人决定。
 3. G6-content-pass、editor-approved和G7-released是不同状态；不能互相替代。
 4. 学生教材/练习/自检卡与教师答案、rubric、评分密钥继续隔离；不把真实学员个人数据写入仓库。
-5. 主仓库临时Public期间只放原创学生教材、来源元数据和不含答案的测评材料；教师答案/评分密钥继续Private。正式公开分发前仍须逐项完成第三方来源许可核查和干净学生发布副本/历史安全检查。
+5. 主仓库临时Public期间只放原创学生教材、来源元数据和不含答案的测评材料；教师答案/评分密钥继续Private。02-C已完成20条实际引用来源的使用范围审计，限原创内容、必要事实性引用和来源链接，不复制第三方作品；其他课程公开分发前仍须分别审计。
 6. 不运行CI或程序测试；人工检查只能称为人工交付物核对。
 7. 若台账与原Issue/PR状态不一致，以最新GitHub实际文件、提交和审查记录为准，并先更新台账再继续。
