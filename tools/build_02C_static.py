@@ -503,7 +503,8 @@ def main():
               "minor_followup_blob_sha":"c976ec47865c3777b636394c103f310caa48d549",
               "owner_approval_blob_sha":"f7438b41e44373e93afa6f703a1f3ec8ce26562c"},
         "source_git_blob_shas":SOURCE_GIT_BLOBS,"graph":graph_stats,"html":html_validation,"pdf":pdf_validation,
-        "student_answer_isolation":{"cards":6,"answer_ref_null":True,"rubric_ref_null":True,"teacher_answer_files":0},\n        "source_reuse_audit":{"claim_ledger_source_records":20,"third_party_source_files_reproduced":0,"third_party_images_or_figures_reproduced":0,"reuse_permission_claimed":False,"method":"original educational prose, necessary factual references and source hyperlinks only"},\n        "owner_release_authorized":True,
+        "student_answer_isolation":{"cards":6,"answer_ref_null":True,"rubric_ref_null":True,"teacher_answer_files":0},
+        "source_reuse_audit":{"claim_ledger_source_records":20,"third_party_source_files_reproduced":0,"third_party_images_or_figures_reproduced":0,"reuse_permission_claimed":False,"method":"original educational prose, necessary factual references and source hyperlinks only"},\n        "owner_release_authorized":True,
         "hashes_sha256":hashes,
         "known_limits":["静态HTML不具备提交后反馈门控执行能力","完整图谱46条来源登记含其他课程来源；02-C本课20条claim ledger来源已完成使用范围审计，未复制第三方作品","SRC-BSE-03旧HTML索引页有重定向问题，已替换为北交所官方稳定PDF链接","SRC-MOF-01旧目录页本次网页抓取未成功；财政部官方目录及2026版CAS30第3条交叉核验仍列示CAS31，未发现官方废止公告","真实学员试学、计时、读屏器和移动真机测试未在本次构建中执行","本项目不配置、不运行CI/GitHub Actions或自动化程序测试"]
     }
