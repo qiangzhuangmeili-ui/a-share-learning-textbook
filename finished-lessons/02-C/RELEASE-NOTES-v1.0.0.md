@@ -24,9 +24,9 @@
 | `02-C-assessment.pdf` | 3页 | 已生成；见随包BUILD-MANIFEST |
 | `02-C-self-check-cards.pdf` | 3页 | 已生成；见随包BUILD-MANIFEST |
 | `02-C-complete-study-material.pdf` | 17页 | 已生成；见随包BUILD-MANIFEST |
-| `02-C-学生学习资料包-v1.0.0.zip` | 4份PDF、20条来源登记、审计摘要、构建manifest | `492d821a26c319418b95d4db2bdae2664bee2ed8076b9a7f4d469753132a73c5` |
+| `02-C-学生学习资料包-v1.0.0.zip` | 4份PDF、20条来源登记、审计摘要、构建manifest | `92ab70f6fd56c05483cfb78df7e33d42131c28c39e78886804275dd9e965b931` |
 
-ZIP完整性检查通过。4处PDF北交所旧HTML链接注释已替换为官方稳定PDF链接。
+ZIP完整性检查通过。4处PDF北交所旧HTML链接注释已替换为官方稳定PDF链接。ZIP审计摘要同时补入国家版权局《著作权法》第五条官方全文链接；不据此推定所有官方网页或公司公告均可自由转载。
 
 ## 公开范围与版权
 
