@@ -1,0 +1,226 @@
+{
+  "status": "draft",
+  "lesson_id": "02-C",
+  "title": "公司盈利与现金分红：学生自检卡",
+  "audience": "student",
+  "version": "0.1.0",
+  "answer_key_status": "not_embedded",
+  "cards": [
+    {
+      "card_id": "CARD-02-C-01",
+      "node_id": "K-02-C-01",
+      "kind": "recall",
+      "difficulty": 1,
+      "front": "不看教材，分别写出净利润、经营活动现金流量净额和期末现金及现金等价物余额各回答什么问题。再标明哪两个是期间数、哪一个是期末时点数。",
+      "hint": "先问每个数字是在描述一段时间内发生的事情，还是某一个日期的余额；再用一句话解释它反映的内容。",
+      "answer_ref": null,
+      "response_format": "three_row_table_and_short_text",
+      "estimated_minutes": 3,
+      "scoring_method": "learner_self_check_against_criteria",
+      "feedback_strategy": "仅在学习者提交独立作答后呈现反馈。先按pass_criteria逐项检查；若有遗漏或错误，按common_errors返回对应节点重学，再用新的公司或数据重答。满足卡片标准只表示本次复习任务完成，不自动代表节点mastered。",
+      "retry_link": "lessons/unit-02/02-C.md#node-K-02-C-01",
+      "source_ids": [
+        "SRC-MOF-01",
+        "SRC-MOF-03"
+      ],
+      "rubric_ref": null,
+      "feedback_release_condition": "after_independent_response_submitted",
+      "pass_criteria": [
+        "能分别说明三个指标反映的内容，而不是只抄写名称。",
+        "能区分期间经营成果、期间现金流量和期末时点余额。",
+        "没有把经营活动现金流量净额当成期末现金余额。"
+      ],
+      "common_errors": [
+        "把净利润说成银行账户里增加的现金",
+        "把经营活动现金流量净额说成期末现金余额",
+        "只记住名词，没有说明期间数与时点数的区别"
+      ]
+    },
+    {
+      "card_id": "CARD-02-C-02",
+      "node_id": "K-02-C-01",
+      "kind": "apply",
+      "difficulty": 2,
+      "front": "假设山林食品股份有限公司某年度净利润为60万元，折旧等非现金费用为8万元，经营性应收款增加18万元，存货增加5万元，经营性应付款增加3万元。期初现金及现金等价物为40万元，投资活动现金流量净额为-12万元，筹资活动现金流量净额为+5万元，汇率影响为0。请计算经营活动现金流量净额和期末现金及现金等价物余额，并说明各自属于什么性质的数据。",
+      "hint": "先根据净利润调节经营活动现金流量，再把期初余额、三类活动现金流量和汇率影响放到期末余额关系中。注意增加的应收款、存货和应付款并不是同一种方向。",
+      "answer_ref": null,
+      "response_format": "calculation_and_explanation",
+      "estimated_minutes": 4,
+      "scoring_method": "learner_self_check_against_criteria",
+      "feedback_strategy": "仅在学习者提交独立作答后呈现反馈。先按pass_criteria逐项检查；若有遗漏或错误，按common_errors返回对应节点重学，再用新的公司或数据重答。满足卡片标准只表示本次复习任务完成，不自动代表节点mastered。",
+      "retry_link": "lessons/unit-02/02-C.md#node-K-02-C-01",
+      "source_ids": [
+        "SRC-MOF-01",
+        "SRC-MOF-06"
+      ],
+      "rubric_ref": null,
+      "feedback_release_condition": "after_independent_response_submitted",
+      "pass_criteria": [
+        "能写出经营活动现金流量净额的简化调节过程。",
+        "能正确处理折旧、应收款、存货和应付款变动的方向。",
+        "能写出期末现金余额关系，并纳入期初余额、投资活动、筹资活动及汇率影响。",
+        "能把经营活动现金流量净额识别为期间数，把期末现金余额识别为时点数。"
+      ],
+      "common_errors": [
+        "把应收款增加当成现金流入增加",
+        "漏掉存货占用对现金流的影响",
+        "把经营活动现金流量净额直接当成期末现金余额"
+      ]
+    },
+    {
+      "card_id": "CARD-02-C-03",
+      "node_id": "K-02-C-02",
+      "kind": "recall",
+      "difficulty": 1,
+      "front": "不看教材，写出判断股份有限公司利润能否分配前，需要核对的主要事项。请特别说明以前年度未弥补亏损、法定公积金、公司章程分别起什么作用。",
+      "hint": "按“先看过去有没有亏损—再看法定公积金—再看公司章程和适用规则”的顺序回忆，不要只写一个净利润数字。",
+      "answer_ref": null,
+      "response_format": "ordered_list_with_short_explanations",
+      "estimated_minutes": 3,
+      "scoring_method": "learner_self_check_against_criteria",
+      "feedback_strategy": "仅在学习者提交独立作答后呈现反馈。先按pass_criteria逐项检查；若有遗漏或错误，按common_errors返回对应节点重学，再用新的公司或数据重答。满足卡片标准只表示本次复习任务完成，不自动代表节点mastered。",
+      "retry_link": "lessons/unit-02/02-C.md#node-K-02-C-02",
+      "source_ids": [
+        "SRC-SAMR-02"
+      ],
+      "rubric_ref": null,
+      "feedback_release_condition": "after_independent_response_submitted",
+      "pass_criteria": [
+        "能说明当年净利润不能单独代表可分配利润。",
+        "能识别以前年度未弥补亏损和法定公积金是利润分配前需要核对的事项。",
+        "能指出公司章程和所属上市板块适用规则也需要核查。",
+        "没有把法定公积金10%提取要求说成任何情况下都无条件适用。"
+      ],
+      "common_errors": [
+        "把当年净利润直接等同于可分配利润",
+        "忽略以前年度未弥补亏损",
+        "把法定公积金10%说成无条件、每年固定提取",
+        "只看公司合并报表或只看摘要，不核对适用规则"
+      ]
+    },
+    {
+      "card_id": "CARD-02-C-04",
+      "node_id": "K-02-C-02",
+      "kind": "apply",
+      "difficulty": 2,
+      "front": "假设云海纺织股份有限公司当年税后利润为70万元，以前年度未弥补亏损为12万元，法定公积金累计余额为5万元，注册资本为80万元。公司章程和上市板块资料暂未提供。请说明利润分配前应按什么顺序处理亏损和法定公积金，并列出还需要核查的资料。无需计算最终可分配金额。",
+      "hint": "先比较法定公积金与以前年度未弥补亏损，再回到《公司法》规定的处理顺序；最后检查题目没有提供的章程和上市公司资料。",
+      "answer_ref": null,
+      "response_format": "scenario_analysis",
+      "estimated_minutes": 4,
+      "scoring_method": "learner_self_check_against_criteria",
+      "feedback_strategy": "仅在学习者提交独立作答后呈现反馈。先按pass_criteria逐项检查；若有遗漏或错误，按common_errors返回对应节点重学，再用新的公司或数据重答。满足卡片标准只表示本次复习任务完成，不自动代表节点mastered。",
+      "retry_link": "lessons/unit-02/02-C.md#node-K-02-C-02",
+      "source_ids": [
+        "SRC-SAMR-02",
+        "SRC-SSE-13",
+        "SRC-SZSE-10",
+        "SRC-BSE-03"
+      ],
+      "rubric_ref": null,
+      "feedback_release_condition": "after_independent_response_submitted",
+      "pass_criteria": [
+        "能识别法定公积金余额不足以弥补以前年度未弥补亏损这一条件。",
+        "能说明在提取法定公积金前，应先按法律规定用当年利润弥补亏损。",
+        "能说明后续还需核对法定公积金提取条件、公司章程和适用上市板块规则。",
+        "没有在资料不全时给出没有依据的最终可分配金额。"
+      ],
+      "common_errors": [
+        "把当年利润直接全部用于分红",
+        "颠倒亏损弥补与法定公积金提取顺序",
+        "忽略公司章程和上市板块适用规则",
+        "在信息不足时自行编造最终可分配金额"
+      ]
+    },
+    {
+      "card_id": "CARD-02-C-05",
+      "node_id": "K-02-C-03",
+      "kind": "compare",
+      "difficulty": 2,
+      "front": "比较两家假设公司：甲公司已经核对出有可供分配利润，但下一年度有较大的设备采购计划；乙公司期末现金及现金等价物余额较高，但以前年度亏损和法定公积金情况尚未查清。请说明为什么不能只凭“甲有可分配利润”或“乙现金多”就判断哪家公司一定会分红。",
+      "hint": "把“依法能否分配”与“经营资金是否宽裕”分成两个问题，再检查两家公司分别还缺哪些资料。",
+      "answer_ref": null,
+      "response_format": "comparison_table_and_short_text",
+      "estimated_minutes": 3,
+      "scoring_method": "learner_self_check_against_criteria",
+      "feedback_strategy": "仅在学习者提交独立作答后呈现反馈。先按pass_criteria逐项检查；若有遗漏或错误，按common_errors返回对应节点重学，再用新的公司或数据重答。满足卡片标准只表示本次复习任务完成，不自动代表节点mastered。",
+      "retry_link": "lessons/unit-02/02-C.md#node-K-02-C-03",
+      "source_ids": [
+        "SRC-MOF-03",
+        "SRC-SAMR-02",
+        "SRC-CSRC-13"
+      ],
+      "rubric_ref": null,
+      "feedback_release_condition": "after_independent_response_submitted",
+      "pass_criteria": [
+        "能区分可分配利润核对与现金/经营资金安排两个不同问题。",
+        "能说明利润留存不等于现金留存。",
+        "能指出两家公司都还需要核查的关键资料，而不是直接下结论。"
+      ],
+      "common_errors": [
+        "把现金余额高当成依法可分配利润充足",
+        "把有可分配利润理解成必须全部现金分红",
+        "把利润留存理解成公司账户中保留了同额现金"
+      ]
+    },
+    {
+      "card_id": "CARD-02-C-06",
+      "node_id": "K-02-C-03",
+      "related_node_ids": [
+        "K-02-C-01",
+        "K-02-C-02"
+      ],
+      "kind": "connect",
+      "difficulty": 3,
+      "front": "独立迁移：假设长风电子股份有限公司当年净利润为160万元、经营活动现金流量净额为-30万元、期末现金及现金等价物余额为400万元。下一年度计划购置设备240万元、偿还借款80万元，并保留60万元作为营运资金缓冲。董事会正在讨论现金分红60万元，股东会尚未审议。请写一份简短分析，依次说明：三个财务数字分别反映什么；依法判断可分配利润还要核查什么；静态比较分红后现金与计划资金需求能说明什么、不能说明什么；方案还要经过哪些治理程序。",
+      "hint": "按“利润与现金—可分配利润—未来资金安排—董事会和股东会程序”四步组织。资料没有给出的事项写成待核问题，不要猜测结论。",
+      "answer_ref": null,
+      "response_format": "structured_scenario_analysis",
+      "estimated_minutes": 5,
+      "scoring_method": "learner_self_check_against_criteria",
+      "feedback_strategy": "仅在学习者提交独立作答后呈现反馈。先按pass_criteria逐项检查；若有遗漏或错误，按common_errors返回对应节点重学，再用新的公司或数据重答。满足卡片标准只表示本次复习任务完成，不自动代表节点mastered。",
+      "retry_link": "lessons/unit-02/02-C.md#node-K-02-C-01",
+      "source_ids": [
+        "SRC-MOF-01",
+        "SRC-MOF-03",
+        "SRC-SAMR-02",
+        "SRC-CSRC-13",
+        "SRC-CSRC-14"
+      ],
+      "rubric_ref": null,
+      "feedback_release_condition": "after_independent_response_submitted",
+      "pass_criteria": [
+        "能区分净利润、经营活动现金流量净额和期末现金及现金等价物余额。",
+        "能列出判断可分配利润前需要核查的法律、财务和章程资料。",
+        "能说明静态资金比较有参考价值但不能替代现金流预测、融资安排和时间安排分析。",
+        "能区分董事会拟定方案、股东会审议批准和董事会依法执行。",
+        "能明确指出信息不足之处，没有把盈利直接推导成必然分红。"
+      ],
+      "common_errors": [
+        "把净利润直接当成可用现金",
+        "把期末现金余额当成可分配利润",
+        "把董事会预案当成股东会已经批准",
+        "把静态资金差额直接当成分红方案必然通过或必然不通过的依据"
+      ],
+      "retry_links": [
+        {
+          "node_id": "K-02-C-01",
+          "label": "利润、现金流与现金余额",
+          "url": "lessons/unit-02/02-C.md#node-K-02-C-01"
+        },
+        {
+          "node_id": "K-02-C-02",
+          "label": "可分配利润与法定分配前提",
+          "url": "lessons/unit-02/02-C.md#node-K-02-C-02"
+        },
+        {
+          "node_id": "K-02-C-03",
+          "label": "现金分红、利润留存与分红政策",
+          "url": "lessons/unit-02/02-C.md#node-K-02-C-03"
+        }
+      ]
+    }
+  ],
+  "practice_scope": "after_class_supplement",
+  "total_estimated_minutes": 22
+}

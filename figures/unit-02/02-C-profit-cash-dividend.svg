@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1180" viewBox="0 0 1400 1180" role="img" aria-labelledby="title desc">
+  <title id="title">利润、现金、可分配利润和分红不是同一个数字</title>
+  <desc id="desc">上方区分利润表净利润、经营活动现金流量净额和期末现金及现金等价物。中间区分依法核对可分配利润与现金及未来资金安排。下方展示董事会制订方案、股东会审议批准、董事会依法执行，最终形成现金分红和利润留存。现金信息不直接计算可分配利润。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#475569"/>
+    </marker>
+    <marker id="dashArrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+    <style>
+      .box{fill:#f8fafc;stroke:#475569;stroke-width:2.5;rx:18}
+      .sub{fill:#ffffff;stroke:#64748b;stroke-width:2;rx:14}
+      .title{font-family:"Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif;font-size:30px;font-weight:700;fill:#0f172a}
+      .body{font-family:"Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif;font-size:22px;fill:#1e293b}
+      .small{font-family:"Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif;font-size:18px;fill:#334155}
+      .arrow{stroke:#475569;stroke-width:3;fill:none;marker-end:url(#arrow)}
+      .dashed{stroke:#64748b;stroke-width:3;stroke-dasharray:10 8;fill:none;marker-end:url(#dashArrow)}
+      .label{font-family:"Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif;font-size:18px;font-weight:600;fill:#334155}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1400" height="1180" fill="#ffffff"/>
+  <text x="700" y="42" text-anchor="middle" class="title">先分清“利润、现金、可分配利润、分红”</text>
+
+  <rect x="50" y="75" width="360" height="165" class="box"/>
+  <text x="230" y="122" text-anchor="middle" class="title">利润表：净利润</text>
+  <text x="230" y="166" text-anchor="middle" class="body">期间经营成果</text>
+  <text x="230" y="203" text-anchor="middle" class="small">按权责发生制确认收入和费用</text>
+
+  <rect x="520" y="75" width="360" height="165" class="box"/>
+  <text x="700" y="122" text-anchor="middle" class="title">经营活动现金流量净额</text>
+  <text x="700" y="166" text-anchor="middle" class="body">期间现金流量</text>
+  <text x="700" y="203" text-anchor="middle" class="small">经营现金流入减去流出</text>
+
+  <path d="M410 157 L510 157" class="arrow"/>
+  <text x="460" y="130" text-anchor="middle" class="label">间接法调节</text>
+
+  <rect x="990" y="75" width="360" height="165" class="box"/>
+  <text x="1170" y="122" text-anchor="middle" class="title">期末现金及现金等价物</text>
+  <text x="1170" y="166" text-anchor="middle" class="body">期末时点余额</text>
+  <text x="1170" y="203" text-anchor="middle" class="small">不是本期经营现金流净额</text>
+
+  <rect x="920" y="285" width="430" height="115" class="sub"/>
+  <text x="1135" y="330" text-anchor="middle" class="body">期初余额 + 三类活动现金流量</text>
+  <text x="1135" y="366" text-anchor="middle" class="small">+ 汇率变动影响 = 期末余额</text>
+  <path d="M700 240 L700 342 L910 342" class="arrow"/>
+  <text x="810" y="322" text-anchor="middle" class="label">经营现金流纳入汇总</text>
+  <path d="M1135 285 L1135 250" class="arrow"/>
+
+  <rect x="50" y="470" width="570" height="225" class="box"/>
+  <text x="335" y="518" text-anchor="middle" class="title">可分配利润</text>
+  <text x="335" y="560" text-anchor="middle" class="body">法律与会计资料核对</text>
+  <text x="335" y="600" text-anchor="middle" class="small">当年税后利润 · 以前年度亏损</text>
+  <text x="335" y="635" text-anchor="middle" class="small">法定/任意公积金 · 公司章程</text>
+  <text x="335" y="670" text-anchor="middle" class="small">所属板块适用规则</text>
+  <path d="M230 240 L230 455" class="arrow"/>
+  <text x="245" y="365" class="label">税后利润等资料</text>
+
+  <rect x="790" y="470" width="560" height="225" class="box"/>
+  <text x="1070" y="518" text-anchor="middle" class="title">现金与未来资金安排</text>
+  <text x="1070" y="560" text-anchor="middle" class="body">经营现金流 · 期末现金</text>
+  <text x="1070" y="600" text-anchor="middle" class="small">投资支出 · 偿还债务 · 营运资金</text>
+  <text x="1070" y="635" text-anchor="middle" class="small">未来现金流预测 · 融资安排</text>
+  <text x="1070" y="670" text-anchor="middle" class="small">用于评估资金安排，不替代法律核对</text>
+  <path d="M1170 240 L1170 260 L1370 260 L1370 445 L1260 445 L1260 455" class="dashed"/>
+  <text x="1340" y="435" text-anchor="end" class="label">资金状况参考</text>
+  <path d="M700 240 L700 430 L790 520" class="dashed"/>
+  <text x="730" y="420" class="label">经营现金流预测</text>
+
+  <rect x="50" y="805" width="1300" height="150" class="box"/>
+  <text x="700" y="850" text-anchor="middle" class="title">分红方案与公司治理程序</text>
+  <rect x="100" y="875" width="330" height="62" class="sub"/>
+  <rect x="535" y="875" width="330" height="62" class="sub"/>
+  <rect x="970" y="875" width="330" height="62" class="sub"/>
+  <text x="265" y="915" text-anchor="middle" class="body">董事会制订方案</text>
+  <text x="700" y="915" text-anchor="middle" class="body">股东会审议批准</text>
+  <text x="1135" y="915" text-anchor="middle" class="body">董事会依法执行</text>
+  <path d="M430 906 L525 906" class="arrow"/>
+  <path d="M865 906 L960 906" class="arrow"/>
+
+  <path d="M335 695 L335 755 L265 780" class="arrow"/>
+  <text x="350" y="735" class="label">可分配条件核对</text>
+  <path d="M1070 695 L1070 760 L430 760 L430 795" class="dashed"/>
+  <text x="755" y="748" text-anchor="middle" class="label">资金安排影响方案讨论</text>
+
+  <path d="M1135 955 L1135 995 L520 995 L520 1010" class="arrow"/>
+  <path d="M1135 995 L930 995 L930 1010" class="arrow"/>
+  <rect x="330" y="1030" width="380" height="105" class="sub"/>
+  <rect x="740" y="1030" width="380" height="105" class="sub"/>
+  <text x="520" y="1075" text-anchor="middle" class="title">现金分红</text>
+  <text x="520" y="1108" text-anchor="middle" class="small">依法向股东分配现金</text>
+  <text x="930" y="1075" text-anchor="middle" class="title">利润留存</text>
+  <text x="930" y="1108" text-anchor="middle" class="small">未分配部分留在公司权益中</text>
+</svg>

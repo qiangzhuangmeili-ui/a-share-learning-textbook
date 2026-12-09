@@ -1,0 +1,748 @@
+{
+  "version": "2026-12-01",
+  "scope": "unit-01-and-unit-02",
+  "nodes": [
+    {
+      "node_id": "K-01-A-01",
+      "lesson_id": "01-A",
+      "title": "货币与储蓄的基本作用",
+      "node_kind": "concept",
+      "objective": "说明货币的三项基本职能并举例区分储蓄与投资",
+      "estimate_minutes": "15",
+      "artifact": "金融市场资金流向图",
+      "lesson_anchor": "lessons/unit-01/01-A.md#node-K-01-A-01",
+      "assessment_id": "Q-01-A-01",
+      "source_ids": "SRC-IMF-01;SRC-IMF-02;SRC-IMF-03",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-A-02",
+      "lesson_id": "01-A",
+      "title": "资金盈余方与资金需求方",
+      "node_kind": "concept",
+      "objective": "根据家庭与企业情境识别资金盈余方和资金需求方",
+      "estimate_minutes": "15",
+      "artifact": "金融市场资金流向图",
+      "lesson_anchor": "lessons/unit-01/01-A.md#node-K-01-A-02",
+      "assessment_id": "Q-01-A-02",
+      "source_ids": "SRC-IMF-01;SRC-IMF-02;SRC-IMF-03",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-A-03",
+      "lesson_id": "01-A",
+      "title": "金融中介与金融体系的主要功能",
+      "node_kind": "concept",
+      "objective": "解释金融中介降低信息和交易成本的两种方式",
+      "estimate_minutes": "15",
+      "artifact": "金融市场资金流向图",
+      "lesson_anchor": "lessons/unit-01/01-A.md#node-K-01-A-03",
+      "assessment_id": "Q-01-A-03",
+      "source_ids": "SRC-IMF-01;SRC-IMF-02;SRC-IMF-03",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-B-01",
+      "lesson_id": "01-B",
+      "title": "银行存贷款的资金流",
+      "node_kind": "concept",
+      "objective": "画出储户、银行、借款企业的债权及资金关系",
+      "estimate_minutes": "15",
+      "artifact": "三种融资路径比较表",
+      "lesson_anchor": "lessons/unit-01/01-B.md#node-K-01-B-01",
+      "assessment_id": "Q-01-B-01",
+      "source_ids": "SRC-IMF-02;SRC-SZSE-01",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-B-02",
+      "lesson_id": "01-B",
+      "title": "直接融资与间接融资",
+      "node_kind": "concept",
+      "objective": "区分直接融资与间接融资，解释直接融资中的中介服务",
+      "estimate_minutes": "15",
+      "artifact": "三种融资路径比较表",
+      "lesson_anchor": "lessons/unit-01/01-B.md#node-K-01-B-02",
+      "assessment_id": "Q-01-B-02",
+      "source_ids": "SRC-IMF-02;SRC-SZSE-01",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-B-03",
+      "lesson_id": "01-B",
+      "title": "股票债券银行贷款融资比较",
+      "node_kind": "concept",
+      "objective": "比较股权融资、债务融资和银行贷款的核心权利义务",
+      "estimate_minutes": "15",
+      "artifact": "三种融资路径比较表",
+      "lesson_anchor": "lessons/unit-01/01-B.md#node-K-01-B-03",
+      "assessment_id": "Q-01-B-03",
+      "source_ids": "SRC-IMF-02;SRC-SZSE-01",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-C-01",
+      "lesson_id": "01-C",
+      "title": "股票作为权益凭证",
+      "node_kind": "concept",
+      "objective": "解释普通股的所有权属性及主要股东权利",
+      "estimate_minutes": "15",
+      "artifact": "股债六维对照表",
+      "lesson_anchor": "lessons/unit-01/01-C.md#node-K-01-C-01",
+      "assessment_id": "Q-01-C-01",
+      "source_ids": "SRC-SZSE-02;SRC-SZSE-05;SRC-SEC-01",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-C-02",
+      "lesson_id": "01-C",
+      "title": "债券作为债权凭证",
+      "node_kind": "concept",
+      "objective": "解释债券的债权属性及约定偿付义务和信用风险",
+      "estimate_minutes": "15",
+      "artifact": "股债六维对照表",
+      "lesson_anchor": "lessons/unit-01/01-C.md#node-K-01-C-02",
+      "assessment_id": "Q-01-C-02",
+      "source_ids": "SRC-SZSE-02;SRC-SZSE-05;SRC-SEC-01",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-C-03",
+      "lesson_id": "01-C",
+      "title": "收益来源与清偿顺序",
+      "node_kind": "concept",
+      "objective": "区分股息利息和价差，并解释清偿顺序的不确定性",
+      "estimate_minutes": "15",
+      "artifact": "股债六维对照表",
+      "lesson_anchor": "lessons/unit-01/01-C.md#node-K-01-C-03",
+      "assessment_id": "Q-01-C-03",
+      "source_ids": "SRC-SZSE-02;SRC-SZSE-05;SRC-SEC-01",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-D-01",
+      "lesson_id": "01-D",
+      "title": "现金、债权、权益及实物资产",
+      "node_kind": "concept",
+      "objective": "根据资产属性区分现金、债权、权益和实物资产",
+      "estimate_minutes": "15",
+      "artifact": "金融资产分类树",
+      "lesson_anchor": "lessons/unit-01/01-D.md#node-K-01-D-01",
+      "assessment_id": "Q-01-D-01",
+      "source_ids": "SRC-SEC-01;SRC-SEC-02",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-D-02",
+      "lesson_id": "01-D",
+      "title": "基金ETF与底层资产",
+      "node_kind": "concept",
+      "objective": "解释基金ETF作为投资载体与底层资产的关系",
+      "estimate_minutes": "15",
+      "artifact": "金融资产分类树",
+      "lesson_anchor": "lessons/unit-01/01-D.md#node-K-01-D-02",
+      "assessment_id": "Q-01-D-02",
+      "source_ids": "SRC-SEC-01;SRC-SEC-02",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-D-03",
+      "lesson_id": "01-D",
+      "title": "风险收益与流动性",
+      "node_kind": "concept",
+      "objective": "对给定资产比较风险来源、流动性与收益方式",
+      "estimate_minutes": "15",
+      "artifact": "金融资产分类树",
+      "lesson_anchor": "lessons/unit-01/01-D.md#node-K-01-D-03",
+      "assessment_id": "Q-01-D-03",
+      "source_ids": "SRC-SEC-01;SRC-SEC-02",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-E-01",
+      "lesson_id": "01-E",
+      "title": "发行人、投资者与中介",
+      "node_kind": "concept",
+      "objective": "识别发行人、投资者、券商、银行等基本市场主体",
+      "estimate_minutes": "15",
+      "artifact": "金融机构关系图",
+      "lesson_anchor": "lessons/unit-01/01-E.md#node-K-01-E-01",
+      "assessment_id": "Q-01-E-01",
+      "source_ids": "SRC-SSE-01;SRC-SZSE-01;SRC-CSDC-01",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-E-02",
+      "lesson_id": "01-E",
+      "title": "交易所与监管机构",
+      "node_kind": "concept",
+      "objective": "区分交易所组织交易与监管机构行政监管的职责",
+      "estimate_minutes": "15",
+      "artifact": "金融机构关系图",
+      "lesson_anchor": "lessons/unit-01/01-E.md#node-K-01-E-02",
+      "assessment_id": "Q-01-E-02",
+      "source_ids": "SRC-SSE-01;SRC-SZSE-01;SRC-CSDC-01",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-E-03",
+      "lesson_id": "01-E",
+      "title": "登记清算及交收",
+      "node_kind": "concept",
+      "objective": "区分证券交易撮合、登记、清算与交收",
+      "estimate_minutes": "15",
+      "artifact": "金融机构关系图",
+      "lesson_anchor": "lessons/unit-01/01-E.md#node-K-01-E-03",
+      "assessment_id": "Q-01-E-03",
+      "source_ids": "SRC-SSE-01;SRC-SZSE-01;SRC-CSDC-01",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-F-01",
+      "lesson_id": "01-F",
+      "title": "证券发行及IPO",
+      "node_kind": "concept",
+      "objective": "描述公司首次公开发行证券的筹资过程",
+      "estimate_minutes": "15",
+      "artifact": "IPO和二级市场资金流图",
+      "lesson_anchor": "lessons/unit-01/01-F.md#K-01-F-01",
+      "assessment_id": "Q-01-F-01",
+      "source_ids": "SRC-CSRC-06;SRC-SZSE-07;SRC-SSE-02",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-F-02",
+      "lesson_id": "01-F",
+      "title": "证券流通与投资者交易",
+      "node_kind": "concept",
+      "objective": "描述已发行证券在投资者之间交易及价格形成",
+      "estimate_minutes": "15",
+      "artifact": "IPO和二级市场资金流图",
+      "lesson_anchor": "lessons/unit-01/01-F.md#K-01-F-02",
+      "assessment_id": "Q-01-F-02",
+      "source_ids": "SRC-CSRC-06;SRC-CSRC-08;SRC-SZSE-08;SRC-SSE-05",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-F-03",
+      "lesson_id": "01-F",
+      "title": "两类市场的资金及权利流",
+      "node_kind": "concept",
+      "objective": "标注一级和二级市场中资金流与证券权利流",
+      "estimate_minutes": "15",
+      "artifact": "IPO和二级市场资金流图",
+      "lesson_anchor": "lessons/unit-01/01-F.md#K-01-F-03",
+      "assessment_id": "Q-01-F-03",
+      "source_ids": "SRC-CSRC-06;SRC-SZSE-07;SRC-SSE-02;SRC-CSDC-02;SRC-CSRC-08;SRC-SZSE-08;SRC-SSE-05",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-G-01",
+      "lesson_id": "01-G",
+      "title": "资金、证券、参与者的综合图示",
+      "node_kind": "integration",
+      "objective": "综合绘制资金、证券与机构职责网络并说明连接类型",
+      "estimate_minutes": "15",
+      "artifact": "金融市场结构图及答卷",
+      "lesson_anchor": "lessons/unit-01/01-G.md#node-K-01-G-01",
+      "assessment_id": "Q-01-G-01",
+      "source_ids": "SRC-IMF-02;SRC-SZSE-02;SRC-SZSE-04",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-G-02",
+      "lesson_id": "01-G",
+      "title": "股票债券与融资情景分析",
+      "node_kind": "integration",
+      "objective": "在新情境中比较股债与融资路径并阐明风险",
+      "estimate_minutes": "15",
+      "artifact": "金融市场结构图及答卷",
+      "lesson_anchor": "lessons/unit-01/01-G.md#node-K-01-G-02",
+      "assessment_id": "Q-01-G-02",
+      "source_ids": "SRC-IMF-02;SRC-SZSE-02;SRC-SZSE-04",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-01-G-03",
+      "lesson_id": "01-G",
+      "title": "独立作业与100分验收",
+      "node_kind": "checkpoint",
+      "objective": "独立提交结构图和综合案例并达到单元验收标准",
+      "estimate_minutes": "30",
+      "artifact": "金融市场结构图及答卷",
+      "lesson_anchor": "lessons/unit-01/01-G.md#node-K-01-G-03",
+      "assessment_id": "Q-01-G-03",
+      "source_ids": "SRC-IMF-02;SRC-SZSE-02;SRC-SZSE-04",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-02-A-01",
+      "lesson_id": "02-A",
+      "title": "股票与股东身份",
+      "node_kind": "concept",
+      "objective": "解释持有普通股所代表的权益并在简化情境中区分股东身份与债权人身份且避免把股东权益说成直接拥有公司具体资产",
+      "estimate_minutes": "15",
+      "artifact": "股票权益关系图（股东与债权人关系）",
+      "lesson_anchor": "lessons/unit-02/02-A.md#node-K-02-A-01",
+      "assessment_id": "Q-02-A-01",
+      "source_ids": "SRC-SAMR-02;SRC-TAX-01;SRC-CSRC-01;SRC-SAMR-01;SRC-CSDC-02;SRC-CSRC-08;SRC-NPC-01",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-02-A-02",
+      "lesson_id": "02-A",
+      "title": "一股股份与持股比例",
+      "node_kind": "concept",
+      "objective": "说明一股作为股份数量单位的直观含义并在明确同一股份类别和总股数分母的简化情境中计算解释持股比例",
+      "estimate_minutes": "15",
+      "artifact": "股票权益关系图（持股数量与比例小表）",
+      "lesson_anchor": "lessons/unit-02/02-A.md#node-K-02-A-02",
+      "assessment_id": "Q-02-A-02",
+      "source_ids": "SRC-SAMR-02;SRC-TAX-01;SRC-CSDC-02;SRC-CSRC-08;SRC-NPC-01",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-02-A-03",
+      "lesson_id": "02-A",
+      "title": "股东有限责任的概念边界",
+      "node_kind": "concept",
+      "objective": "解释股东有限责任的基础概念边界并区分股东责任问题与股票投资价值下跌且识别待核法律条件",
+      "estimate_minutes": "15",
+      "artifact": "股票权益关系图（有限责任边界提示）",
+      "lesson_anchor": "lessons/unit-02/02-A.md#node-K-02-A-03",
+      "assessment_id": "Q-02-A-03",
+      "source_ids": "SRC-SAMR-02;SRC-TAX-01;SRC-NPC-01;SRC-SPC-01",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-02-B-01",
+      "lesson_id": "02-B",
+      "title": "股东权利的常见类别",
+      "node_kind": "concept",
+      "objective": "区分股东参与公司治理获取公司信息和依法取得经济利益等常见权利类别并能说明各类权利的对象与基本用途",
+      "estimate_minutes": "15",
+      "artifact": "股东权利辨析表（权利类别与权利对象）",
+      "lesson_anchor": "lessons/unit-02/02-B.md#node-K-02-B-01",
+      "assessment_id": "Q-02-B-01",
+      "source_ids": "SRC-SAMR-02;SRC-CSRC-10;SRC-CSRC-11;SRC-SZSE-09;SRC-SZSE-10;SRC-BSE-01;SRC-SSE-10",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-02-B-02",
+      "lesson_id": "02-B",
+      "title": "股东会与表决权的基础概念",
+      "node_kind": "concept",
+      "objective": "解释股东会作为股东参与公司决策的基本渠道并在简化情境中识别会议参与和表决事项且不把特定表决规则无条件泛化",
+      "estimate_minutes": "15",
+      "artifact": "股东权利辨析表（治理参与与表决情境）",
+      "lesson_anchor": "lessons/unit-02/02-B.md#node-K-02-B-02",
+      "assessment_id": "Q-02-B-02",
+      "source_ids": "SRC-SAMR-02;SRC-SAMR-01;SRC-CSRC-01;SRC-CSRC-10;SRC-CSRC-11;SRC-SZSE-09;SRC-SZSE-10;SRC-BSE-01;SRC-SSE-08;SRC-SSE-09;SRC-SZSE-11;SRC-BSE-02",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-02-B-03",
+      "lesson_id": "02-B",
+      "title": "股东权利的适用条件与义务边界",
+      "node_kind": "concept",
+      "objective": "根据给定情境识别股东权利适用的法律公司章程和程序条件并区分股东基本义务与权利行使边界",
+      "estimate_minutes": "15",
+      "artifact": "股东权利辨析表（适用条件与限制）",
+      "lesson_anchor": "lessons/unit-02/02-B.md#node-K-02-B-03",
+      "assessment_id": "Q-02-B-03",
+      "source_ids": "SRC-SAMR-02;SRC-SAMR-01;SRC-CSRC-10;SRC-CSRC-11;SRC-SZSE-09;SRC-SZSE-10;SRC-BSE-01;SRC-SSE-10",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-02-C-01",
+      "lesson_id": "02-C",
+      "title": "利润、现金流与现金余额的区别",
+      "node_kind": "concept",
+      "objective": "在简化公司情境中区分会计利润经营活动现金流与期末现金及现金等价物余额（并注意其与资产负债表货币资金的口径区别），说明应收账款非现金费用或经营性资金占用造成的差异",
+      "estimate_minutes": "15",
+      "artifact": "利润—现金—分红关系图（利润与现金部分）",
+      "lesson_anchor": "lessons/unit-02/02-C.md#node-K-02-C-01",
+      "assessment_id": "Q-02-C-01",
+      "source_ids": "SRC-MOF-01;SRC-MOF-03;SRC-MOF-04;SRC-MOF-06",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-02-C-02",
+      "lesson_id": "02-C",
+      "title": "可分配利润与法定分配前提",
+      "node_kind": "concept",
+      "objective": "区分当期净利润累计未分配利润与可分配利润并识别依法弥补亏损提取公积金等利润分配前提且不将当期盈利直接视为可分配金额",
+      "estimate_minutes": "15",
+      "artifact": "利润—现金—分红关系图（可分配利润部分）",
+      "lesson_anchor": "lessons/unit-02/02-C.md#node-K-02-C-02",
+      "assessment_id": "Q-02-C-02",
+      "source_ids": "SRC-SAMR-02;SRC-SSE-13;SRC-SZSE-10;SRC-BSE-03",
+      "status": "planned"
+    },
+    {
+      "node_id": "K-02-C-03",
+      "lesson_id": "02-C",
+      "title": "现金分红利润留存与分红政策",
+      "node_kind": "concept",
+      "objective": "解释现金分红与利润留存的不同用途并说明分红决策需结合可分配利润公司治理程序和经营资金需要且不能仅由当期盈利推断必然现金分红",
+      "estimate_minutes": "15",
+      "artifact": "利润—现金—分红关系图（分红决策部分）",
+      "lesson_anchor": "lessons/unit-02/02-C.md#node-K-02-C-03",
+      "assessment_id": "Q-02-C-03",
+      "source_ids": "SRC-SAMR-02;SRC-CSRC-13;SRC-CSRC-14;SRC-SSE-11;SRC-SSE-12;SRC-SZSE-12;SRC-SZSE-13",
+      "status": "planned"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "K-01-A-01",
+      "target_id": "K-01-A-02",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-A-02",
+      "target_id": "K-01-A-03",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-A-03",
+      "target_id": "K-01-B-01",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-A-03",
+      "target_id": "K-01-B-02",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-B-01",
+      "target_id": "K-01-B-03",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-B-02",
+      "target_id": "K-01-B-03",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-B-03",
+      "target_id": "K-01-C-01",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-B-03",
+      "target_id": "K-01-C-02",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-C-01",
+      "target_id": "K-01-C-03",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-C-02",
+      "target_id": "K-01-C-03",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-C-01",
+      "target_id": "K-01-D-01",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-C-02",
+      "target_id": "K-01-D-01",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-D-01",
+      "target_id": "K-01-D-02",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-D-01",
+      "target_id": "K-01-D-03",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-A-03",
+      "target_id": "K-01-E-01",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-E-01",
+      "target_id": "K-01-E-02",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-E-01",
+      "target_id": "K-01-E-03",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-C-01",
+      "target_id": "K-01-F-01",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-E-01",
+      "target_id": "K-01-F-01",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-F-01",
+      "target_id": "K-01-F-02",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-F-02",
+      "target_id": "K-01-F-03",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-B-02",
+      "target_id": "K-01-F-03",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-A-03",
+      "target_id": "K-01-G-01",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-E-03",
+      "target_id": "K-01-G-01",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-F-03",
+      "target_id": "K-01-G-01",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-B-03",
+      "target_id": "K-01-G-02",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-C-03",
+      "target_id": "K-01-G-02",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-D-03",
+      "target_id": "K-01-G-02",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-G-01",
+      "target_id": "K-01-G-03",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-G-02",
+      "target_id": "K-01-G-03",
+      "relation": "requires",
+      "rationale": "编辑提出的建议先修顺序；正式发表前复核",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-B-02",
+      "target_id": "K-01-F-03",
+      "relation": "related_to",
+      "rationale": "两种融资路径可联系一级和二级市场资金流",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-C-01",
+      "target_id": "K-01-C-02",
+      "relation": "contrasts_with",
+      "rationale": "股权与债权成对比较",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-D-02",
+      "target_id": "K-01-C-01",
+      "relation": "related_to",
+      "rationale": "股票ETF底层资产可能包含普通股",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-E-02",
+      "target_id": "K-01-E-03",
+      "relation": "contrasts_with",
+      "rationale": "交易组织与登记结算职责不同",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-B-03",
+      "target_id": "K-01-F-01",
+      "relation": "applies_to",
+      "rationale": "发行股票融资是首次发行市场案例",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-C-01",
+      "target_id": "K-02-A-01",
+      "relation": "related_to",
+      "rationale": "01-C普通股权益属性是02-A解释股东身份、公司法人财产与股份权利关系的直接概念回顾；G0指定为建议回顾，不构成硬性解锁。",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-01-C-02",
+      "target_id": "K-02-A-01",
+      "relation": "contrasts_with",
+      "rationale": "01-C一般公司债券持有人的债权属性与02-A股东权益身份形成对照；仅用于概念辨析，不构成硬性先修。",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-02-A-01",
+      "target_id": "K-02-A-02",
+      "relation": "requires",
+      "rationale": "先识别股份及股东身份，再解释一股的数量含义和同类股份比例；requires为建议学习顺序，不阻止提前访问。",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-02-A-01",
+      "target_id": "K-02-A-03",
+      "relation": "requires",
+      "rationale": "理解股东与公司的基本关系，是解释股份有限公司股东责任边界的概念基础；requires为建议学习顺序，不阻止提前访问。",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-02-A-01",
+      "target_id": "K-02-B-01",
+      "relation": "requires",
+      "rationale": "先理解持有股份与股东身份，才能识别股东依法享有哪些权利类别；这是建议学习顺序，不构成访问锁。",
+      "status": "approved"
+    },
+    {
+      "source_id": "K-02-A-01",
+      "target_id": "K-02-B-02",
+      "relation": "requires",
+      "rationale": "先理解股东身份及其与公司的权益关系，再学习股东如何通过股东会参与公司决策；这是建议学习顺序，不构成访问锁。",
+      "status": "approved"
+    },
+    {
+      "source_id": "K-02-A-03",
+      "target_id": "K-02-B-03",
+      "relation": "related_to",
+      "rationale": "02-A有限责任基础有助于区分股东的一般义务与公司债务责任，但不是理解本课基本权利边界的硬性前提。",
+      "status": "approved"
+    },
+    {
+      "source_id": "K-02-B-01",
+      "target_id": "K-02-B-02",
+      "relation": "requires",
+      "rationale": "先识别股东权利类别和权利对象，再具体理解股东会及表决权作为治理参与渠道。",
+      "status": "approved"
+    },
+    {
+      "source_id": "K-02-B-01",
+      "target_id": "K-02-B-03",
+      "relation": "requires",
+      "rationale": "先知道股东享有哪些权利及其对象，再分析各类权利适用条件和行使边界。",
+      "status": "approved"
+    },
+    {
+      "source_id": "K-02-B-02",
+      "target_id": "K-02-B-03",
+      "relation": "requires",
+      "rationale": "理解股东会参与和表决的基础流程后，才能辨析相关程序条件、表决例外及股东义务边界。",
+      "status": "approved"
+    },
+    {
+      "source_id": "K-02-B-01",
+      "target_id": "K-02-C-03",
+      "relation": "requires",
+      "rationale": "02-B-01已建立依法取得经济利益这一股东权利类别；理解分红作为股东经济利益的具体形式前应先激活该概念；仅提示建议顺序不构成访问锁",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-02-B-03",
+      "target_id": "K-02-C-02",
+      "relation": "related_to",
+      "rationale": "02-B-03说明股东权利受法律章程和程序约束；02-C-02将该边界应用到利润分配条件；两者相关但前者不是会计区分的硬性先修",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-02-C-01",
+      "target_id": "K-02-C-02",
+      "relation": "related_to",
+      "rationale": "利润与现金流的区别有助于理解可分配利润不能由现金余额或当期净利润单独替代；两者关联但不设硬性先修",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-02-C-02",
+      "target_id": "K-02-C-03",
+      "relation": "requires",
+      "rationale": "先判断依法依章程核对后是否存在可供分配利润再分析现金分红或留存方案；仅提示建议顺序不构成访问锁",
+      "status": "planned"
+    },
+    {
+      "source_id": "K-02-C-01",
+      "target_id": "K-02-C-03",
+      "relation": "related_to",
+      "rationale": "经营现金流与现金余额影响经营资金需求分析但不等同于可分配利润也不直接决定分红",
+      "status": "planned"
+    }
+  ]
+}
