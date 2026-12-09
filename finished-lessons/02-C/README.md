@@ -3,7 +3,7 @@
 **学生版：** v1.0.0  
 **内容冻结：** 2026-12-01  
 **来源与规则复核：** 2026-12-09  
-**发行状态：** 负责人已授权公开发行；课程源码、来源登记和审计记录正在归档。正式GitHub Release tag及PDF/ZIP二进制资产尚未完成创建与回读，不把本页状态误记为 `G7-released`。
+**发行状态：** 学生源码、来源登记和审计记录已于2026-12-09合并进入main（PR #86，merge SHA `cdf049c2b07ce9b0bd3d1382edb2cad27868eca6`）。正式GitHub Release tag及PDF/ZIP二进制资产尚未完成创建与回读，不把本页状态误记为 `G7-released`。
 
 ## 学习入口
 
@@ -15,6 +15,7 @@
 - [来源与公开使用范围审计](../../reviews/02-C-source-audit.md)
 - [发行授权记录](../../reviews/02-C-release-authorization.md)
 - [G7构建与人工核对交接](../../reviews/02-C-g7-handoff.md)
+- [v1.0.0发行说明（待正式Release资产归档）](RELEASE-NOTES-v1.0.0.md)
 
 ## 学习安排
 
