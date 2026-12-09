@@ -1,6 +1,6 @@
 # WORK_QUEUE｜历史审稿收尾与新课生产双队列
 
-> 更新日期：2026-12-01。此文件是编辑管理台账，不是学生教材。历史审稿/安全/发布事项与新课编写分别管理；台账不替代原Issue、PR、审稿报告或G7记录。**主教材仓库目前按负责人明确授权临时Public，供外部AI审稿；整本教材完成后由负责人改回Private。教师答案仓库继续Private。**
+> 更新日期：2026-12-09。此文件是编辑管理台账，不是学生教材。历史审稿/安全/发布事项与新课编写分别管理；台账不替代原Issue、PR、审稿报告或G7记录。**主教材仓库目前按负责人明确授权临时Public，供外部AI审稿；整本教材完成后由负责人改回Private。教师答案仓库继续Private。**
 
 ## A队列：既有教材审稿、历史安全与发布收尾
 
@@ -31,7 +31,7 @@
 | 1 | 02-A 股票代表什么：从持有股票到股东身份 | Private v1.0.0已发布 | 不重开常规内容审稿 | [PR #79](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/79) |
 | 2 | 02-B 股东能做什么：权利、义务与治理基础 | Private v1.0.0已发布 | 不重开常规内容审稿；教师Vault复审属于A队列 | [Issue #81](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/81) |
 | 3 | **02-C 公司赚了钱，为什么不一定分红** | **G0—G5完成；G6 92/100、Critical=0、Major=0、Minor=7，已取得G6-content-pass；负责人批准editor-approved；G7本地v1.0.0静态构建已生成，3个HTML页面、4份PDF共34页，人工版面核对和本地ZIP完整性检查完成；学生答案隔离核对通过；PR #86 Open/Draft。G7整体仍阻断：46条来源license未确定，发行授权未取得。** | 完成46条来源的许可/仅链接条件逐项核查；复核SRC-BSE-03官方规则页及SRC-MOF-01/CAS31元数据；另行取得发行授权。阻断解除前只保留本地构建候选，不提交二进制发行包、不合并、不创建Release、不部署；教师答案与rubric继续隔离 | [Issue #85](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/85) · [PR #86](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/86) · [G6 Minor跟进](reviews/02-C-g6-minor-followup.md) · [G7交接](reviews/02-C-g7-handoff.md) |
-| 4 | 02-D 股价变化与价格收益 | 尚未立项 | 02-C完成后按课程地图立项 | 待创建 |
+| 4 | **02-D 股价变化与价格收益** | **G0候选已提交；Issue #87已创建；分支lesson/02-D以lesson/02-C为基点；PR #88 Open/Draft（base=lesson/02-C）；G0负责人签收待完成，G1尚未启动。** | 负责人签收G0后启动G1；G1只提交来源卡与来源索引，不写学生正文；02-C G7阻断仍由Issue #85/PR #86单独跟踪 | [Issue #87](https://github.com/${repo}/issues/87) · [PR #88](https://github.com/${repo}/pull/88) |
 | 5 | 02-E 含分红的总回报 | 尚未立项 | 02-D完成后按课程地图立项 | 待创建 |
 | 6 | 02-F 增发、稀释与拆股 | 尚未立项 | 02-E完成后按课程地图立项 | 待创建 |
 | 7 | 02-G 股票所有权与回报综合练习 | 尚未立项 | 02-F完成后按课程地图立项 | 待创建 |
