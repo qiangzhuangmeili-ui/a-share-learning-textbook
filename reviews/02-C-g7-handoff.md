@@ -2,7 +2,9 @@
 
 - 更新日期：2026-12-09
 - 课程：02-C《公司赚了钱，为什么不一定分红》
-- 主仓库/分支/PR：`qiangzhuangmeili-ui/a-share-learning-textbook` / `lesson/02-C` / [PR #86](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/86)
+- 主仓库/分支/PR：`qiangzhuangmeili-ui/a-share-learning-textbook` / `lesson/02-C` / [PR #86（已合并）](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/86)
+- 合并时间：2026-12-09 15:56:47 UTC
+- 合并提交：`cdf049c2b07ce9b0bd3d1382edb2cad27868eca6`
 - G6：92/100，Critical=0，Major=0，Minor=7；负责人于2026-12-01批准 `editor-approved`。
 - 发行授权：负责人于2026-12-09明确指示“允许发布并处理完所有收尾问题”，授权范围和排除项见 `reviews/02-C-release-authorization.md`。
 - 本记录性质：G7构建与来源使用范围审计更新；GitHub正式Release状态必须以实际tag和资产回读为准。
@@ -19,7 +21,7 @@
 - PDF排版曾修复表头空白和CJK列表符号异常。
 - 六张卡 `answer_ref` 与 `rubric_ref` 均为空；学生包不含教师答案和私有rubric。
 
-原候选PDF的内容冻结日期为2026-12-01；本次2026-12-09仅更新来源链接和来源状态记录，不改动教学内容。原PDF中的北交所HTML链接需要以发行包内更新后的稳定PDF链接替换；发行资产须在最终ZIP中重新计算SHA-256。
+原候选PDF的内容冻结日期为2026-12-01；2026-12-09对PDF中的4处北交所链接注释完成稳定官方PDF地址替换，页数及正文内容不变。最终ZIP已重新打包并核对完整性及SHA-256。
 
 ## 2. 来源与版权收尾
 
@@ -55,6 +57,15 @@
 - G7本地静态构建及34页PDF人工版面核对：上一轮已完成。
 - 20条来源使用范围审计：完成。
 - 发行授权：已取得。
-- PR #86：仍Open/Draft，尚待最终发布收尾。
-- GitHub正式Release tag与二进制资产：尚未创建/上传/回读。
-- 因此当前不得标记 `G7-released`；只有在PR合并、Release tag及PDF/ZIP资产上传并核对SHA-256后，才能更新为正式发行。
+- PR #86：已于2026-12-09合并至main，merge SHA `cdf049c2b07ce9b0bd3d1382edb2cad27868eca6`。
+- 最终本地学生资料包：`02-C-学生学习资料包-v1.0.0.zip`，100,156 bytes，SHA-256 `492d821a26c319418b95d4db2bdae2664bee2ed8076b9a7f4d469753132a73c5`；4份PDF共34页，4处北交所旧URL链接注释已替换。\n- GitHub正式Release tag与二进制资产：尚未创建/上传/回读；当前已完成的是main分支源码和审计记录公开归档，不得误称为GitHub Release。
+- 因此当前不得标记 `G7-released`；PR合并已完成；只有在Release tag及PDF/ZIP资产上传并核对SHA-256后，才能更新为正式发行。
+
+
+## 6. GitHub合并记录
+
+- PR #86：已合并，状态Closed/Merged。
+- 合并提交：`cdf049c2b07ce9b0bd3d1382edb2cad27868eca6`。
+- 主分支已包含学生教材、练习、自检卡、原创图示、20条来源登记、来源审计、授权记录和G7交接记录。
+- PR文件清单人工检查未发现名称包含rubric、answer-key、teacher-answer、instructor-vault或regression的教师专属文件。
+- Issue #85保持Open，等待GitHub Release tag和PDF/ZIP二进制资产上传、回读SHA-256后再关闭。
