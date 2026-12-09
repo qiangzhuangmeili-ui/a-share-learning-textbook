@@ -4,7 +4,7 @@
 - Issue：[ #87 ](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/87)
 - 工作分支：`lesson/02-D`
 - 依赖分支：`lesson/02-C`
-- 主PR：待创建；创建后以`lesson/02-C`为base，保持Draft。
+- 主PR：[ #88 ](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/88)，Open/Draft，base=`lesson/02-C`，head=`lesson/02-D`；依赖PR #86。
 - 仓库当前可见性：Public（负责人于2026-12-01授权临时Public，供外部AI审稿）；本轮未改变可见性。
 - 审查角色：00项目总编辑/G0范围自检
 - 状态：G0-editor-self-check-complete / owner-signoff-pending；不是G1、G2、G6或G7通过记录。
