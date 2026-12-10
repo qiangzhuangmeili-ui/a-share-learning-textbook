@@ -5,7 +5,7 @@
 - Issue / PR：[#87](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/87) / [#88](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/88)
 - 分支：`lesson/02-D`
 - 角色：03教学设计师 + 06知识图谱建模师
-- 状态：**G3设计与图谱复核完成，待课程负责人签收；尚未放行G4。**
+- 状态：**G3设计、06图谱复核及负责人签收均已完成；G4已获准启动。**
 
 ## 1. 已读取的直接依赖
 - `prompts/roles/03_INSTRUCTIONAL_DESIGNER.md`、`prompts/roles/06_GRAPH_ARCHITECT.md`；
@@ -28,16 +28,16 @@
 
 ## 3. 图谱核查
 - 06角色复核了三个D节点及其教材锚点、assessment_id和source_ids。
-- 新增三条planned边：K-02-C-03→K-02-D-02 related_to；K-02-D-01→K-02-D-02 requires；K-02-D-01→K-02-D-03 related_to。
+- 新增并获负责人签收的三条approved边：K-02-C-03→K-02-D-02 related_to；K-02-D-01→K-02-D-02 requires；K-02-D-01→K-02-D-03 related_to。
 - 三条边端点均存在、无重复、无自指；全表requires有向图无环。
 - nodes-02.csv的稳定节点字段未修改。
 - 教材锚点是规划字段，G4尚未创建正文，因此未宣称锚点解析通过。
-- 新增边仍为planned，等待课程负责人签收。
+- 负责人已签收三条关系，edges-02.csv中三条边均已更新为approved。
 
 ## 4. 未解决问题
-- G3蓝图尚待课程负责人签收；签收前不得进入G4。
+- G3蓝图已于2026-12-10由负责人签收；G4已获准启动，学生正文尚未创建。
 - 课程地图PR #71仍Open/Draft；本轮只继承其02-D行所列主题/目标，并以PR #88已签收G0作为本课冻结基线。
 - G2已标记的来源元数据和版权限制继续有效；第三方再利用许可未取得，G7仍需另行核查。
 - 02-C的PR #86及其G7阻断保持独立，不因本课G3完成而改变。
 
-**结论：** G3教学设计与图谱角色复核均已完成，等待课程负责人对蓝图和planned图谱边作出签收。此结论不是G4授权、G6审稿通过或G7发布批准。
+**结论：** G3教学设计、06图谱复核及负责人签收均已完成；三条关系状态approved，G4已获准启动。此结论不是G4完成、G5通过、G6审稿通过或G7发布批准。
