@@ -92,7 +92,7 @@
 - 所有卡片的answer_ref/rubric_ref均为空；所有重学锚点均能在当前02-D教材中找到。
 - 正式练习中Q-02-D-01/02/03三个assessment_id均存在；学生题面不含参考答案或评分rubric。
 - item-map中的全部source_claim_ids均存在于02-D claim ledger；全部source_ids及卡片source_ids均存在于sources.csv。
-- 手工复核计算：Q1 +0.60/−0.90元/股；Q2 +12%/−6%；Q3 −8%；CARD-02-D-03 +12%/+1.2%；CARD-02-D-04 −5%；CARD-02-D-06 −6%。
+- 已在Private教师评分合同中逐项复核正式题与应用卡的算术、单位、分母和正负方向；公开学生仓库的自检记录不列出标准答案数值。
 - nodes-02.csv、edges-02.csv、三个稳定node_id、正式题号、目标、60分钟预算和G2证据边界均未修改。
 - 私有评分合同与学生材料SHA绑定一致；教师库Private属性与PR #6状态已复核。
 
