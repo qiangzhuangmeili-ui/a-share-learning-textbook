@@ -5,7 +5,7 @@
 - Issue / PR：[#87](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/issues/87) / [#88](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/88)
 - 输入：`blueprints/02-D-g3.md`；`curriculum/nodes-02.csv`；`curriculum/edges-02.csv`；`docs/GRAPH_SPEC.md`；课程地图PR #71分支的02-D行。
 - 角色：06知识图谱建模师（按`prompts/roles/06_GRAPH_ARCHITECT.md`执行）。
-- 结论：**G3图谱复核通过，三条候选关系写入edges-02.csv，状态均为planned，待课程负责人签收。**
+- 结论：**G3图谱复核通过；课程负责人于2026-12-10正式签收三条关系，状态已由planned更新为approved。**
 
 ## 1. 节点稳定性与可测性
 
@@ -20,7 +20,7 @@
 
 | source → target | relation | 处理 | 理由 |
 |---|---|---|---|
-| K-02-C-03 → K-02-D-02 | related_to | 接受，写入planned | 现金分红与只按价格变化计算的简单价格收益率是不同收益来源/计量口径；建立关联用于避免混淆，不设为硬性先修 |
+| K-02-C-03 → K-02-D-02 | related_to | 接受；负责人签收后更新为approved | 现金分红与只按价格变化计算的简单价格收益率是不同收益来源/计量口径；建立关联用于避免混淆，不设为硬性先修 |
 | K-02-D-01 → K-02-D-02 | requires | 接受，写入planned | 先理解两期价格差额和方向，再把差额相对于初始价格表达为百分比；这是建议学习顺序，不构成访问锁 |
 | K-02-D-01 → K-02-D-03 | related_to | 接受，写入planned | 先识别价格变化这一现象，再讨论可能影响价格的多因素与推断边界；概念有关联，但百分比计算不是多因素辨析的硬性先修 |
 
@@ -33,7 +33,7 @@
 - 自指：无。
 - 关系类型：仅使用GRAPH_SPEC允许的`requires`与`related_to`。
 - requires有向无环：将三条新增边加入当前edges-02.csv后，对全表10条requires关系执行有向图环路检查；结果无环。
-- 状态：新增边均为`planned`，不冒充课程负责人批准或正式发布状态。
+- 状态：新增三条边均为`approved`，依据负责人2026-12-10明确签收；approved仅表示图谱关系获课程负责人批准，不代表教材G6通过或G7发布。
 - 无访问锁：requires仅表达建议先修，不阻止提前打开教材。
 
 ## 4. 节点—教材—题号覆盖
@@ -55,4 +55,4 @@
 - 新增图谱边仍为planned，待课程负责人签收后再决定是否改为approved。
 - 图谱复核通过不等于G3负责人签收、G4准入、G6审稿或G7发布批准。
 
-**图谱角色结论：** 06角色复核通过。G3整体仍待课程负责人签收；未签收前不得启动G4。
+**图谱角色结论：** 06角色复核通过；课程负责人已签收三条关系。G4已获准启动。
