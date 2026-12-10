@@ -19,7 +19,10 @@
       "scoring_method": "learner_self_check_against_criteria",
       "feedback_strategy": "仅在学习者提交独立作答后呈现反馈。先按pass_criteria逐项检查；若有遗漏或错误，按common_errors返回对应节点重学，再用新的公司或价格重答。满足卡片标准只表示本次复习任务完成，不自动代表节点mastered。",
       "retry_link": "lessons/unit-02/02-D.md#node-K-02-D-01",
-      "source_ids": ["SRC-TUP-01", "SRC-INVESTOR-01"],
+      "source_ids": [
+        "SRC-TUP-01",
+        "SRC-INVESTOR-01"
+      ],
       "rubric_ref": null,
       "feedback_release_condition": "after_independent_response_submitted",
       "pass_criteria": [
@@ -47,7 +50,10 @@
       "scoring_method": "learner_self_check_against_criteria",
       "feedback_strategy": "仅在学习者提交独立作答后呈现反馈。先按pass_criteria逐项检查；若有遗漏或错误，按common_errors返回对应节点重学，再用新的公司或价格重答。满足卡片标准只表示本次复习任务完成，不自动代表节点mastered。",
       "retry_link": "lessons/unit-02/02-D.md#node-K-02-D-01",
-      "source_ids": ["SRC-TUP-01", "SRC-INVESTOR-01"],
+      "source_ids": [
+        "SRC-TUP-01",
+        "SRC-INVESTOR-01"
+      ],
       "rubric_ref": null,
       "feedback_release_condition": "after_independent_response_submitted",
       "pass_criteria": [
@@ -67,7 +73,7 @@
       "node_id": "K-02-D-02",
       "kind": "compare",
       "difficulty": 2,
-      "front": "比较两组假设价格变化：甲股票从10.00元/股变为11.20元/股；乙股票从100.00元/股变为101.20元/股。两组每股价格变动额相同。请分别计算简单价格收益率，并说明为什么相同的价格变动额不一定对应相同的价格收益率。",
+      "front": "比较两组假设价格变化：甲股票从16.00元/股变为18.40元/股；乙股票从80.00元/股变为82.40元/股。两组每股价格变动额相同。请分别计算简单价格收益率，并说明为什么相同的价格变动额不一定对应相同的价格收益率。",
       "hint": "先分别算价格变动额，再把每组的价格变动额除以各自的初始价格。比较时不要把结束价格放进分母。",
       "answer_ref": null,
       "response_format": "comparison_table_with_calculations",
@@ -75,7 +81,10 @@
       "scoring_method": "learner_self_check_against_criteria",
       "feedback_strategy": "仅在学习者提交独立作答后呈现反馈。先按pass_criteria逐项检查；若有遗漏或错误，按common_errors返回对应节点重学，再用新的价格组合重答。满足卡片标准只表示本次复习任务完成，不自动代表节点mastered。",
       "retry_link": "lessons/unit-02/02-D.md#node-K-02-D-02",
-      "source_ids": ["SRC-TUP-01", "SRC-FJBU-01"],
+      "source_ids": [
+        "SRC-TUP-01",
+        "SRC-FJBU-01"
+      ],
       "rubric_ref": null,
       "feedback_release_condition": "after_independent_response_submitted",
       "pass_criteria": [
@@ -95,7 +104,7 @@
       "node_id": "K-02-D-02",
       "kind": "apply",
       "difficulty": 2,
-      "front": "假设某只股票的初始价格为25.00元/股，结束观察价格为23.75元/股。题目明确忽略现金分红、交易费用、税费和公司行动，持有人尚未卖出。请写出完整公式和代入过程，计算简单价格收益率，并说明结果包含与不包含哪些内容。",
+      "front": "假设某只股票的初始价格为40.00元/股，结束观察价格为37.60元/股。题目明确忽略现金分红、交易费用、税费和公司行动，持有人尚未卖出。请写出完整公式和代入过程，计算简单价格收益率，并说明结果包含与不包含哪些内容。",
       "hint": "先用结束观察价格减初始价格得到价格变化，再除以初始价格。百分数要保留负号；最后检查题目明确排除了哪些项目。",
       "answer_ref": null,
       "response_format": "calculation_and_scope_explanation",
@@ -103,7 +112,11 @@
       "scoring_method": "learner_self_check_against_criteria",
       "feedback_strategy": "仅在学习者提交独立作答后呈现反馈。先按pass_criteria逐项检查；若有遗漏或错误，按common_errors返回对应节点重学，再用新的价格和假设重答。满足卡片标准只表示本次复习任务完成，不自动代表节点mastered。",
       "retry_link": "lessons/unit-02/02-D.md#node-K-02-D-02",
-      "source_ids": ["SRC-TUP-01", "SRC-FJBU-01", "SRC-NCEPU-01"],
+      "source_ids": [
+        "SRC-TUP-01",
+        "SRC-FJBU-01",
+        "SRC-NCEPU-01"
+      ],
       "rubric_ref": null,
       "feedback_release_condition": "after_independent_response_submitted",
       "pass_criteria": [
@@ -131,7 +144,11 @@
       "scoring_method": "learner_self_check_against_criteria",
       "feedback_strategy": "仅在学习者提交独立作答后呈现反馈。先按pass_criteria逐项检查；若有遗漏或错误，按common_errors返回对应节点重学，再用新的公司情境重答。满足卡片标准只表示本次复习任务完成，不自动代表节点mastered。",
       "retry_link": "lessons/unit-02/02-D.md#node-K-02-D-03",
-      "source_ids": ["SRC-INVESTOR-01", "SRC-CSRC-16", "SRC-SZSE-14"],
+      "source_ids": [
+        "SRC-INVESTOR-01",
+        "SRC-CSRC-16",
+        "SRC-SZSE-14"
+      ],
       "rubric_ref": null,
       "feedback_release_condition": "after_independent_response_submitted",
       "pass_criteria": [
@@ -149,10 +166,12 @@
     {
       "card_id": "CARD-02-D-06",
       "node_id": "K-02-D-03",
-      "related_node_ids": ["K-02-D-01"],
+      "related_node_ids": [
+        "K-02-D-01"
+      ],
       "kind": "connect",
       "difficulty": 3,
-      "front": "迁移练习：假设云港食品股份有限公司的股票初始观察价格为9.00元/股，后来观察价格为8.46元/股，持有人尚未卖出。同期材料显示，公司公开披露的一项经营指标变化不大，行业需求预期有所调整，市场整体风险偏好也出现波动。请先计算每股价格变动额，再整理已知事实和至少两个不同层面的可能影响因素，最后写出至少两项不能仅凭这次价格变化推出的结论。",
+      "front": "迁移练习：假设澄海机器人股份有限公司的股票初始观察价格为26.00元/股，后来观察价格为27.30元/股，持有人尚未卖出。同期材料显示：公司公告一项新产品已完成试产但尚未量产；行业协会报告指出上游关键零部件价格上涨；同期宽基指数下跌。请先计算每股价格变动额，再区分已知事实和至少两个不同层面的可能影响因素，说明每个因素还需核对的信息，最后写出至少两项不能仅凭这次价格变化推出的结论。",
       "hint": "先完成价格差额计算，再把材料分成“已知事实”“可能影响因素”“目前不能推出的结论”。不要把同时发生的背景信息直接写成确定原因。",
       "answer_ref": null,
       "response_format": "calculation_and_structured_scenario_analysis",
@@ -172,19 +191,26 @@
           "url": "lessons/unit-02/02-D.md#node-K-02-D-03"
         }
       ],
-      "source_ids": ["SRC-TUP-01", "SRC-INVESTOR-01", "SRC-CSRC-16", "SRC-SZSE-14"],
+      "source_ids": [
+        "SRC-TUP-01",
+        "SRC-INVESTOR-01",
+        "SRC-CSRC-16",
+        "SRC-SZSE-14"
+      ],
       "rubric_ref": null,
       "feedback_release_condition": "after_independent_response_submitted",
       "pass_criteria": [
-        "能正确计算每股价格变动额并写出元/股单位和下跌方向。",
-        "能把题目给出的公司、行业和市场信息作为事实准确记录，不添加未提供的事实。",
+        "能正确计算每股价格变动额并写出元/股单位和上涨方向。",
+        "能准确记录新产品已完成试产但尚未量产、关键零部件价格上涨和同期宽基指数下跌等题目事实，不把试产说成已量产。",
         "能提出至少两个不同层面的可能影响因素，并解释可能的影响路径。",
+        "能为所提因素指出需要核对的公开公告、行业资料或市场信息。",
         "能指出单次价格变化不足以证明公司基本面发生同幅度变化。",
         "能指出不能据此确认唯一原因或预测未来价格方向。"
       ],
       "common_errors": [
         "价格差额的减法顺序或正负方向错误。",
-        "把行业预期变化或市场风险偏好波动直接认定为股价变化的唯一原因。",
+        "把已完成试产说成新产品已经量产或已经形成利润。",
+        "把原材料价格变化或市场指数变化直接认定为股价变化的唯一原因。",
         "把股价变化幅度直接当成公司基本面变化幅度。",
         "把尚未卖出的观察报价称为已经实现的卖出收入。"
       ]
