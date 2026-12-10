@@ -25,7 +25,7 @@
 - `reviews/02-D-g5-item-map.csv`：`75abfd63e040afae85bb9d9f356e38d68a0684de`
 - `reviews/02-D-g5-assessment-contract-summary.md`：`e0f84c570659d1e8f8c0ac6a1f1fc98ff94b5c9f`
 - `reviews/02-D-g5-public-review-brief.md`：`3569bbb53ff37f4435d174191a002c80ee0af402`
-- `reviews/02-D-g5-check.md`：`7371c03530bc57a06527e6502bf3dae01f68b859`。
+- `reviews/02-D-g5-check.md`：`5e6204363d18db284f91a3992115a23d359ba56e`。
 - `reviews/02-D-g5-handoff.md`：本交接记录。
 
 教师Private仓库：
