@@ -7,7 +7,7 @@
 - 主PR：[ #88 ](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/88)，Open/Draft，base=`lesson/02-C`，head=`lesson/02-D`；依赖PR #86。
 - 仓库当前可见性：Public（负责人于2026-12-01授权临时Public，供外部AI审稿）；本轮未改变可见性。
 - 审查角色：00项目总编辑/G0范围自检
-- 状态：G0-editor-self-check-complete / owner-signoff-pending；不是G1、G2、G6或G7通过记录。
+- 状态：G0-owner-signoff-recorded（2026-12-10）；G1已完成来源收集并通过（带明确排除项）；不是G2、G6或G7通过记录。
 
 ## 1. 实际读取的项目基线与SHA
 
@@ -95,10 +95,12 @@
 
 ## 7. 负责人签收
 
-待课程负责人确认：
-- 三个稳定节点及正式题号；
+课程负责人于2026-12-10在PR #88 Conversation明确批准：
+- K-02-D-01/02/03及Q-02-D-01/02/03；
 - 60分钟结构；
 - 价格收益与总回报、费用税费、公司行动的边界；
 - 股价变化多因素解释的范围。
 
-签收前G1不启动。
+GitHub签收评论ID：7574635491。
+
+该签收放行G1来源采集，不代表G1自动通过或允许进入G2以外的后续阶段。
