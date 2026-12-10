@@ -30,7 +30,7 @@
 | 文件 | Blob SHA |
 |---|---|
 | `lessons/unit-02/02-D.md` | `45bff314a441c72a971007ba7f1f9e91fe2fb735` |
-| `assessment/unit-02/02-D.md` | `d2296d52835556a26516dcd8783910f3f4e66e80` |
+| `assessment/unit-02/02-D.md` | `70062883125b45872af973a0ca38395b3c0b5a52` |
 | `cards/unit-02/02-D.json` | `226bfe5a5048a5ca16e5341425ec2f2b348e207d` |
 | `reviews/02-D-g5-item-map.csv` | `249518c8cf6290e5319bd9f780dd0609f8bdeb7d` |
 | `figures/unit-02/02-D-price-change-framework.svg` | `9177653babf399f4fb9c662dd1955401ea90ae9c` |
