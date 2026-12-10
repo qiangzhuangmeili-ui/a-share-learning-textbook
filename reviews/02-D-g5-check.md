@@ -35,12 +35,13 @@
 - `sources/claim-ledgers/02-D.csv`：`564927c8dbdd5f2adc005cf319dc9c514f270b01`
 - `sources/sources.csv`：`b9cf3f33e616b4947570f8d4dea1dd7137167d00`
 - `curriculum/nodes-02.csv`：`5db498372cafba9d5b934b8f9b9ad8b188425d67`
+- `curriculum/edges-02.csv`：`5c3c74bb82d8b7433c5be1804a4ad12eb8c5223e`
 - `reviews/02-D-g4-check.md`：`85b011a4a831c9ea0510fc36fc0c13af6381b8a7`
 - `reviews/02-D-g4-handoff.md`：`88702ed5459da7e32d94260fa997767dbde645d2`
 - 对照样例：02-C正式题与卡片、02-C G5公开摘要/审稿任务单、02-B G5自查/题目映射、02-A G5题目映射均已读取。
 
 ### 教师Private仓库
-- 教师库README：`f36801be6a8f3006cfe9faf5dd40b595eff098fd)；已核对禁止公开教师答案的隔离约定。
+- 教师库README：`f36801be6a8f3006cfe9faf5dd40b595eff098fd`；已核对禁止公开教师答案的隔离约定。
 - 教师评分合同 `rubrics/02-D.md`：`9a2dd35fa08e1b99c1634498def368691c7f7888`。
 - 虚构答卷回归文件 `tests/02-D-rubric-regression.json`：`6e106b214cb5481e01321cd4f516ee59751c8e9d`。
 - 教师库元数据确认Private；教师PR #6为Open / Draft。
