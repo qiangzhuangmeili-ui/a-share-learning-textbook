@@ -4,7 +4,7 @@
 
 ## 课程与阶段
 - 课程：02-D《股价变化与价格收益》
-- 当前阶段：G5学生正式练习、自检卡与教师私有评分合同已创建；G6独立审稿待启动。
+- 当前阶段：G5交付完成；首次G6审查未通过（82/100、Critical=0、Major=3、Minor=5）；G6-R1作者整改已完成，等待独立定向复审。
 - 学生主PR：[a-share-learning-textbook#88](https://github.com/qiangzhuangmeili-ui/a-share-learning-textbook/pull/88)
 - 学生工作分支：`lesson/02-D`
 - 教师资料：独立Private教师仓库 `a-share-learning-instructor-vault`，教师评分合同位于 `rubrics/02-D.md`，回归样例位于 `tests/02-D-rubric-regression.json`，教师PR #6为Open/Draft。教师答案未复制到学生仓库。
@@ -56,15 +56,23 @@
 
 | 文件 | Blob SHA |
 |---|---|
-| 教材 `lessons/unit-02/02-D.md` | `765faf535762642d042bef54974c5deba3282e78` |
-| 正式练习 `assessment/unit-02/02-D.md` | `46768f545495b932f2702a819b20941ced284850` |
-| 学生自检卡 `cards/unit-02/02-D.json` | `e936fa11647fd12734997cf5a6c7e2d42ce80ebb` |
-| 题目映射 `reviews/02-D-g5-item-map.csv` | `75abfd63e040afae85bb9d9f356e38d68a0684de` |
+| 教材 `lessons/unit-02/02-D.md` | 45bff314a441c72a971007ba7f1f9e91fe2fb735 |
+| 正式练习 `assessment/unit-02/02-D.md` | d2296d52835556a26516dcd8783910f3f4e66e80 |
+| 学生自检卡 `cards/unit-02/02-D.json` | 226bfe5a5048a5ca16e5341425ec2f2b348e207d |
+| 题目映射 `reviews/02-D-g5-item-map.csv` | 249518c8cf6290e5319bd9f780dd0609f8bdeb7d |
 
 ## 相关G2来源ID
 - Q-02-D-01：SRC-TUP-01、SRC-INVESTOR-01
 - Q-02-D-02：SRC-TUP-01、SRC-FJBU-01、SRC-NCEPU-01
 - Q-02-D-03：SRC-INVESTOR-01、SRC-CSRC-16、SRC-CSRC-17、SRC-CSRC-18、SRC-SZSE-14
 
+## G6-R1整改记录（不含教师答案）
+
+- Q-02-D-02已更换为新的价格组合；Q-02-D-03已改为公司并购方案、行业需求预测和同期市场变化的新情境。
+- CARD-02-D-03、CARD-02-D-04、CARD-02-D-06已更换示例数值或情境，减少与正文示范的复用。
+- 学生正文公式统一使用Unicode文本表达；节点锚点、术语注解、三节点引导练习、正式练习/自检卡入口及图示文字说明已补齐。
+- 教师参考答案、评分合同和回归样例已在独立Private仓库同步修订；本摘要不含教师答案或逐项评分细目。
+- 首次G6结论仍为不通过；本轮作者整改不等于独立复审通过。
+
 ## 状态
-`G5-student-deliverables-created / private-teacher-rubric-created / G6-independent-review-pending / editor-approval-pending / G7-not-started`。
+`G5-student-deliverables-created / G6-initial-review-not-passed / G6-R1-author-revisions-complete / targeted-independent-review-pending / editor-approval-pending / G7-not-started`。
