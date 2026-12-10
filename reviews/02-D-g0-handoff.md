@@ -1,0 +1,37 @@
+# 02-D G0交接记录｜2026-12-09
+
+- **对话角色/本次任务：** 00项目总编辑；核实项目状态、分离历史审稿队列与后续教材生产队列，并建立02-D G0候选。
+- **日期/课号/节点ID：** 2026-12-09；02-D；K-02-D-01/02/03（候选）。
+- **仓库/分支/关联Issue或PR：** qiangzhuangmeili-ui/a-share-learning-textbook；`lesson/02-D`；Issue #87；主PR创建后记录为#88（Draft，base=`lesson/02-C`）。
+- **分支基点：** `lesson/02-C` head `d91b8561649d29078a1c075c34b112df53a95d1b`；依赖PR #86。没有从落后388个提交的课程架构分支建立工作分支。
+- **实际已读取文件及SHA：**
+  - AGENTS.md：8c15e2b42e60b0a5b6678d5e591ee126dabe2a15
+  - PROJECT_PLAN.md：f8b8a5b35bcd1a0f2ebe3d675ad3f0345c713a97
+  - docs/PROJECT_WORKFLOW.md：3773b8eb75878b3d21ef149bb2cf6ac39c70afb5
+  - docs/CONTENT_STANDARD.md：3a3e47be1df8dd2d8f147c67dd2981d5ee037a8f
+  - docs/SOURCE_POLICY.md：4fed7b2841fe9034f953b455667c0907a05509ea
+  - docs/G6_ACCEPTANCE_SCOPE.md：cd1346c2f908b47d7aa6ba33f8f39816bebf5815
+  - prompts/roles/00_COORDINATOR.md：c23d0b5ae5a13751024d115b15e238316bffd46e
+  - prompts/roles/01_SOURCE_RESEARCHER.md：e5b877fdc56d9a1fef417a97a8f63e85c960b70e
+  - 02-D课程地图：PR #71 head 1e1c3382a366cc352b541f38d613da1933b42d8b；地图blob 53c58bc13dc0ecb341e12284dba7a717bd7b79a7
+  - 02-D架构说明：blob 48d591fe2452a0a715e8cf56094ed4bcf6213748
+  - 02单元节点表（02-C分支基线）：c404c1a983edd931acb5450913955d261566c5d9
+  - 02单元边表（02-C分支基线）：c6b724675f6fbefbc992e064948c2d57ebb41164
+  - 02-C G0蓝图：dedaf6645a4fd095d03c5d66183cf3843649fc16
+  - 02-C学生教材：68b53cd6b292d758c1aa7661509dd22a24f84688
+  - 02-B学生教材：f40ee9fad00179e2c0ab3461992c04e4123737e9
+  - docs/CHINESE_STUDENT_STYLE.md：5d2fbd937c940f3c4c471af37fe7bc49459550ca
+  - 01-A中文教材参照：15bd21468eba2d37bd0571d878f42052db1e6a5e
+  - 01-F中文教材参照：b06f9e63aa4858e57bdd0756182b98b2b5308e55
+- **本次实际创建/修改文件：**
+  - `blueprints/02-D-g0.md`
+  - `curriculum/nodes-02.csv`（新增三行，source_ids留空、status=planned）
+  - `reviews/02-D-g0-check.md`
+  - `reviews/02-D-g0-handoff.md`
+  - `docs/WORK_QUEUE.md`（仅更新B队列02-D状态；A队列原任务不覆盖）
+- **已证实事实：** 02-D是单元02第4课，课程地图规定60分钟、价格变化与价格收益、正负价格收益和多因素影响，产出为价格收益计算卡；明确排除估值、择时和未来价格预测。
+- **未核问题/假设/阻断：** 课程负责人已于2026-12-10签收G0；G1来源研究已完成并通过（带明确排除项）；G2 claim ledger尚未开始。
+- **校验命令及结果：** 人工核对课程地图、节点字段、题号唯一性、课程边界和分支基点；检查新增节点source_ids为空、status=planned；G0不改图谱边；未运行CI/程序测试（项目政策不要求）。
+- **任务门禁：** G0-owner-signoff-recorded（2026-12-10）；G1-source-collection-pass-with-explicit-exclusions；G2待启动。
+- **下一角色、必读输入、仅允许完成的工作：** G1已由01权威资料研究员角色完成。下一步交给02事实核查员执行G2：仅建立claim ledger并逐条核对价格变动额、简单价格收益率公式/分母、价格收益与含股息总回报边界、观察价与成交价边界、多因素影响及基本面推断边界。必须处理G1交接中的来源发布日期、访问失败和版权许可缺口；不得写学生正文或教师答案。
+- **不允许：** 未获G0签收不启动G1；不改稳定节点/题号；不把未核法律/事实写成已核证；不提前进入G2/G3/G4/G5；不创建教师答案或rubric；不合并PR、不创建Release、不部署公网。
