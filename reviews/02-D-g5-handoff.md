@@ -52,7 +52,7 @@
 - 所有answer_ref/rubric_ref为空；重学锚点均能在教材中定位。
 - 三道正式题题号与三个稳定节点一一映射。
 - item-map和卡片所用source_id均存在于sources.csv；source_claim_ids均存在于02-D claim ledger。
-- 手工复核主要计算：Q1 +0.60/−0.90元每股；Q2 +12%/−6%；Q3 −8%；应用卡分别为+12%/+1.2%、−5%、−6%。
+- 已在Private教师评分合同中逐项复核正式题与应用卡的算术、单位、分母和正负方向；公开交接记录不列出标准答案数值。
 - 已确认教师仓库visibility为Private；教师PR #6为Open/Draft。
 - 未运行CI、GitHub Actions、单元测试、集成测试或其他程序测试。
 
