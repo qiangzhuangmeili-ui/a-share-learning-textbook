@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="690" viewBox="0 0 1200 690" role="img" aria-labelledby="title desc">
+  <title id="title">股价变化解释框架</title>
+  <desc id="desc">左侧说明观察到的价格变化，中间列出公司经营、行业与宏观环境、市场供求、投资者预期与心理等可能相关因素，右侧列出不能仅凭价格变化推出的结论。虚线箭头只表示可能相关或可能影响，不表示确定因果。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0 0 L10 6 L0 12" fill="none" stroke="#4B5563" stroke-width="1.6"/>
+    </marker>
+    <style>
+      .title{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:30px;font-weight:700;fill:#111827}
+      .heading{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:22px;font-weight:700;fill:#111827}
+      .body{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:18px;fill:#1F2937}
+      .small{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:15px;fill:#374151}
+      .card{fill:#FFFFFF;stroke:#64748B;stroke-width:2}
+      .sub{fill:#F8FAFC;stroke:#94A3B8;stroke-width:1.5}
+      .line{fill:none;stroke:#4B5563;stroke-width:2.2;stroke-dasharray:8 7;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1200" height="690" fill="#FFFFFF"/>
+  <text x="600" y="62" text-anchor="middle" class="title">股价变化：观察、解释与推断边界</text>
+  <text x="600" y="100" text-anchor="middle" class="small">先描述价格变化，再讨论可能因素；不要把相关性写成确定因果</text>
+
+  <rect x="45" y="155" width="310" height="390" rx="18" class="card"/>
+  <text x="200" y="198" text-anchor="middle" class="heading">观察到的价格变化</text>
+  <rect x="80" y="235" width="240" height="105" rx="12" class="sub"/>
+  <text x="200" y="276" text-anchor="middle" class="body">初始价格 P₀</text>
+  <text x="200" y="309" text-anchor="middle" class="body">结束/观察价格 P₁</text>
+  <text x="200" y="388" text-anchor="middle" class="body">价格变动额</text>
+  <text x="200" y="422" text-anchor="middle" class="body">P₁ − P₀</text>
+  <text x="200" y="480" text-anchor="middle" class="small">先记录数字、时点和单位</text>
+  <text x="200" y="508" text-anchor="middle" class="small">不把观察价当成个人卖出价</text>
+
+  <rect x="445" y="155" width="310" height="390" rx="18" class="card"/>
+  <text x="600" y="198" text-anchor="middle" class="heading">可能相关的因素</text>
+  <rect x="480" y="225" width="240" height="58" rx="10" class="sub"/>
+  <text x="600" y="261" text-anchor="middle" class="body">公司经营与财务</text>
+  <rect x="480" y="297" width="240" height="58" rx="10" class="sub"/>
+  <text x="600" y="333" text-anchor="middle" class="body">行业与宏观环境</text>
+  <rect x="480" y="369" width="240" height="58" rx="10" class="sub"/>
+  <text x="600" y="405" text-anchor="middle" class="body">市场供求</text>
+  <rect x="480" y="441" width="240" height="58" rx="10" class="sub"/>
+  <text x="600" y="477" text-anchor="middle" class="body">投资者预期与心理</text>
+
+  <rect x="845" y="155" width="310" height="390" rx="18" class="card"/>
+  <text x="1000" y="198" text-anchor="middle" class="heading">不能仅凭价格变化推出</text>
+  <text x="885" y="260" class="body">× 基本面同比例变化</text>
+  <text x="885" y="330" class="body">× 唯一确定的涨跌原因</text>
+  <text x="885" y="400" class="body">× 未来价格方向</text>
+  <text x="885" y="470" class="body">× 没有证据的操纵指控</text>
+
+  <path d="M445 300 C410 300 400 300 365 300" class="line"/>
+  <text x="405" y="275" text-anchor="middle" class="small">可能影响</text>
+  <text x="600" y="590" text-anchor="middle" class="heading">价格变化 ≠ 公司基本面同比例变化</text>
+  <text x="600" y="628" text-anchor="middle" class="small">因素没有固定权重或排序；本图不是因果链，也不是预测模型。</text>
+</svg>

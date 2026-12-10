@@ -1,0 +1,221 @@
+{
+  "status": "draft",
+  "lesson_id": "02-D",
+  "title": "股价变化与价格收益：学生自检卡",
+  "audience": "student",
+  "version": "0.1.0",
+  "answer_key_status": "not_embedded",
+  "cards": [
+    {
+      "card_id": "CARD-02-D-01",
+      "node_id": "K-02-D-01",
+      "kind": "recall",
+      "difficulty": 1,
+      "front": "不看教材，写出每股价格变动额的计算顺序和单位。说明计算结果为正、为负或为零时分别表示什么；再解释为什么行情页面上的观察报价不自动等于个人实际卖出成交价。",
+      "hint": "先确定比较的是同一只股票的哪两个时点，再回忆“结束/观察价格减初始价格”。最后想一想：价格被看到，与本人已经卖出成交，是同一件事吗？",
+      "answer_ref": null,
+      "response_format": "formula_and_short_explanation",
+      "estimated_minutes": 2,
+      "scoring_method": "learner_self_check_against_criteria",
+      "feedback_strategy": "仅在学习者提交独立作答后呈现反馈。先按pass_criteria逐项检查；若有遗漏或错误，按common_errors返回对应节点重学，再用新的公司或价格重答。满足卡片标准只表示本次复习任务完成，不自动代表节点mastered。",
+      "retry_link": "lessons/unit-02/02-D.md#node-K-02-D-01",
+      "source_ids": [
+        "SRC-TUP-01",
+        "SRC-INVESTOR-01"
+      ],
+      "rubric_ref": null,
+      "feedback_release_condition": "after_independent_response_submitted",
+      "pass_criteria": [
+        "能按结束/观察价格减初始价格的顺序写出每股价格变动额。",
+        "能写出元/股单位，并正确解释正、负和零的算术方向。",
+        "能区分观察报价与个人实际卖出成交价。",
+        "没有把尚未卖出的观察报价说成已经实现的卖出收入。"
+      ],
+      "common_errors": [
+        "把初始价格减结束价格，导致差额符号相反。",
+        "只写金额，不写元/股单位。",
+        "把行情页面上的观察报价当成本人已经卖出的成交价。"
+      ]
+    },
+    {
+      "card_id": "CARD-02-D-02",
+      "node_id": "K-02-D-01",
+      "kind": "apply",
+      "difficulty": 2,
+      "front": "假设甲投资者以16.00元/股买入某只股票，之后看到观察报价为16.80元/股，但尚未卖出；乙投资者以22.00元/股买入另一只股票，后来按20.90元/股实际卖出并成交。请分别计算每股价格变动额，判断涨跌方向，并标明两个后续价格各自属于观察报价还是实际卖出成交价。",
+      "hint": "每组都先写“后续价格−初始价格”。计算后再单独标记交易状态，不要因为出现一个价格数字就默认已经成交。",
+      "answer_ref": null,
+      "response_format": "paired_calculation_and_price_status_table",
+      "estimated_minutes": 3,
+      "scoring_method": "learner_self_check_against_criteria",
+      "feedback_strategy": "仅在学习者提交独立作答后呈现反馈。先按pass_criteria逐项检查；若有遗漏或错误，按common_errors返回对应节点重学，再用新的公司或价格重答。满足卡片标准只表示本次复习任务完成，不自动代表节点mastered。",
+      "retry_link": "lessons/unit-02/02-D.md#node-K-02-D-01",
+      "source_ids": [
+        "SRC-TUP-01",
+        "SRC-INVESTOR-01"
+      ],
+      "rubric_ref": null,
+      "feedback_release_condition": "after_independent_response_submitted",
+      "pass_criteria": [
+        "两组都使用后续价格减初始价格，且计算结果正确。",
+        "两组结果均写出元/股单位和正确的正负方向。",
+        "能把甲的后续价格标为观察报价，把乙的后续价格标为实际卖出成交价。",
+        "没有把甲尚未卖出的观察报价称为已实现收入。"
+      ],
+      "common_errors": [
+        "两组计算都使用同一个正负号，没有根据价格高低判断。",
+        "把每股价格变动额误写成整个持仓的总金额。",
+        "把甲的观察报价与乙的实际卖出成交价混为一谈。"
+      ]
+    },
+    {
+      "card_id": "CARD-02-D-03",
+      "node_id": "K-02-D-02",
+      "kind": "compare",
+      "difficulty": 2,
+      "front": "比较两组假设价格变化：甲股票从16.00元/股变为18.40元/股；乙股票从80.00元/股变为82.40元/股。两组每股价格变动额相同。请分别计算简单价格收益率，并说明为什么相同的价格变动额不一定对应相同的价格收益率。",
+      "hint": "先分别算价格变动额，再把每组的价格变动额除以各自的初始价格。比较时不要把结束价格放进分母。",
+      "answer_ref": null,
+      "response_format": "comparison_table_with_calculations",
+      "estimated_minutes": 3,
+      "scoring_method": "learner_self_check_against_criteria",
+      "feedback_strategy": "仅在学习者提交独立作答后呈现反馈。先按pass_criteria逐项检查；若有遗漏或错误，按common_errors返回对应节点重学，再用新的价格组合重答。满足卡片标准只表示本次复习任务完成，不自动代表节点mastered。",
+      "retry_link": "lessons/unit-02/02-D.md#node-K-02-D-02",
+      "source_ids": [
+        "SRC-TUP-01",
+        "SRC-FJBU-01"
+      ],
+      "rubric_ref": null,
+      "feedback_release_condition": "after_independent_response_submitted",
+      "pass_criteria": [
+        "能写出简单价格收益率公式，并明确分母是初始价格。",
+        "能分别完成两组计算并换算成百分数。",
+        "能解释相同的每股价格变动额可能因初始价格不同而对应不同的收益率。",
+        "没有把价格变动额（元/股）与价格收益率（百分比）当成同一个量。"
+      ],
+      "common_errors": [
+        "用结束价格作为分母。",
+        "把1.20元/股直接写成1.20%的收益率。",
+        "只比较价格变动额，没有考虑初始价格的大小。"
+      ]
+    },
+    {
+      "card_id": "CARD-02-D-04",
+      "node_id": "K-02-D-02",
+      "kind": "apply",
+      "difficulty": 2,
+      "front": "假设某只股票的初始价格为40.00元/股，结束观察价格为37.60元/股。题目明确忽略现金分红、交易费用、税费和公司行动，持有人尚未卖出。请写出完整公式和代入过程，计算简单价格收益率，并说明结果包含与不包含哪些内容。",
+      "hint": "先用结束观察价格减初始价格得到价格变化，再除以初始价格。百分数要保留负号；最后检查题目明确排除了哪些项目。",
+      "answer_ref": null,
+      "response_format": "calculation_and_scope_explanation",
+      "estimated_minutes": 4,
+      "scoring_method": "learner_self_check_against_criteria",
+      "feedback_strategy": "仅在学习者提交独立作答后呈现反馈。先按pass_criteria逐项检查；若有遗漏或错误，按common_errors返回对应节点重学，再用新的价格和假设重答。满足卡片标准只表示本次复习任务完成，不自动代表节点mastered。",
+      "retry_link": "lessons/unit-02/02-D.md#node-K-02-D-02",
+      "source_ids": [
+        "SRC-TUP-01",
+        "SRC-FJBU-01",
+        "SRC-NCEPU-01"
+      ],
+      "rubric_ref": null,
+      "feedback_release_condition": "after_independent_response_submitted",
+      "pass_criteria": [
+        "能写出价格变动额除以初始价格的计算过程。",
+        "能得到正确的负价格收益率，并解释负号表示价格低于初始价格。",
+        "能指出本题没有计入现金分红、交易费用、税费和公司行动。",
+        "能说明该结果不是含息总回报或扣费后的净收益，且持有人尚未实际卖出。"
+      ],
+      "common_errors": [
+        "用结束观察价格作为分母。",
+        "计算负收益率时漏掉负号。",
+        "把只按价格变化计算的结果称为完整持有期总回报或净收益。"
+      ]
+    },
+    {
+      "card_id": "CARD-02-D-05",
+      "node_id": "K-02-D-03",
+      "kind": "recall",
+      "difficulty": 1,
+      "front": "不看教材，列出可能影响股价的不同层面因素。至少写出公司经营、行业或宏观环境、市场供求、投资者预期或心理中的三类，并解释为什么“价格变化与某个因素同时出现”不等于“已经证明该因素就是原因”。",
+      "hint": "回忆本课的多因素框架。回答时把“题目明确给出的事实”和“分析者提出的可能解释”分开。",
+      "answer_ref": null,
+      "response_format": "factor_list_and_short_reasoning",
+      "estimated_minutes": 3,
+      "scoring_method": "learner_self_check_against_criteria",
+      "feedback_strategy": "仅在学习者提交独立作答后呈现反馈。先按pass_criteria逐项检查；若有遗漏或错误，按common_errors返回对应节点重学，再用新的公司情境重答。满足卡片标准只表示本次复习任务完成，不自动代表节点mastered。",
+      "retry_link": "lessons/unit-02/02-D.md#node-K-02-D-03",
+      "source_ids": [
+        "SRC-INVESTOR-01",
+        "SRC-CSRC-16",
+        "SRC-SZSE-14"
+      ],
+      "rubric_ref": null,
+      "feedback_release_condition": "after_independent_response_submitted",
+      "pass_criteria": [
+        "能列出至少三类不同层面的可能影响因素。",
+        "能说明不同因素可能通过改变市场预期或买卖意愿影响价格。",
+        "能区分事实、可能解释与已经证实的原因。",
+        "没有给因素设定来源不支持的固定权重或统一排序。"
+      ],
+      "common_errors": [
+        "只写公司经营一个层面。",
+        "把可能影响写成必然导致。",
+        "仅凭价格走势反推投资者心理或唯一原因。"
+      ]
+    },
+    {
+      "card_id": "CARD-02-D-06",
+      "node_id": "K-02-D-03",
+      "related_node_ids": [
+        "K-02-D-01"
+      ],
+      "kind": "connect",
+      "difficulty": 3,
+      "front": "迁移练习：假设澄海机器人股份有限公司的股票初始观察价格为26.00元/股，后来观察价格为27.30元/股，持有人尚未卖出。同期材料显示：公司公告一项新产品已完成试产但尚未量产；行业协会报告指出上游关键零部件价格上涨；同期宽基指数下跌。请先计算每股价格变动额，再区分已知事实和至少两个不同层面的可能影响因素，说明每个因素还需核对的信息，最后写出至少两项不能仅凭这次价格变化推出的结论。",
+      "hint": "先完成价格差额计算，再把材料分成“已知事实”“可能影响因素”“目前不能推出的结论”。不要把同时发生的背景信息直接写成确定原因。",
+      "answer_ref": null,
+      "response_format": "calculation_and_structured_scenario_analysis",
+      "estimated_minutes": 5,
+      "scoring_method": "learner_self_check_against_criteria",
+      "feedback_strategy": "仅在学习者提交独立作答后呈现反馈。先按pass_criteria逐项检查；若有遗漏或错误，按common_errors返回对应节点重学，再换一家虚构公司和一组新价格重答。满足卡片标准只表示本次复习任务完成，不自动代表节点mastered。",
+      "retry_link": "lessons/unit-02/02-D.md#node-K-02-D-03",
+      "retry_links": [
+        {
+          "node_id": "K-02-D-01",
+          "label": "买入价、卖出价与价格变动额",
+          "url": "lessons/unit-02/02-D.md#node-K-02-D-01"
+        },
+        {
+          "node_id": "K-02-D-03",
+          "label": "股价变化的多因素影响与基本面边界",
+          "url": "lessons/unit-02/02-D.md#node-K-02-D-03"
+        }
+      ],
+      "source_ids": [
+        "SRC-TUP-01",
+        "SRC-INVESTOR-01",
+        "SRC-CSRC-16",
+        "SRC-SZSE-14"
+      ],
+      "rubric_ref": null,
+      "feedback_release_condition": "after_independent_response_submitted",
+      "pass_criteria": [
+        "能正确计算每股价格变动额并写出元/股单位和上涨方向。",
+        "能准确记录新产品已完成试产但尚未量产、关键零部件价格上涨和同期宽基指数下跌等题目事实，不把试产说成已量产。",
+        "能提出至少两个不同层面的可能影响因素，并解释可能的影响路径。",
+        "能为所提因素指出需要核对的公开公告、行业资料或市场信息。",
+        "能指出单次价格变化不足以证明公司基本面发生同幅度变化。",
+        "能指出不能据此确认唯一原因或预测未来价格方向。"
+      ],
+      "common_errors": [
+        "价格差额的减法顺序或正负方向错误。",
+        "把已完成试产说成新产品已经量产或已经形成利润。",
+        "把原材料价格变化或市场指数变化直接认定为股价变化的唯一原因。",
+        "把股价变化幅度直接当成公司基本面变化幅度。",
+        "把尚未卖出的观察报价称为已经实现的卖出收入。"
+      ]
+    }
+  ],
+  "practice_scope": "after_class_supplement",
+  "total_estimated_minutes": 20
+}
